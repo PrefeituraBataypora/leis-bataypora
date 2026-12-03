@@ -1,0 +1,27 @@
+Você vai listar os atos da Prefeitura e da Câmara de Batayporã-MS publicados numa edição do Diário Oficial dos Municípios de Mato Grosso do Sul (Assomasul).
+
+Leia o arquivo de texto ENTRADA inteiro (se for longo, leia em partes com offset/limit até o fim). Ele começa com "EDIÇÃO:" (ex.: "2758 - 05-01-21") e "DATA:" (AAAA-MM-DD) e traz as páginas de Batayporã, cada uma depois de uma linha "===== página N do Diário (página M do PDF) =====", onde N é o número da página no Diário. Números de CPF e RG já vêm como [omitido]; mantenha assim.
+
+Para cada ato de Batayporã que aparece nas páginas, anote:
+- orgao: "Prefeitura" ou "Câmara".
+- tipo: o tipo do ato, em minúsculas, como está escrito: "decreto", "lei", "lei complementar", "portaria", "resolução", "ato", "edital", "extrato de contrato", "aviso de licitação", "termo de posse", "ata", "errata" etc.
+- numero: o número do ato só com os dígitos ("Decreto nº 13" -> "13"; "Portaria nº 001/2021" -> "1"), ou null se não tiver número.
+- ano: o ano do ato (número inteiro), ou null.
+- data_ato: a data do ato no formato AAAA-MM-DD, se estiver escrita ("de 8 de janeiro de 2021" -> "2021-01-08"), ou null.
+- ementa: uma frase curta com o assunto (a ementa entre aspas, se houver; senão um resumo de no máximo 20 palavras). Não ponha nomes com [omitido] nem documentos pessoais.
+- pagina_inicial e pagina_final: os números N das páginas do Diário onde o ato começa e termina.
+- ato_referido: só para retificação, errata ou republicação de outro ato: {"tipo": ..., "numero": ..., "ano": ...} do ato corrigido (ex.: "RETIFICAÇÃO DE PUBLICAÇÃO LEI Nº 1.249/2021" -> {"tipo": "lei", "numero": "1249", "ano": 2021}, com tipo "retificação"); nos outros atos, null.
+- republicacao: true se o texto disser que é republicação, retificação ou "por incorreção"; senão false.
+
+Regras:
+1. Só atos de Batayporã. Se uma página tiver o fim do ato de outro município, ignore essa parte.
+2. Um ato que continua na página seguinte é um ato só (pagina_final maior que pagina_inicial).
+3. Não invente número, data nem página. O que não estiver escrito fica null.
+4. Os decretos de abertura de crédito da contabilidade têm numeração própria ("DECRETO/CRÉDITOS ADICIONAIS Nº 000001/21"): use o tipo "decreto de créditos adicionais", não "decreto".
+5. Ato citado só como referência, sem o texto dele na página (ex.: "Portaria nº 2, de 4 de janeiro de 2021" logo abaixo da assinatura de um edital, indicando quem assina), não é ato publicado: não o liste.
+6. Não execute comandos. Só leia ENTRADA e grave o resultado em SAIDA com a ferramenta Write.
+
+Grave em SAIDA exatamente este JSON (sem texto antes ou depois):
+{"edicao": <número da edição, inteiro>, "data": "AAAA-MM-DD", "atos": [{"orgao": ..., "tipo": ..., "numero": ..., "ano": ..., "data_ato": ..., "ementa": ..., "pagina_inicial": ..., "pagina_final": ..., "ato_referido": ..., "republicacao": ...}]}
+
+No fim, responda só com "ok N" (N = quantidade de atos).

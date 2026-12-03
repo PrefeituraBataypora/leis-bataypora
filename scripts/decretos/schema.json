@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "numero": {"type": "integer"},
+    "data": {"type": "string", "description": "AAAA-MM-DD"},
+    "ementa": {"type": "string"},
+    "corpo": {"type": "string"},
+    "avisos": {"type": "array", "items": {"type": "object", "properties": {
+      "tipo": {"type": "string"}, "data": {"type": "string"}, "texto": {"type": "string"}},
+      "required": ["tipo", "data", "texto"]}},
+    "revoga": {"type": "array", "items": {"type": "object", "properties": {
+      "norma": {"type": "string", "description": "decreto ou lei"}, "numero": {"type": "integer"}, "ano": {"type": "integer"},
+      "o_que": {"type": "string"}}, "required": ["norma", "numero", "ano", "o_que"]}},
+    "altera": {"type": "array", "items": {"type": "object", "properties": {
+      "norma": {"type": "string"}, "numero": {"type": "integer"}, "ano": {"type": "integer"},
+      "o_que": {"type": "string"}}, "required": ["norma", "numero", "ano", "o_que"]}},
+    "observacoes": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["numero", "data", "ementa", "corpo", "avisos", "revoga", "altera", "observacoes"]
+}

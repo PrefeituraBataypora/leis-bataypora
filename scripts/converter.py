@@ -22,6 +22,8 @@ import tempfile
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
+import abas  # scripts/abas.py
+
 RAIZ = Path(__file__).resolve().parent.parent
 PDFS = RAIZ / ".cache-leis" / "pdfs"
 CACHE_TEXTO = RAIZ / ".cache-leis" / "texto"
@@ -376,10 +378,15 @@ def gerar_nav(fontes: list[dict]):
         linhas.append(f'    "{cat}/index.md",')
         linhas += [f'    "{f["arquivo"]}",' for f in leis]
         linhas.append("  ] },")
+    # o bloco dos decretos é gerado por scripts/decretos/montar.py: fica como está
+    decretos = re.search(r'(?ms)^  \{ "Decretos" = \[\n.*?^  \] \},\n', texto)
+    if decretos:
+        linhas += decretos.group(0).rstrip("\n").split("\n")
     linhas.append("]")
     inicio = texto.index("# nav-inicio\n") + len("# nav-inicio\n")
     fim = texto.index("# nav-fim")
-    config.write_text(texto[:inicio] + "\n".join(linhas) + "\n" + texto[fim:])
+    # cada categoria vira um item de uma das abas do topo (Leis, Decretos, Portarias, Resoluções)
+    config.write_text(texto[:inicio] + abas.agrupar("\n".join(linhas) + "\n") + texto[fim:])
 
 
 def sha256(texto: str) -> str:

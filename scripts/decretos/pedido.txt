@@ -1,0 +1,53 @@
+Você vai transformar um decreto municipal de Batayporã-MS em Markdown para o site de legislação do município. Nesta pasta há:
+- texto.md: o arquivo .doc do decreto, convertido automaticamente para Markdown (pode ter lixo da conversão: "\_", "^o^", "{.underline}", aspas e itálicos sobrando, quebras erradas).
+- extra-*.md (se houver): avisos ligados ao decreto: extrato publicado, anulação de publicação, retificação, republicação, segunda publicação, termo de posse, anexos.
+- pg-N.png (se houver): as páginas do PDF assinado ou publicado.
+- arquivos.txt: de qual arquivo veio cada coisa.
+
+Tarefa: devolva o decreto inteiro no formato do site, no JSON pedido.
+
+Formato do "corpo" (exemplo):
+
+**Decreto nº 38, de 11 de junho de 2025.**
+{ .centro }
+
+Designa Comissão Organizadora do Concurso Público para provimento de cargos das carreiras funcionais da Prefeitura Municipal de Batayporã/MS.
+
+O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso das atribuições que lhe confere a Lei Orgânica do Município e o Art. 37 da Constituição Federal, e
+
+**CONSIDERANDO** a necessidade da realização de concurso público para preenchimento de vagas na Administração Municipal;
+
+**DECRETA:**
+
+**Art. 1º** Fica nomeada a Comissão Especial para, sob a presidência do primeiro membro, ...
+
+I – Viviane Pereira Teixeira - Presidente;
+
+II – Antônio Carlos Firmino Junior - Secretário;
+
+Parágrafo único – A Comissão Especial ...
+
+**Art. 2º** ...
+
+Batayporã-MS, 11 de junho de 2025.
+
+NOME DO PREFEITO
+{ .centro }
+
+Prefeito Municipal
+{ .centro }
+
+Regras:
+1. Copie o texto do decreto como está no .doc: mesmas palavras, números, nomes e pontuação. Corrija só o lixo da conversão. Não corrija erros de português do original (cite-os em "observacoes").
+2. Primeira linha: "**Decreto nº N, de DD de mês de AAAA.**" seguida de "{ .centro }" na linha de baixo. A ementa vem num parágrafo próprio logo depois, sem aspas, sem itálico e terminando em ponto.
+3. Cada artigo começa com "**Art. Nº**" em negrito ("**Art. 1º**", "**Art. 10**", com º do 1º ao 9º), sem traço depois do número se o original não tiver; incisos, alíneas e parágrafos ficam em parágrafos próprios. "**CONSIDERANDO**", "**DECRETA:**" e títulos de capítulo/anexo em parágrafo próprio.
+4. Tabelas viram tabelas Markdown com cabeçalho. Listas de nomes (conselhos, comissões) ficam como no original: "Titular: Nome" / "Suplente: Nome" em parágrafos próprios, títulos de grupo em parágrafo próprio.
+5. Tire o papel timbrado (brasão, "Estado do Mato Grosso do Sul", "Prefeitura Municipal de Batayporã", endereço, telefone, e-mail, "Página X de Y").
+6. Fecho: a linha de local e data e, para cada assinatura, o nome e o cargo em linhas separadas, cada uma seguida de "{ .centro }".
+7. Números de CPF, RG ou outros documentos pessoais nunca vão para o texto: escreva [omitido] (o texto já vem assim; mantenha). CNPJ de empresa pode ficar.
+8. Se houver pg-N.png, confira o texto com as imagens: número, data, valores, nomes e assinaturas valem como estão na imagem (é o documento assinado). Diferenças entre o .doc e a imagem vão em "observacoes" e o corpo segue a imagem. Se não houver texto.md, transcreva o decreto das imagens.
+9. Anexos e termo de posse que fazem parte do decreto entram no fim do corpo, depois do fecho, com o título ("ANEXO ÚNICO", "TERMO DE POSSE") num parágrafo próprio.
+10. Avisos (anulação de publicação, retificação, republicação, segunda publicação): não entram no corpo; resuma cada um em "avisos" com o tipo, a data do aviso e uma frase dizendo o que ele fez (ex.: "Tornou sem efeito a publicação de 12/02/2025 no Diário Oficial, que foi refeita em 20/02/2025."; "Retificou o art. 7º: onde se lia ..., leia-se ..."). O extrato não é aviso: use-o só para conferir número, data e ementa.
+11. "revoga" e "altera": decretos ou leis municipais que este decreto revoga ou altera, com o número, o ano e o que muda ("em todos os seus termos", "o Anexo Único", "o art. 3º").
+12. Não crie links nem títulos Markdown (#). Não execute comandos; só leia os arquivos desta pasta e responda no JSON.
+13. Não peça confirmação nem faça plano: decida pelas regras acima e devolva o JSON completo.

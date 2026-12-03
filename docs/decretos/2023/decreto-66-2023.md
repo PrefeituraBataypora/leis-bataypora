@@ -1,0 +1,106 @@
+---
+title: "Decreto nº 66/2023"
+data: 2023-10-10
+ementa: "Altera dispositivos do Decreto nº 54, de 28 de julho de 2023, e dá outras providências."
+extracao: "documento .doc da prefeitura"
+fonte_doc: "DECRETO 066.2023-ALTERA DECRETO 54.2023- ALTERAÇÃO RELAÇÃO DE BENS MÓVEIS.doc (arquivo da prefeitura)"
+revisao: pendente
+hide:
+  - toc
+---
+
+# Decreto nº 66/2023
+
+> Altera dispositivos do Decreto nº 54, de 28 de julho de 2023, e dá outras providências.
+
+!!! warning "Texto em revisão"
+    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+
+Baixar: [PDF](../../baixar/decretos/2023/decreto-66-2023.pdf){ .md-button download="decreto-66-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-66-2023.docx){ .md-button download="decreto-66-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-66-2023.txt){ .md-button download="decreto-66-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-66-2023.md.txt){ .md-button download="decreto-66-2023.md" }
+
+**Decreto nº 66, de 10 de outubro de 2023.**
+{ .centro }
+
+Altera dispositivos do [Decreto nº 54, de 28 de julho de 2023](decreto-54-2023.md), e dá outras providências.
+
+O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo das atribuições lhe conferidas pela [Lei Orgânica Municipal](../../lei-organica/lei-organica.md),
+
+**DECRETA:**
+
+**Art. 1º.** O artigo 2º do [Decreto nº 54, de 28 de julho de 2023](decreto-54-2023.md), passa a vigorar com a seguinte redação.
+{ #art-1 }
+
+**Art. 2º.** A Comissão constante do caput do artigo anterior, tem por finalidade desenvolver todos os trabalhos necessários para realizarem a vistoria e avaliação dos bens móveis abaixo descritos, verificando e definindo sumariamente suas condições gerais, e valor mínimo de mercado, para fins de baixa e/ou alienação.
+{ #art-2 }
+
+| ITEM | QUANT. | DESCRIÇÃO | PATRIMÔNIO Nº |
+| --- | --- | --- | --- |
+| | 01 | VEÍCULO: MICRO-ONIBUS VW 8140<br>MARCA/MODELO VW/POLO SENIOR GVO<br>ANO DE FAB./MODELO 1999/1999.<br>PLACA MYL5107<br>CHASSI 9BWVTAV69XRX02636<br>COR PREDOMINANTE BRANCA<br>COMBÚSTIVEL: DIESEL<br>CÓDIGO RENAVAM 00720216818 | 8619 |
+| | 03 | AR CONDICIONADO COM DEFEITO (SECEL) | - |
+| | 04 | IMPRESSORA | - |
+| | 03 | NOBREAK | 10240, 10256, 10257 |
+| | 13 | CADEIRA | 11688, 11687, 6817, 95186, 2626, 11789, 0827, 11676, 11805, 11677, 11678 |
+| | 01 | CADEIRA GIRATÓRIA | 11675 |
+| | 01 | MESA GINECOLÓGICA | - |
+| | 01 | BALANÇA PEDIATRICA | 8143 |
+| | 01 | LONGARINA | 6806 |
+| | 02 | MESA | 39545, 9075 |
+| | 03 | BICLETA POTI | 11530, 6438, 11548 |
+| | 01 | CADEIRA ODONTOLÓGICA | 11367 |
+| | 01 | GELADEIRA | 2653 |
+| | 01 | FOGÃO | 12296 |
+| | 01 | VEÍCULO: FIAT DOBLO<br>MARCA/MODELO FIAT/DOBLO ATRATCTIVE<br>ANO DE FAB./MODELO 2015/2015.<br>PLACA NRL8710<br>CHASSI 9BD11970UF1128080<br>COR PREDOMINANTE BRANCA<br>COMBÚSTIVEL: ALCOOL/GASOLINA<br>CÓDIGO RENAVAM 01044590561 | |
+| | 01 | VEÍCULO: FIAT PÁLIO FIRE<br>MARCA/MODELO FIAT/PALIO FIRE<br>ANO DE FAB./MODELO 2014/2014.<br>PLACA HTO3403<br>CHASSI 9BD17122LE5930167<br>COR PREDOMINANTE BRANCA<br>COMBÚSTIVEL: ALCOOL/GASOLINA<br>CÓDIGO RENAVAM 0100428187 | 13612 |
+| | 01 | VEÍCULO: BOXER MINIBUS<br>MARCA/MODELO PEUGEOT BOXER M330 2.3<br>ANO DE FAB./MODELO 2015/2015.<br>PLACA NRL8711<br>CHASSI 936ZBWMBF2148499<br>COR PREDOMINANTE BRANCA<br>COMBÚSTIVEL: DIESEL<br>CÓDIGO RENAVAM 01044886762 | 10142 |
+| | 01 | ROÇADEIRA DE ARRASTO - SUCATA | - |
+| | 01 | VEICULO: KWID<br>MARCA/MODELO: RENAULT/KWID ZEN 10MT<br>ANO FAB./MODELO: 2018/2019<br>PLACA: QAB5999<br>CHASSI: 93YRBB009KJ662329<br>1COR PREDOMINANTE: BRANCA<br>COMBUSTÍEL: ALCOOL/GASOLINA<br>CÓDIGO RENAVAM: 01172287330 | 11640 |
+| | 01 | TRATOR MASSEY FERGUSON 275 | 3179 |
+| | 01 | TRATOR MASSEY FERGUSON 265 | 3182 |
+| | 01 | PÁ CARREGADEIRA<br>MARCA/MODELO: LOMKING CFDM 835E<br>COR: AMARELA<br>COMBUSTIVEL: DIESEL | -- |
+| | 01 | SUCATA (CAÇAMBA DE ARRASTO DE TRATOR) | -- |
+| | 02 | ROÇADEIRA AG7780 – SUCATA | -- |
+| | 01 | GRADE ROMA CRI | -- |
+| | 01 | BEBEDOURO – SUCATA | -- |
+| | 01 | SUCATA (BALANÇA) | -- |
+| | 01 | SUCATA (CAPOTA DE CAMINHONETE) | -- |
+| | 01 | SUCATA (GELADEIRA) | -- |
+| | 01 | SUCATA (BITONEIRA) | -- |
+| | 2.520 Kg | SUCATA – (LUMINÁRIAS – ALUMÍNIO GALVANIZADO E DEMAIS) | -- |
+| | 10M³ | VIGAS E CAIBROS | -- |
+| | 01 | MOTO: HONDA<br>MODELO/MARCA: HONDA CARGO<br>ANO FAB./MODELO: 1992/1992<br>PLACA: HQM 0075<br>COMBUSTIVEL: GASOLINA | -- |
+| | 01 | VEÍCULO: CAMINHÃO PIPA M. BENZ<br>MARCA/MODELO: M.BENZ/ LK 1113<br>ANO FAB./MODELO: 1983/1983<br>PLACA: HQH2189<br>COR PREDOMINANTE: AZUL<br>CHASSI: 34404112619687<br>COMBUSTÍVEL: DIESEL<br>CÓDIGO RENAVA: 00131222988 | 2245 |
+| | 2.440 Kg | FERRAGENS (PARQUES, PEÇAS, MOLDES E ETC.) | -- |
+| | 01 | VEÍCULO: BLASER ADVANTAGE<br>MARCA/MODELO: CHEVROLET BLAZER ADVANTAGE<br>PLACA: HAH 1769<br>COR: PRETA<br>CHASSI: 9BG116GU09C401174<br>COMBUSTUVEL: ALCOOL/GASOLINA<br>RENAVAN: 86681643021 | -- |
+| | 12 | CARCAÇA DE GABINETE DE PC | -- |
+| | 02 | MOTOR DE AR-CONDICIONADO COM DEFEITO | -- |
+| | 02 | PARTE INTERNA DE AR-CONDICIONADO COM DEFEITO | -- |
+| | 08 | MONITOR MODELO TUBO ANTIGO | -- |
+| | 05 | MONITOR LCD COM DEFEITO | -- |
+| | 01 | VEICULO: PAS/ONIBUS/TRASPORTE ESCOLAR<br>MARCA/MODELO: MERCEDE BENZ/OF 1620<br>ANO DE FABRICAÇÃO/MODELO: 1995/1995<br>COM PLACA: BYF7839<br>CHASSI: 9BM384087SB071964<br>COR: BRANCA<br>COMBUSTIVEL: DIESEL | 8619 |
+| | 01 | VEÍCULO: PAS/ONIBUS<br>MARCA/MODELO – MERCEDES BENZ/OF 1113<br>ANO DE FABRICAÇÃO/MODELO: 1982/1982<br>PLACA: HQR 0998<br>CHASSI: 34405811593238<br>COR: BRANCA<br>COMBUSTIVEL: DIESEL | 2291 |
+| | 01 | VEÍCULO: FIAT/DOBLO CARGO<br>MARCA/MODELO: FIAT/DOBLO CARGO<br>ANO DE FABRICAÇÃO/MODELO: 2005/2005<br>PLACA: HQH 7336<br>CHASSI: 9BD22315852007860<br>COR: BRANCA<br>COMBUSTIVEL: GASOLINA<br>CÓDIGO RENAVAM 00858938600 | 6242 |
+| | 01 | VEÍCULO: PAS/MICRONIBUS<br>MARCA/MODELO: JINBEI FABUSFORMA M35<br>ANO DE FABRICAÇÃO/MODELO: 2011/2011<br>PLACA: HSH 0583<br>CHASSI: LSYHDAAB3BK001843<br>COMBUSTIVEL: GASOLINA<br>CÓDIGO RENAVAM: 00457595280 | 8765 |
+| | 01 | VEÍCULO: FIAT/UNO MILLE ECONOMY<br>MARCA/MODELO: FIAT UNO ECONOMY<br>ANO DE FABRICAÇÃO/MODELO: 2009/2010<br>PLACA: HSH 0576<br>CHASSI: 9BD15802AA6376972<br>COR: BRANCA<br>COMBUSTIVEL ALCOOL/GASOLINA<br>CÓDIGO RENAVAM: 183951522 | 8050 |
+| | 01 | VEÍCULO: PALIO FIRE<br>MARCA/MODELO: FIAT/PALIO FIRE<br>ANO DE FAB/MODELO; 2014/2014<br>PLACA: HTO 3404<br>CHASSI; 9BD17122LE5919044<br>COR: BRANCA<br>COMBUSTIVEL: ALCOOL/GASOLINA<br>RENAVAN: 01004267620 | 10453 |
+
+**Art. 2º.** Revogam-se as disposições em contrário.
+{ #art-2 }
+
+**Art. 3º.** Este decreto entra em vigor na data de sua publicação e/ou afixação.
+{ #art-3 }
+
+Batayporã-MS., 10 de outubro de 2023.
+
+Germino da Roz Silva
+{ .centro }
+
+Prefeito Municipal
+{ .centro }
+
+Publicado e afixado na forma da Lei.
+
+Gabriel Boffo da Rocha
+{ .centro }
+
+Secretário Municipal de Administração Finanças e Planejamento
+{ .centro }

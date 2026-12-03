@@ -8,6 +8,12 @@ hide:
 
 | Norma | Data | Ementa | Extração |
 |---|---|---|---|
+| [Lei nº 1462/2026](lei-1462-2026.md) | 02/12/2026 | Autoriza o Poder Executivo Municipal a repassar auxílio financeiro para a Campanha “Show de Prêmios 2026” da Associação Comercial e Empresarial de Batayporã-MS, e dá outras providências. | Diário Oficial |
+| [Lei nº 1461/2026](lei-1461-2026.md) | 02/12/2026 | Autoriza a abertura de Crédito Adicional Suplementar para o Orçamento Geral do Município de Batayporã-MS, e dá outras providências. | Diário Oficial |
+| [Lei nº 1460/2026](lei-1460-2026.md) | 02/12/2026 | Dispõe sobre abertura de crédito adicional suplementar ao orçamento anual do exercício de 2026, e da outras providências. | Diário Oficial |
+| [Lei nº 1459/2026](lei-1459-2026.md) | 02/12/2026 | Altera dispositivos da Lei Municipal nº 1.441, de 30 de junho de 2026, e dá outras providências. | Diário Oficial |
+| [Lei nº 1458/2026](lei-1458-2026.md) | 25/11/2026 | Dispõe sobre a poda, o corte, a supressão e o plantio de árvores em áreas públicas e privadas no Município de Batayporã-MS, estabelece padrões para a poda, procedimentos de autorização, preservação da vegetação, fiscalização, destinação dos resíduos e aplicação de penalidades, e dá outras providências. | Diário Oficial |
+| [Lei nº 1457/2026](lei-1457-2026.md) | 25/11/2026 | Dispõe sobre a proibição do plantio das espécies arbóreas Oiti (Licania tomentosa) e Oiticica (Licania rigida) no perímetro urbano do Município de Batayporã-MS e estabelece diretrizes para a arborização urbana e substituição por espécies adequadas. | Diário Oficial |
 | [Lei nº 1456/2026](lei-1456-2026.md) | 09/11/2026 | Dispõe sobre a autorização para doação de imóvel de propriedade do Município de Batayporã ao Estado de Mato Grosso do Sul, por meio da Secretaria de Estado de Justiça e Segurança Pública (SEJUSP), e dá outras providências. | doc |
 | [Lei nº 1455/2026](lei-1455-2026.md) | 27/10/2026 | Institui a Política Municipal de Alfabetização no âmbito do Município de Batayporã e dá outras providências. | doc |
 | [Lei nº 1454/2026](lei-1454-2026.md) | 27/10/2026 | Altera o inciso V do art. 6º da Lei Municipal n.º 1.449, de 1º de outubro de 2026, que institui, em caráter excepcional, Bonificação por Desempenho aos professores, coordenadores pedagógicos e diretores escolares em efetivo exercício na Rede Municipal de Ensino de Batayporã. | doc |

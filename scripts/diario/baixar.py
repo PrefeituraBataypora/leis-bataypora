@@ -1,0 +1,173 @@
+"""Baixa, com calma, as edições do Diário Oficial dos Municípios (Assomasul) de um período e guarda só as páginas de
+Batayporã.
+
+Para cada dia, pede a lista de edições (https://www.diariooficialms.com.br?data=DD/MM/AAAA, uma resposta pequena) e
+baixa cada PDF (ficam num armazenamento de arquivos, não no servidor do Diário). Do PDF tira, com pdftotext, as páginas
+de Batayporã: as que têm "BATAYPORÃ" e as seguintes até aparecer o cabeçalho de outro município (atos longos ocupam
+várias páginas sem repetir o cabeçalho). CPF e RG viram [omitido]. O PDF é apagado depois; fica só
+FONTES/diario/AAAA/edicoes/NNNN.json com a edição, a data, o link e o texto de cada página de Batayporã (com o número
+da página no Diário). Edições já guardadas não são baixadas de novo; o script pode parar e continuar depois.
+
+Educação com o servidor: um download por vez, PAUSA_PDF segundos entre os PDFs, PAUSA_LISTA entre as listas do dia,
+no máximo MAX_PDFS PDFs por execução, e para de vez se o servidor responder 429 ou 5xx.
+
+Uso: python3 scripts/diario/baixar.py 2021-01-01 2021-01-31
+"""
+import http.client
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+from datetime import date, timedelta
+from pathlib import Path
+
+FONTES = Path.home() / "Documents/leis-bataypora-fontes/diario"
+LISTA = "https://www.diariooficialms.com.br?data={}"
+UA = "Mozilla/5.0 (compatible; leitor-de-diario/1.0)"
+PAUSA_PDF, PAUSA_LISTA, MAX_PDFS = 60, 5, 40
+
+CPF = re.compile(r"(CPF(?:/MF|\s*\(MF\))?\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|[:\-–])?\s*)(\d[\d.\-/ ]{9,16}\d)", re.I)  # aceita "661.626.961.20", "0636.615.941-69"
+RG = re.compile(r"((?:\bRG\b\.?|\bR\.G\.|C[ée]dula de Identidade(?: RG)?)\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|:)?\s*)"
+                r"(\d[\d.\-xX ]{3,}\d)", re.I)
+CPF_SOLTO = re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b|\b\d{3}\.\d{3}\.\d{3}\s?/\s?\d{2}\b")
+CPF_TABELA = re.compile(r"(?<![\d.,/])\d{3}\.?\d{3}\.?\d{3}\s?[.\-_]{0,2}\s?\d{2}(?![\d,]|\.\d)")  # coluna de CPF
+# em tabela, com separador trocado ou sobrando: "038.672.611.-64", "050.418.501_27", "100.305.391- 29", "013212011 92"
+DEZ = re.compile(r"(?<![\w.,/])\d{10}(?![\w]|[.,/]\d)")  # CPF que perdeu o zero inicial numa coluna de tabela ("4831244198")
+ONZE = re.compile(r"(?<![\d.,/])\d{11}(?!\d|[.,/]\d)")  # CPF sem pontuação, como no nome de MEI ("FULANO 04418959130")
+RG_SSP = re.compile(r"\b\d[\d.\-]{3,}\d(?=\s*[-/]?\s*SSP)", re.I)  # RG solto: "001346356/SSP/MS", "541.801 SSP/MS"
+CPF_PARCIAL = re.compile(r"(?<![0-9A-Za-z_*])(?=[\d.X*\-–\s]{0,8}[X*])(?:[\dX*]{3}\s?\.?\s?[\dX*]{3}\.?\s?[\dX*]{3}\s?[-–]?\s?[\dX*]{1,2}|[\dX*]{1,3}\.[\dX*]{3}\.[\dX*]{2,3})(?![\w*])", re.I)  # já mascarado pela prefeitura: "803.XXX.XXX-91", "***.289.846-**", "2.***.**9", "041 .XXX.XXX-86", "964.XXX.\nXXX-91"
+CPF_ASTER = re.compile(r"(CPF(?:/MF)?\s*(?:n[º°o.]*)?\s*[:\-–]?\s*)([\d*Xx](?=[\d*Xx.\-–/ ]*\d)[\d*Xx.\-–/ ]{5,}[\d*Xx])")  # mascarado só em parte: "CPF:***326.884.*** - **"
+BATAYPORA = re.compile(r"BATAYPOR[ÃA]", re.I)
+OUTRO = re.compile(r"(PREFEITURA|C[ÂA]MARA) MUNICIPAL\s+DE\s+(?!BATAYPOR)[A-ZÀ-Ú]", re.I)
+
+
+class Parar(Exception):
+    pass
+
+
+def omitir(t):
+    t = CPF.sub(lambda m: m.group(1) + "[omitido]", t)
+    t = CPF_ASTER.sub(lambda m: m.group(1) + "[omitido]", t)
+    t = RG.sub(lambda m: m.group(1) + "[omitido]", t)
+    t = RG_SSP.sub("[omitido]", t)
+    t = CPF_PARCIAL.sub("[omitido]", t)
+    t = CPF_TABELA.sub("[omitido]", t)
+    t = ONZE.sub("[omitido]", t)
+    t = DEZ.sub("[omitido]", t)
+    return CPF_SOLTO.sub("[omitido]", t)
+
+
+def pedir(url, xhr=False):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **({"X-Requested-With": "XMLHttpRequest"} if xhr else {})})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code == 429 or e.code >= 500:
+            raise Parar(f"servidor respondeu {e.code} em {url}")
+        raise
+    except (http.client.IncompleteRead, urllib.error.URLError, ConnectionError, TimeoutError) as e:
+        # conexão caiu no meio: no PDF de 09/06/2026 o urllib parava sempre no mesmo byte e o curl baixava inteiro.
+        # Espera e tenta uma vez com o curl; se falhar, para.
+        print(f"  conexão falhou ({type(e).__name__}); nova tentativa com curl em {PAUSA_PDF}s", flush=True)
+        time.sleep(PAUSA_PDF)
+        cmd = ["curl", "-sSf", "--max-time", "300", "-A", UA] + (["-H", "X-Requested-With: XMLHttpRequest"] if xhr else []) + [url]
+        r = subprocess.run(cmd, capture_output=True)
+        if r.returncode != 0:
+            raise Parar(f"conexão falhou em {url}: {type(e).__name__}; curl: {r.stderr.decode().strip()}")
+        return r.stdout
+
+
+def edicoes_do_dia(d):
+    html = pedir(LISTA.format(d.strftime("%d/%m/%Y")), xhr=True).decode("utf-8", "replace")
+    out = []
+    for m in re.finditer(r'href="(https://[^"]+\.pdf)".*?<i class="fas fa-file-pdf"></i>\s*([^<]+?)\s*<span', html, re.S):
+        titulo = re.sub(r"\s+", " ", m.group(2)).strip()  # "2764 - 13-01-21" ou "4229 - 30-11-2026 - SUPLEMENTO"
+        n = re.match(r"(\d+)", titulo)
+        out.append({"url": m.group(1), "titulo": titulo, "edicao": int(n.group(1)) if n else None})
+    return out
+
+
+def numero_pagina(texto):
+    """Número da página do Diário: o número sozinho no fim da última linha com texto (rodapé)."""
+    linhas = [l for l in texto.splitlines() if l.strip()]
+    for l in reversed(linhas[-3:]):
+        m = re.search(r"(?:^|\s)(\d{1,4})\s*$", l)
+        if m:
+            return int(m.group(1))
+    return None
+
+
+def paginas_bataypora(pdf):
+    info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout
+    total = int(re.search(r"Pages:\s+(\d+)", info).group(1))
+    txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout.split("\f")
+    escolhidas = escolher(list(enumerate(txt[:total], 1)))
+    return total, [{"pagina_pdf": i, "pagina_diario": numero_pagina(txt[i - 1]), "texto": omitir(txt[i - 1])}
+                   for i in escolhidas]
+
+
+def sumario(t):
+    """A capa das edições recentes traz um SUMÁRIO com todos os municípios, Batayporã inclusive."""
+    return bool(re.search(r"SUM[ÁA]RIO", t)) and len(re.findall(r"Prefeitura Municipal de", t, re.I)) >= 3
+
+
+def escolher(pags):
+    """[(página do PDF, texto)] -> páginas de Batayporã: as que citam Batayporã (menos o sumário) e até 10 seguintes,
+    contíguas, até aparecer o cabeçalho de outro município. Também usado por textos.py sobre as páginas já guardadas."""
+    escolhidas, seguindo, anterior = [], 0, None
+    for i, t in pags:
+        if anterior is not None and i != anterior + 1:
+            seguindo = 0
+        anterior = i
+        if BATAYPORA.search(t) and not sumario(t):
+            seguindo = 10  # até 10 páginas de continuação sem cabeçalho
+            escolhidas.append(i)
+        elif seguindo and not OUTRO.search(t) and not sumario(t):
+            seguindo -= 1
+            escolhidas.append(i)
+        else:
+            seguindo = 0
+    return escolhidas
+
+
+def main():
+    ini, fim = (date.fromisoformat(a) for a in sys.argv[1:3])
+    baixados = 0
+    d = ini
+    try:
+        while d <= fim:
+            pasta = FONTES / str(d.year) / "edicoes"
+            pasta.mkdir(parents=True, exist_ok=True)
+            lista = edicoes_do_dia(d)
+            time.sleep(PAUSA_LISTA)
+            for e in lista:
+                nome = re.sub(r"\W+", "-", e["titulo"]).strip("-")
+                destino = pasta / f"{nome}.json"
+                if destino.exists():
+                    continue
+                if baixados >= MAX_PDFS:
+                    raise Parar(f"limite de {MAX_PDFS} PDFs por execução")
+                if baixados:
+                    time.sleep(PAUSA_PDF)
+                with tempfile.TemporaryDirectory() as tmp:
+                    pdf = Path(tmp) / "e.pdf"
+                    pdf.write_bytes(pedir(e["url"]))
+                    tamanho = pdf.stat().st_size
+                    total, pags = paginas_bataypora(pdf)
+                baixados += 1
+                destino.write_text(json.dumps({**e, "data": d.isoformat(), "tamanho": tamanho, "paginas_total": total,
+                                               "paginas": pags}, ensure_ascii=False, indent=1))
+                print(f"{d} {e['titulo']}: {tamanho / 1e6:.1f} MB, {total} págs., {len(pags)} de Batayporã", flush=True)
+            d += timedelta(days=1)
+    except Parar as p:
+        print("PARADO:", p, "— continue depois a partir de", d)
+    print(f"fim: {baixados} PDFs baixados")
+
+
+if __name__ == "__main__":
+    main()

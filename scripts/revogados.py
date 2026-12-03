@@ -4,7 +4,7 @@ próximo artigo, fica com a classe .revogado (CSS em docs/stylesheets/extra.css)
 Acha os artigos pelas notas que já explicam a revogação:
   - nota logo depois do artigo: "Revogado", "Artigo revogado", "Revogado pela ...";
   - nota no topo que cita os artigos com link (#art-N): "Art. 4º revogado", "Parcialmente revogada ...".
-Lei revogada por inteiro (nota "Lei revogada" no topo): todo o texto da lei é riscado, menos as notas.
+Lei revogada por inteiro (nota "Lei revogada" ou "Decreto revogado" no topo): todo o texto da lei é riscado, menos as notas.
 
 Pode rodar de novo sobre páginas prontas sem mudar nada. Rode depois de montar as páginas (montar.py, indice.py).
 Uso: python scripts/revogados.py [páginas .md ...]   (sem argumentos: todas as páginas de docs/)
@@ -75,7 +75,7 @@ def aplicar(pagina: Path) -> bool:
     original = pagina.read_text()
     texto = original.rstrip("\n")  # sem a quebra do fim do arquivo, o último parágrafo é tratado como os outros
     bs = texto.split("\n\n")
-    if any(b.startswith('!!! danger "Lei revogada"') for b in bs):
+    if any(b.startswith(('!!! danger "Lei revogada"', '!!! danger "Decreto revogado"')) for b in bs):
         # revogada por inteiro: tudo depois da linha "Baixar:" (o corpo da lei), menos as notas
         ini = next((k for k, b in enumerate(bs) if b.startswith("Baixar: ")), None)
         if ini is not None:

@@ -1,0 +1,23 @@
+Você vai descobrir onde um decreto municipal de Batayporã-MS foi publicado no Diário Oficial (em geral o Diário Oficial dos Municípios de Mato Grosso do Sul, da Assomasul). Nesta pasta há:
+- pdf-K.txt (se houver): o texto de um PDF da pasta da prefeitura ligado ao decreto, página a página ("===== página N do PDF =====").
+- pdf-K-pN-topo.png e pdf-K-pN-rodape.png (se houver): o cabeçalho e o rodapé de cada página de um PDF escaneado.
+- arquivos.txt: o nome do arquivo de onde veio cada pdf-K (o nome diz o número do decreto e se é publicação, republicação, extrato etc.).
+
+O decreto procurado é o da pasta: veja o número e o ano no nome dos arquivos em arquivos.txt.
+
+Tarefa: para cada PDF que for página do Diário Oficial com este decreto, devolva no JSON:
+- diario: o nome do diário, pelo cabeçalho: "Diário Oficial dos Municípios (Assomasul)", "Diário Oficial da União", "Diário Oficial do Estado de Mato Grosso do Sul" ou outro, como estiver escrito.
+- edicao: o número da edição ("Diário Oficial Nº 2764" -> 2764; sem pontos).
+- data: a data da edição, no cabeçalho ("Quarta-feira, 13 de janeiro de 2021" -> "2021-01-13").
+- pagina_inicial e pagina_final: o número da página do Diário (no rodapé ou no cabeçalho, não a página do PDF) onde o decreto começa e onde termina. Se o decreto ocupa uma página só, os dois são iguais. Se não der para ler o número, use 0.
+- tipo: "publicação", "republicação", "segunda publicação", "extrato", "retificação", "anulação" ou "comprovante", pelo que diz o texto da página ou o nome do arquivo.
+- arquivo: o nome do pdf-K de onde tirou (ex.: "pdf-1.txt" ou "pdf-2").
+- confirma_decreto: true se o texto, o cabeçalho ou o nome do arquivo em arquivos.txt mostram que é este decreto (número e ano) e nada na página indica que é outro decreto; false se não dá para confirmar. Nos PDFs escaneados só há o cabeçalho e o rodapé: o nome do arquivo basta para confirmar.
+
+Regras:
+1. Só valem os dados escritos na página. Não invente edição, data nem página; se o PDF não for página do Diário Oficial (ex.: o decreto assinado, sem o cabeçalho do Diário), não o inclua.
+   Exceção: o comprovante de envio da matéria ao sistema da Assomasul ("Matéria publicada no Diário Oficial da Associação dos Municípios de Mato Grosso do Sul - ASSOMASUL, no dia DD/MM/AAAA", "Número da edição: não gerado ainda") entra com tipo "comprovante", a data que ele diz, edicao 0 e páginas 0 (se trouxer o número da edição, use-o).
+2. Só conta a publicação do próprio decreto (o texto dele, um extrato, uma retificação ou uma republicação dele). Um ato de outro órgão que só cita o decreto (ex.: portaria federal ou estadual que reconhece a situação de emergência decretada pelo município) não é publicação do decreto: não o inclua e explique em "observacoes".
+3. Se dois PDFs forem a mesma publicação (mesma edição e página), devolva uma só vez.
+4. Diferenças e dúvidas (data da edição anterior à do decreto, número de página ilegível, outro decreto na página) vão em "observacoes".
+5. Não execute comandos; só leia os arquivos desta pasta e responda no JSON. Não peça confirmação.

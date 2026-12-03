@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "edicao": {"type": "integer"},
+    "data": {"type": "string", "description": "AAAA-MM-DD"},
+    "atos": {"type": "array", "items": {"type": "object", "properties": {
+      "orgao": {"type": "string", "enum": ["Prefeitura", "Câmara"]},
+      "tipo": {"type": "string"},
+      "numero": {"type": ["string", "null"]},
+      "ano": {"type": ["integer", "null"]},
+      "data_ato": {"type": ["string", "null"], "description": "AAAA-MM-DD"},
+      "ementa": {"type": "string"},
+      "pagina_inicial": {"type": "integer"},
+      "pagina_final": {"type": "integer"},
+      "ato_referido": {"type": ["object", "null"], "properties": {
+        "tipo": {"type": "string"}, "numero": {"type": ["string", "null"]}, "ano": {"type": ["integer", "null"]}}},
+      "republicacao": {"type": "boolean"}},
+      "required": ["orgao", "tipo", "numero", "ano", "data_ato", "ementa", "pagina_inicial", "pagina_final", "ato_referido", "republicacao"]}}
+  },
+  "required": ["edicao", "data", "atos"]
+}

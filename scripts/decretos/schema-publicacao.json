@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "numero": {"type": "integer"},
+    "publicacoes": {"type": "array", "items": {"type": "object", "properties": {
+      "diario": {"type": "string"},
+      "edicao": {"type": "integer"},
+      "data": {"type": "string", "description": "AAAA-MM-DD"},
+      "pagina_inicial": {"type": "integer"},
+      "pagina_final": {"type": "integer"},
+      "tipo": {"type": "string"},
+      "arquivo": {"type": "string"},
+      "confirma_decreto": {"type": "boolean"}},
+      "required": ["diario", "edicao", "data", "pagina_inicial", "pagina_final", "tipo", "arquivo", "confirma_decreto"]}},
+    "observacoes": {"type": "array", "items": {"type": "string"}}
+  },
+  "required": ["numero", "publicacoes", "observacoes"]
+}
