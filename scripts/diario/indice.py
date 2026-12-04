@@ -61,6 +61,8 @@ def _indice():
                     r"sem (o )?(texto|corpo)|s[óo] (o )?t[íi]tulo|apenas (o )?t[íi]tulo|n[ãa]o h[áa] texto|n[ãa]o consta|t[íi]tulo de portaria",
                     a["ementa"], re.I)):
                 continue  # só o título, sem texto (ex.: "Portaria nº 2, de 04/01/2021" citada na assinatura de um edital)
+            if re.search(r"anula", a["tipo"], re.I):
+                continue  # aviso de anulação: a publicação anulada é marcada em correcoes.json (Decreto 45/2024, ed. 3594)
             alvo = a.get("ato_referido") or a  # retificação de outro ato: vale para o ato retificado
             if not alvo.get("numero") or not alvo.get("ano") or not str(alvo["numero"]).isdigit():
                 continue
@@ -102,10 +104,15 @@ def juntar(*listas, data_ato=None, aviso=""):
         mesma = [p for p in pubs if x["edicao"] > 0 and p["edicao"] == x["edicao"] and nome_diario(p) == nome_diario(x)
                  and abs((p["pagina_inicial"] or 0) - (x["pagina_inicial"] or 0)) <= 1]
         if chave in vistas or mesma:
-            # mesma publicação vinda de outra fonte: a anulação (correcoes.json) vale sobre a da pasta da prefeitura
+            # mesma publicação vinda de outra fonte: a anulação e a republicação (correcoes.json) valem sobre a da
+            # pasta da prefeitura (Decreto 3/2024: republicado na edição 3509)
             if x["tipo"] == "publicação sem efeito":
                 for p in mesma or [p for p in pubs if p["edicao"] == x["edicao"] and nome_diario(p) == nome_diario(x)]:
                     p["tipo"] = x["tipo"]
+            elif x["tipo"] == "republicação":
+                for p in mesma:
+                    if p["tipo"].strip().lower() == "publicação":
+                        p["tipo"] = x["tipo"]
             continue
         vistas.add(chave)
         if data_ato and x["data"] < data_ato:

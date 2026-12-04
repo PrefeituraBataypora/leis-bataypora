@@ -6,4 +6,6 @@ hide:
 
 # Portarias
 
-As portarias do Poder Executivo Municipal ainda não foram publicadas neste site.
+Portarias do Poder Executivo e da Câmara Municipal de Batayporã, transcritas das publicações no Diário Oficial dos Municípios (Assomasul).
+
+- [Portarias de 2026](2026/index.md)

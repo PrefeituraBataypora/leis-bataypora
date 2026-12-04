@@ -30,17 +30,18 @@ LISTA = "https://www.diariooficialms.com.br?data={}"
 UA = "Mozilla/5.0 (compatible; leitor-de-diario/1.0)"
 PAUSA_PDF, PAUSA_LISTA, MAX_PDFS = 60, 5, 40
 
-CPF = re.compile(r"(CPF(?:/MF|\s*\(MF\))?\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|[:\-–])?\s*)(\d[\d.\-/ ]{9,16}\d)", re.I)  # aceita "661.626.961.20", "0636.615.941-69"
+CPF = re.compile(r"(CPF(?:/MF|\s*\(MF\))?\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|[:\-–])?\s*)(\d[\d.\-/ ]{9,16}\d)", re.I)  # aceita "123.456.789.10", "0123.456.789-10"
 RG = re.compile(r"((?:\bRG\b\.?|\bR\.G\.|C[ée]dula de Identidade(?: RG)?)\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|:)?\s*)"
                 r"(\d[\d.\-xX ]{3,}\d)", re.I)
 CPF_SOLTO = re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b|\b\d{3}\.\d{3}\.\d{3}\s?/\s?\d{2}\b")
+DV_SOBRA = re.compile(r"\[omitido\]-[ \t-]*\n?[ \t-]*\d{1,2}(?!\d)|\[omitido\]-(?=[ \t]*\n)")
 CPF_TABELA = re.compile(r"(?<![\d.,/])\d{3}\.?\d{3}\.?\d{3}\s?[.\-_]{0,2}\s?\d{2}(?![\d,]|\.\d)")  # coluna de CPF
-# em tabela, com separador trocado ou sobrando: "038.672.611.-64", "050.418.501_27", "100.305.391- 29", "013212011 92"
-DEZ = re.compile(r"(?<![\w.,/])\d{10}(?![\w]|[.,/]\d)")  # CPF que perdeu o zero inicial numa coluna de tabela ("4831244198")
-ONZE = re.compile(r"(?<![\d.,/])\d{11}(?!\d|[.,/]\d)")  # CPF sem pontuação, como no nome de MEI ("FULANO 04418959130")
-RG_SSP = re.compile(r"\b\d[\d.\-]{3,}\d(?=\s*[-/]?\s*SSP)", re.I)  # RG solto: "001346356/SSP/MS", "541.801 SSP/MS"
-CPF_PARCIAL = re.compile(r"(?<![0-9A-Za-z_*])(?=[\d.X*\-–\s]{0,8}[X*])(?:[\dX*]{3}\s?\.?\s?[\dX*]{3}\.?\s?[\dX*]{3}\s?[-–]?\s?[\dX*]{1,2}|[\dX*]{1,3}\.[\dX*]{3}\.[\dX*]{2,3})(?![\w*])", re.I)  # já mascarado pela prefeitura: "803.XXX.XXX-91", "***.289.846-**", "2.***.**9", "041 .XXX.XXX-86", "964.XXX.\nXXX-91"
-CPF_ASTER = re.compile(r"(CPF(?:/MF)?\s*(?:n[º°o.]*)?\s*[:\-–]?\s*)([\d*Xx](?=[\d*Xx.\-–/ ]*\d)[\d*Xx.\-–/ ]{5,}[\d*Xx])")  # mascarado só em parte: "CPF:***326.884.*** - **"
+# em tabela, com separador trocado ou sobrando: "123.456.789.-10", "123.456.789_10", "123.456.789- 10", "123456789 10"
+DEZ = re.compile(r"(?<![\w.,/])\d{10}(?![\w]|[.,/]\d)")  # CPF que perdeu o zero inicial numa coluna de tabela ("1234567890")
+ONZE = re.compile(r"(?<![\d.,/])\d{11}(?!\d|[.,/]\d)")  # CPF sem pontuação, como no nome de MEI ("FULANO 12345678910")
+RG_SSP = re.compile(r"\b\d[\d.\-]{3,}\d(?=\s*[-/]?\s*SSP)", re.I)  # RG solto: "001234567/SSP/MS", "123.456 SSP/MS"
+CPF_PARCIAL = re.compile(r"(?<![0-9A-Za-z_*])(?=[\d.X*\-–\s]{0,8}[X*])(?:[\dX*]{3}\s?\.?\s?[\dX*]{3}\.?\s?[\dX*]{3}\s?[-–]?\s?[\dX*]{1,2}|[\dX*]{1,3}\.[\dX*]{3}\.[\dX*]{2,3})(?![\w*])", re.I)  # já mascarado pela prefeitura: "123.XXX.XXX-10", "***.456.789-**", "1.***.**0", "012 .XXX.XXX-10", "123.XXX.\nXXX-10"
+CPF_ASTER = re.compile(r"(CPF(?:/MF)?\s*(?:n[º°o.]*)?\s*[:\-–]?\s*)([\d*Xx](?=[\d*Xx.\-–/ ]*\d)[\d*Xx.\-–/ ]{5,}[\d*Xx])")  # mascarado só em parte: "CPF:***456.789.*** - **"
 BATAYPORA = re.compile(r"BATAYPOR[ÃA]", re.I)
 OUTRO = re.compile(r"(PREFEITURA|C[ÂA]MARA) MUNICIPAL\s+DE\s+(?!BATAYPOR)[A-ZÀ-Ú]", re.I)
 
@@ -58,7 +59,9 @@ def omitir(t):
     t = CPF_TABELA.sub("[omitido]", t)
     t = ONZE.sub("[omitido]", t)
     t = DEZ.sub("[omitido]", t)
-    return CPF_SOLTO.sub("[omitido]", t)
+    t = CPF_SOLTO.sub("[omitido]", t)
+    # dígitos verificadores que ficaram depois da máscara, às vezes na linha seguinte ("CPF nº [omitido]-" / "53")
+    return DV_SOBRA.sub("[omitido]", t)
 
 
 def pedir(url, xhr=False):

@@ -1,0 +1,58 @@
+"""Recorta do texto do Diário Oficial (FONTES/diario/AAAA/texto) as portarias de Batayporã listadas pelo Gemini em
+FONTES/diario/AAAA/atos, já com CPF/RG mascarados por scripts/diario/textos.py.
+
+Uso: python3 scripts/portarias/extrair.py 2026 01   -> imprime cada portaria do mês, crua, para conferência
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+FONTES = Path.home() / "Documents/leis-bataypora-fontes/diario"
+LIXO = re.compile(r"^(=====|Diário Oficial Nº|ASSOCIAÇÃO DOS MUNIC|ASSOMASUL$|www\.diariooficialms|\d{1,4}$|PREFEITURA MUNICIPAL DE$|"
+                  r"BATAYPOR[ÃA]$|_{5,})")
+
+
+def paginas(texto):
+    """{página do Diário: [linhas]} a partir dos marcadores "===== página N do Diário"."""
+    pg, out = None, {}
+    for l in texto.split("\n"):
+        m = re.match(r"===== página (\d+) do Diário", l)
+        if m:
+            pg = int(m.group(1))
+            out[pg] = []
+        elif pg is not None:
+            out[pg].append(l)
+    return out
+
+
+def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
+    """Linhas da portaria nº numero entre as páginas ini e fim+1, do título até "Matéria enviada por"."""
+    pgs = paginas((FONTES / re.search(r"-(\d{4})(-|$)", arquivo).group(1) / "texto" / f"{arquivo}.txt").read_text())
+    linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, [])]
+    linhas = [l for l in linhas if l and not LIXO.match(l)]
+    tit = re.compile(rf"PORTARIA\s+(N[º°o]?\.?\s*)?0*{numero}\b", re.I)
+    for i, l in enumerate(linhas):
+        if tit.search(l) and not re.search(r"\b(da|na|pela|a) Portaria", l[:tit.search(l).start()], re.I):
+            j = next((k for k in range(i + 1, len(linhas)) if linhas[k].startswith("Matéria enviada por")), None)
+            if j is None:
+                continue
+            # o cabeçalho da secretaria ("SECRETARIA ... - DEPARTAMENTO DE" / "HUMANOS") fica antes do título
+            return linhas[i:j]
+    return None
+
+
+def portarias(ano, mes):
+    for f in sorted((FONTES / ano / "atos").glob(f"*-{mes}-{ano}*.json")):
+        for a in json.loads(f.read_text())["atos"]:
+            if a["tipo"].strip().lower() == "portaria" and str(a.get("numero") or "").isdigit():
+                yield f.stem, a
+
+
+if __name__ == "__main__":
+    ano, mes = sys.argv[1], sys.argv[2]
+    for arq, a in portarias(ano, mes):
+        r = recorte(arq, int(a["numero"]), a["pagina_inicial"], a["pagina_final"] or a["pagina_inicial"])
+        print(f"##### {arq} portaria {a['numero']} ({a.get('orgao')}) págs. {a['pagina_inicial']}-{a['pagina_final']}")
+        print("\n".join(r) if r else "!!! NÃO ACHADA")
+        print()
