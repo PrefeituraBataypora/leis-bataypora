@@ -97,16 +97,26 @@ def juntar(*listas, data_ato=None, aviso=""):
         comprovante = x["tipo"].strip().lower() == "comprovante"  # envio à Assomasul: tem a data, mas não a edição
         chave = (nome_diario(x), x["edicao"], x["pagina_inicial"]) if x["edicao"] > 0 else (nome_diario(x), x["data"])
         if (not x["confirma_decreto"] or (x["edicao"] <= 0 and not comprovante)
-                or not re.match(r"\d{4}-\d\d-\d\d$", x["data"]) or chave in vistas):
+                or not re.match(r"\d{4}-\d\d-\d\d$", x["data"])):
             continue
-        if x["edicao"] > 0 and any(p["edicao"] == x["edicao"] and nome_diario(p) == nome_diario(x)
-                                   and abs((p["pagina_inicial"] or 0) - (x["pagina_inicial"] or 0)) <= 1 for p in pubs):
-            continue  # mesma publicação, com a página lida um pouco diferente por outra fonte
+        mesma = [p for p in pubs if x["edicao"] > 0 and p["edicao"] == x["edicao"] and nome_diario(p) == nome_diario(x)
+                 and abs((p["pagina_inicial"] or 0) - (x["pagina_inicial"] or 0)) <= 1]
+        if chave in vistas or mesma:
+            # mesma publicação vinda de outra fonte: a anulação (correcoes.json) vale sobre a da pasta da prefeitura
+            if x["tipo"] == "publicação sem efeito":
+                for p in mesma or [p for p in pubs if p["edicao"] == x["edicao"] and nome_diario(p) == nome_diario(x)]:
+                    p["tipo"] = x["tipo"]
+            continue
         vistas.add(chave)
         if data_ato and x["data"] < data_ato:
             print(f"AVISO: {aviso} de {data_ato} publicado em {x['data']} (edição {x['edicao']})")
         pubs.append(x)
-    return pubs
+    # comprovante de envio (sem edição) é redundante quando uma edição de até 7 dias antes ou depois já foi achada
+    # (Decreto 44/2026: mesmo dia; Decretos 91 e 92/2025: comprovante de 22/12, edição de 19/12)
+    from datetime import date
+    datas = [date.fromisoformat(x["data"]) for x in pubs if x["edicao"] > 0]
+    return [x for x in pubs if not (x["tipo"].strip().lower() == "comprovante"
+                                    and any(abs((date.fromisoformat(x["data"]) - d).days) <= 7 for d in datas))]
 
 
 def paginas(x):

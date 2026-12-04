@@ -31,8 +31,14 @@ COLUNAS = re.compile(r"\S\s{5,}\S")  # linha de tabela: colunas separadas por 5+
 LARGA = 95  # linha quebrada pela largura da coluna: a seguinte continua o mesmo parágrafo
 
 
+def ano_ed(edicao):
+    """Ano da edição pelo nome ("3759-16-01-2025" -> "2025"): um decreto de 2024 pode sair numa edição de 2025."""
+    return re.search(r"\d\d-\d\d-(\d{4})", edicao).group(1)
+
+
+
 def linhas_do_ato(ano, edicao, tipo, n):
-    L = (baixar.FONTES / ano / "texto" / f"{edicao}.txt").read_text().split("\n")
+    L = (baixar.FONTES / ano_ed(edicao) / "texto" / f"{edicao}.txt").read_text().split("\n")
     num = f"1\\.{str(n)[1:]}" if tipo == "lei" and n >= 1000 else f"0*{n}"
     i = next(k for k, l in enumerate(L) if re.match(rf"\s*{tipo.capitalize()} nº\.?\s*{num}\s*,\s*de", l))
     out = []
@@ -137,7 +143,7 @@ def corpo_md(linhas, tipo):
 
 
 def pagina_lei(n, ano, edicao, ini, fim, md, ementa):
-    info = __import__("json").loads((baixar.FONTES / ano / "edicoes" / f"{edicao}.json").read_text())
+    info = __import__("json").loads((baixar.FONTES / ano_ed(edicao) / "edicoes" / f"{edicao}.json").read_text())
     m = re.search(r"de (\d{1,2})º? de (\w+) de (\d{4})", md.split("\n")[0])
     data = f"{m.group(3)}-{MESES.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}"
     d = info["data"]

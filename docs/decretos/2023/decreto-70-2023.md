@@ -5,6 +5,12 @@ ementa: "Declara de utilidade pública para fins de desapropriação amigável o
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 070.2023-DESAPROPRIAÇÃO DE BEM IMÓVEL-DR. DJALMA QUE FEZ.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3464
+    data: 2023-11-13
+    paginas: "págs. 52 a 53"
+    tipo: "publicação"
 hide:
   - toc
 ---
@@ -12,6 +18,8 @@ hide:
 # Decreto nº 70/2023
 
 > Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel na forma como menciona, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3464, de 13/11/2023, págs. 52 a 53.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-70-2023/decreto-70-2023.pdf), e **ainda em revisão**.

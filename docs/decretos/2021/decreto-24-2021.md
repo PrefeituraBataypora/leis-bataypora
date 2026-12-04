@@ -15,7 +15,7 @@ publicacao:
   - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 2786
     data: 2021-02-12
-    paginas: "págs. 92 a 93"
+    paginas: "pág. 92"
     tipo: "republicação"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42800/2786---12-02-21.pdf#page=92"
 hide:
@@ -27,7 +27,7 @@ hide:
 > Determina Ponto Facultativo nas Repartições Públicas Municipais, e dá outras providências.
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2785, de 11/02/2021, págs. 83 a 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42756/2785---11-02-21.pdf#page=83){ target="_blank" rel="noopener" }.  
-**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2786, de 12/02/2021, págs. 92 a 93](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42800/2786---12-02-21.pdf#page=92){ target="_blank" rel="noopener" }.
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2786, de 12/02/2021, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42800/2786---12-02-21.pdf#page=92){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

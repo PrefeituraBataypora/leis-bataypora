@@ -15,8 +15,8 @@ publicacao:
   - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 2789
     data: 2021-02-19
-    paginas: "págs. 198 a 199"
-    tipo: "republicação"
+    paginas: "pág. 198"
+    tipo: "segunda publicação"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43088/2789---19-02-21.pdf#page=198"
 hide:
   - toc
@@ -27,7 +27,7 @@ hide:
 > Designa membros da Comissão Avalia Reurb - Regularização Fundiária do Município de Batayporã-MS, e dá outras providências.
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2787, de 17/02/2021, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42864/2787---17-02-21.pdf#page=90){ target="_blank" rel="noopener" }.  
-**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2789, de 19/02/2021, págs. 198 a 199](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43088/2789---19-02-21.pdf#page=198){ target="_blank" rel="noopener" }.
+**Segunda publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2789, de 19/02/2021, pág. 198](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43088/2789---19-02-21.pdf#page=198){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-28-2021/decreto-28-2021.pdf), e **ainda em revisão**.

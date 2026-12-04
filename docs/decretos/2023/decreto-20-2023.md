@@ -5,6 +5,17 @@ ementa: "Declara “Situação de Emergência” no Município de Batayporã, af
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 020.2023-SITUAÇÃO DE EMERGENCIA-CHUVAS DIA 28.02.2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3299
+    data: 2023-03-15
+    paginas: "págs. 170 a 171"
+    tipo: "publicação"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3325
+    data: 2023-04-24
+    paginas: "pág. 75"
+    tipo: "republicação"
 hide:
   - toc
 ---
@@ -12,6 +23,9 @@ hide:
 # Decreto nº 20/2023
 
 > Declara “Situação de Emergência” no Município de Batayporã, afetadas por desastre, classificado e codificado como CHUVAS INTENSAS – 1.3.2.1.4, conforme Portaria n. 260 de 02 de fevereiro de 2022, alterada pela Portaria 3.646 de 20 de setembro de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3299, de 15/03/2023, págs. 170 a 171.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) nº 3325, de 24/04/2023, pág. 75.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-20-2023/decreto-20-2023.pdf), e **ainda em revisão**.

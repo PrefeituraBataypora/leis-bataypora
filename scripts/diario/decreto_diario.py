@@ -29,16 +29,22 @@ CAMPOS = [("ENTIDADE", r"ENTIDADE"), ("Credor", r"Credor:|CREDOR"), ("Contrato",
           ("Valor", r"VALOR A CANCELAR|VALOR DO EMPENHO|VALOR"), ("Recurso", r"RECURSO")]
 
 
+def ano_ed(edicao):
+    """Ano da edição pelo nome ("3759-16-01-2025" -> "2025"): um decreto de 2024 pode sair numa edição de 2025."""
+    return re.search(r"\d\d-\d\d-(\d{4})", edicao).group(1)
+
+
+
 def empenhos(n, ano, edicao):
     """Transcreve um decreto de cancelamento de restos a pagar ("Cancela empenhos ...") do texto da edição: cabeçalho,
     ementa, preâmbulo, art. 1º com a tabela dos empenhos (ENTIDADE / Credor / EMPENHO / VALOR / RECURSO), parágrafo
     único, demais artigos, local e data, assinaturas."""
-    L = (baixar.FONTES / ano / "texto" / f"{edicao}.txt").read_text().split("\n")
+    L = (baixar.FONTES / ano_ed(edicao) / "texto" / f"{edicao}.txt").read_text().split("\n")
     i = next(k for k, l in enumerate(L) if re.match(rf"Decreto nº\.?\s*0*{n}\s*,\s*de", l.strip()))
     j = next(k for k in range(i, len(L)) if "Matéria enviada" in L[k])
-    L = [l.strip() for l in L[i:j] if l.strip()
+    L = [l.strip().replace("O P REFEITO", "O PREFEITO") for l in L[i:j] if l.strip()  # espaço do PDF (Decretos 121/2024, 12/2025)
          and not re.match(r"(Diário Oficial Nº|ASSOCIAÇÃO DOS|www\.diario|=====|\d+$)", l.strip())]
-    L = [l for x, l in enumerate(L) if x == 0 or l != L[x - 1]]  # título repetido na linha seguinte (Decreto 92/2026)
+    L = [l for x, l in enumerate(L) if x == 0 or l.strip().rstrip(".") != L[x - 1].strip().rstrip(".")]  # título repetido na linha seguinte (Decreto 92/2026)
     m = re.search(r"de (\d{1,2})º? (?:de )?(\w+) de (\d{4})", L[0])  # "de 14 outubro de 2026" (Decreto 90/2026)
     titulo = f"**Decreto nº {n}, de {int(m.group(1))} de {m.group(2).lower()} de {m.group(3)}.**"
     k = L.index("DECRETA:")
@@ -96,12 +102,12 @@ def concurso(n, ano, edicao):
     """Transcreve um decreto do concurso público (nomeação, reclassificação, nomeação sem efeito): ementa, preâmbulo,
     artigos, local e data, assinaturas e, se houver, o "ANEXO I" com uma tabela por cargo (inscrição, nome, vaga,
     condição, classificação) e, quando o Diário traz, o motivo escrito abaixo de cada candidato."""
-    L = (baixar.FONTES / ano / "texto" / f"{edicao}.txt").read_text().split("\n")
+    L = (baixar.FONTES / ano_ed(edicao) / "texto" / f"{edicao}.txt").read_text().split("\n")
     i = next(k for k, l in enumerate(L) if re.match(rf"Decreto nº\.?\s*0*{n}\s*,\s*de", l.strip()))
     j = next(k for k in range(i + 1, len(L)) if "Matéria enviada" in L[k])
-    L = [l.strip() for l in L[i:j] if l.strip()
+    L = [l.strip().replace("O P REFEITO", "O PREFEITO") for l in L[i:j] if l.strip()  # espaço do PDF (Decretos 121/2024, 12/2025)
          and not re.match(r"(Diário Oficial Nº|ASSOCIAÇÃO DOS|www\.diario|=====|\d+$)", l.strip())]
-    L = [l for x, l in enumerate(L) if x == 0 or l != L[x - 1]]  # título repetido na linha seguinte (Decreto 92/2026)
+    L = [l for x, l in enumerate(L) if x == 0 or l.strip().rstrip(".") != L[x - 1].strip().rstrip(".")]  # título repetido na linha seguinte (Decreto 92/2026)
     m = re.search(r"de (\d{1,2})º? (?:de )?(\w+) de (\d{4})", L[0])  # "de 14 outubro de 2026" (Decreto 90/2026)
     titulo = f"**Decreto nº {n}, de {int(m.group(1))} de {m.group(2).lower()} de {m.group(3)}.**"
     k = next(i for i, l in enumerate(L) if l.startswith("O PREFEITO"))
@@ -190,7 +196,7 @@ def main():
         raise SystemExit(f"o título não é o do Decreto nº {n}/{ano}")
     data = f"{ano}-{MESES.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}"
     ementa = next(l for l in md[m.end():].split("\n") if l.strip() and not l.startswith("{")).strip().strip("“”\".").rstrip(".") + "."
-    info = json.loads((baixar.FONTES / ano / "edicoes" / f"{edicao}.json").read_text())
+    info = json.loads((baixar.FONTES / ano_ed(edicao) / "edicoes" / f"{edicao}.json").read_text())
     trab = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ano / "trabalho"
     lista = trab / f"w{n:03d}" / "arquivos.txt"
     prefeitura = "; ".join(re.sub(r"^\(vazio[^)]*\)\s*|^.*?<-\s*", "", l).strip() for l in lista.read_text().splitlines()

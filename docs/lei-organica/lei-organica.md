@@ -73,7 +73,7 @@ Baixar: [PDF](../baixar/lei-organica/lei-organica.pdf){ .md-button download="lei
     | &emsp;&emsp;Seção II | DOS SERVIDORES PÚBLICOS MUNICIPAIS | [167](#art-167) a [174](#art-174) |
     | &emsp;&emsp;Seção III | DAS INFORMAÇÕES, DO DIREITO DE PETIÇÃO E DAS CERTIDÕES | [175](#art-175) |
     | TÍTULO II | DAS DISPOSIÇÕES ORGANIZACIONAIS TRANSITÓRIAS | [1](#adct-art-1) a [17](#adct-art-17) |
-    | **[Emendas](#emenda-001-1990)** | **Emendas à Lei Orgânica publicadas no PDF** | |
+    | **[Emendas](#emenda-001-1990)** | **Emendas à Lei Orgânica** (as de 1990 a 2002 publicadas no PDF; a [nº 001/2025](#emenda-001-2025), no Diário Oficial) | |
 
 **LEI ORGÂNICA DO MUNICÍPIO DE BATAYPORÃ**
 { .centro }
@@ -2230,7 +2230,10 @@ b) 54% (cinqüenta e quatro por cento) para o Executivo, entendida esta como o s
 
 § 5º - Aplica-se aos servidores ocupantes de cargo publico o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX, da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
-§ 6º - O Prefeito, os Vereadores e os Secretários Municipais, serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido em qualquer caso o disposto no art. 37,X e XI da CF.
+§ 6º O Prefeito, o Vice-Prefeito, os Vereadores e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, ficando autorizado o pagamento do décimo terceiro subsídio (gratificação natalina), observados os limites do art. 37, X e XI, da Constituição Federal, bem como o art. 29, VI, da CF88.
+
+!!! info "Redação dada pela Emenda nº 001/2025"
+    § 6º com redação dada pela [Emenda à Lei Orgânica nº 001/2025, art. 1º](#emenda-001-2025), que produz efeitos a partir da legislatura seguinte à sua publicação. A redação anterior, acrescentada pela [Emenda nº 007/2002, art. 11](#emenda-007-2002), era: "§ 6º - O Prefeito, os Vereadores e os Secretários Municipais, serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido em qualquer caso o disposto no art. 37,X e XI da CF."
 
 § 7º - Lei municipal poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 37, XI da CF.
 
@@ -2976,3 +2979,28 @@ Dr. Job Duarte - OAB/MS N.º 766
 Revisão:  
 Profº. Antonio Carlos Braz  
 Diretor Executivo
+
+## EMENDA Nº 001/2025, DE 15 DE SETEMBRO DE 2025 { #emenda-001-2025 .centro }
+
+!!! info "Publicação"
+    Esta emenda não está no PDF da Lei Orgânica publicado pela prefeitura; foi transcrita do Diário Oficial dos Municípios (Assomasul): [nº 3943, de 08/10/2025, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/130779/3943---08-10-2025.pdf#page=53){ target="_blank" rel="noopener" }. Foi republicada como retificação no [nº 3944, de 09/10/2025, pág. 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/130855/3944---09-10-2025.pdf#page=51){ target="_blank" rel="noopener" }, com o mesmo texto e a data do plenário alterada para 7 de outubro de 2025.
+
+**Autoria:** Vereadores Andrea Cruz, Cícero Humberto Leite, Diego Ricardy da Costa Vieira, Edson Peres Ibrahim, Fabio Vinicius Santana de Mello, João Paulo da Silva Souza, Lourival Olegário Marques Neto, Marcos da Silva Sãovesso, Máximo Carlos Guimarães Jeleznhak.
+
+“Altera a redação do §6º do art. 167 da Lei Orgânica do Município de Batayporã, para permitir a instituição do décimo terceiro subsídio aos agentes políticos municipais.”
+
+A Câmara Municipal de Batayporã, Estado de Mato Grosso do Sul, nos termos do [art. 25](#art-25) da Lei Orgânica Municipal, aprova a seguinte:
+
+EMENDA À LEI ORGÂNICA
+{ .centro }
+
+**Art. 1º** O §6º do [art. 167](#art-167) da Lei Orgânica do Município de Batayporã passa a vigorar com a seguinte redação:
+
+> “§ 6º O Prefeito, o Vice-Prefeito, os Vereadores e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, ficando autorizado o pagamento do décimo terceiro subsídio (gratificação natalina), observados os limites do art. 37, X e XI, da Constituição Federal, bem como o art. 29, VI, da CF88.”
+
+**Art. 2º** Esta Emenda entra em vigor na data de sua publicação, produzindo efeitos a partir da legislatura subsequente.
+
+Plenário das Deliberações “Erberto Flauzino de Oliveira”, em 15 de setembro de 2025.
+
+Fabio Vinicius Santana de Mello  
+Vereador

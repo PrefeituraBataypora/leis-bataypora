@@ -5,6 +5,12 @@ ementa: "Cria a Comissão Interdisciplinar Municipal de implementação da nova 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 006.2023-COMISSÃO INTERDISCIPLINAR NOVA LEI DE LICITAÇÃO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3264
+    data: 2023-01-23
+    paginas: "págs. 52 a 53"
+    tipo: "publicação"
 hide:
   - toc
 ---
@@ -12,6 +18,8 @@ hide:
 # Decreto nº 6/2023
 
 > Cria a Comissão Interdisciplinar Municipal de implementação da nova Lei de Licitações no Município de Batayporã-MS, e dispõe acerca do planejamento de transição entre as leis que regem o tema no âmbito do Poder Executivo Municipal, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3264, de 23/01/2023, págs. 52 a 53.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

@@ -5,6 +5,12 @@ ementa: "Dispõe sobre a instituição do Núcleo da Escola Federativa do Munic�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 026.2022-IMPLANTAÇÃO DO NUCLEO-ESCOLA FEDERATIVA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3053
+    data: 2022-03-17
+    paginas: "pág. 119"
+    tipo: "publicação"
 hide:
   - toc
 ---
@@ -12,6 +18,8 @@ hide:
 # Decreto nº 26/2022
 
 > Dispõe sobre a instituição do Núcleo da Escola Federativa do Município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3053, de 17/03/2022, pág. 119.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-26-2022/decreto-26-2022.pdf), e **ainda em revisão**.

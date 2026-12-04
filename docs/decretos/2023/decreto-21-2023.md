@@ -5,6 +5,12 @@ ementa: "Nomeia a Comissão Organizadora da 42ª. Festa do Sereno do município 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 021.2023-NOMEIA COMISSÃO 42A. FESTA DO SERENO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3307
+    data: 2023-03-27
+    paginas: "pág. 157"
+    tipo: "publicação"
 hide:
   - toc
 ---
@@ -12,6 +18,8 @@ hide:
 # Decreto nº 21/2023
 
 > Nomeia a Comissão Organizadora da 42ª. Festa do Sereno do município de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3307, de 27/03/2023, pág. 157.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

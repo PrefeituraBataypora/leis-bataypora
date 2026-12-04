@@ -11,7 +11,7 @@ publicacao:
     data: 2026-10-02
     paginas: "págs. 1 a 6"
     tipo: "publicação"
-    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154124/4191---02-10-2026---SUPLEMENTO.pdf#page=1"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154059/4191---02-10-2026.pdf#page=1"
 hide:
   - toc
 ---
@@ -20,7 +20,7 @@ hide:
 
 > Institui a Política de Educação Integral em Tempo Integral no âmbito da Rede Municipal de Ensino de Batayporã/MS, estabelece diretrizes para a ampliação e qualificação da jornada escolar e dispõe sobre sua organização, acompanhamento, monitoramento e avaliação, em conformidade com a legislação educacional vigente e com o Programa Escola em Tempo Integral, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4191, de 02/10/2026, págs. 1 a 6](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154124/4191---02-10-2026---SUPLEMENTO.pdf#page=1){ target="_blank" rel="noopener" }.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4191, de 02/10/2026, págs. 1 a 6](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154059/4191---02-10-2026.pdf#page=1){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-83-2026/decreto-83-2026.pdf), e **ainda em revisão**.

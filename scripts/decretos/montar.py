@@ -131,7 +131,9 @@ def publicar_pdf(n, pdf, corpo):
         return None
     src = FONTES / "orig" / pdf
     texto = subprocess.run(["pdftotext", str(src), "-"], capture_output=True, text=True).stdout
-    if re.search(r"\d{3}\.\d{3}\.\d{3}-\d{2}|C[ée]dula de Identidade|\bRG\b", texto):
+    # CPF inteiro ou parcialmente mascarado pelo Diário (123.456.XXX-XX, ***.456.789-**) ou RG: cópia não publicada
+    if re.search(r"\d{3}\.\d{3}\.[\dXx*]{3}-[\dXx*]{2}|[Xx*]{3}\.\d{3}\.\d{3}-[\dXx*]{2}|C[ée]dula de Identidade|\bRG\b",
+                 texto):
         return None
     destino = DOCS / "assets" / slug(n) / f"{slug(n)}.pdf"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -185,6 +187,9 @@ def pagina(n, r):
     if (w / "ajustes.json").exists():
         for antes, depois in json.loads((w / "ajustes.json").read_text()):
             texto = texto.replace(antes, depois)
+    # anexos-diario.md (opcional): anexos que não estão no arquivo da prefeitura, transcritos do Diário (Decreto 5/2025)
+    if (w / "anexos-diario.md").exists():
+        texto += "\n" + (w / "anexos-diario.md").read_text().rstrip() + "\n"
     return texto, ementa
 
 

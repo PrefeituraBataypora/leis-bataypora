@@ -5,6 +5,12 @@ ementa: "Dispõe sobre a nomeação do Conselho Municipal de Acompanhamento e Co
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 078.2022-NOMEAÇÃO CONSELHO CACS FUNDEB- LEI N. 1251.2021.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3240
+    data: 2022-12-20
+    paginas: "pág. 50"
+    tipo: "publicação"
 hide:
   - toc
 ---
@@ -12,6 +18,8 @@ hide:
 # Decreto nº 78/2022
 
 > Dispõe sobre a nomeação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3240, de 20/12/2022, pág. 50.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-78-2022/decreto-78-2022.pdf), e **ainda em revisão**.

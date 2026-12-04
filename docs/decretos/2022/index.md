@@ -13,7 +13,7 @@ hide:
 | [Decreto nº 81/2022](decreto-81-2022.md) | 21/12/2022 | Dispõe sobre nomeação dos membros do Conselho Municipal de Defesa dos Direitos da Pessoa Idosa, e dá outras providências. | — |
 | [Decreto nº 80/2022](decreto-80-2022.md) | 21/12/2022 | Fixa o Valor de Referência Municipal – VR para o Exercício Financeiro do ano de 2023, e dá outras providências. | — |
 | [Decreto nº 79/2022](decreto-79-2022.md) | 19/12/2022 | Dispõe sobre a composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências. | — |
-| [Decreto nº 78/2022](decreto-78-2022.md) | 19/12/2022 | Dispõe sobre a nomeação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências. | — |
+| [Decreto nº 78/2022](decreto-78-2022.md) | 19/12/2022 | Dispõe sobre a nomeação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências. | nº 3240, 20/12/2022, p. 50 |
 | [Decreto nº 77/2022](decreto-77-2022.md) | 15/12/2022 | Dispõe sobre a composição da Diretoria do Conselho Municipal de Alimentação Escolar- COMAE, e dá outras providências. | — |
 | [Decreto nº 76/2022](decreto-76-2022.md) | 15/12/2022 | Nomeia membros do Conselho Municipal de Alimentação Escolar- COMAE, e dá outras providências. | — |
 | [Decreto nº 75/2022](decreto-75-2022.md) | 15/12/2022 | Aprova a Planta Genérica de Valores dos imóveis de Batayporã/MS para fins de lançamento do IPTU e ITBI do Exercício de 2023, e dá outras providências. | nº 3238, 16/12/2022, p. 33 a 36 |
@@ -23,8 +23,8 @@ hide:
 | [Decreto nº 71/2022](decreto-71-2022.md) | 31/10/2022 | Declara Hóspedes Oficiais do Município de Batayporã-MS. | — |
 | [Decreto nº 70/2022](decreto-70-2022.md) | 17/10/2022 | Estabelece normas relativas ao encerramento da execução orçamentária e financeira do Exercício de 2022, e dá outras providências. | — |
 | [Decreto nº 69/2022](decreto-69-2022.md) | 03/10/2022 | Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências. | — |
-| [Decreto nº 68/2022](decreto-68-2022.md) | 03/10/2022 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | — |
-| [Decreto nº 67/2022](decreto-67-2022.md) | 30/09/2022 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | — |
+| [Decreto nº 68/2022](decreto-68-2022.md) | 03/10/2022 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | nº 3196, 17/10/2022, p. 35 a 36 |
+| [Decreto nº 67/2022](decreto-67-2022.md) | 30/09/2022 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | nº 3196, 17/10/2022, p. 35 |
 | [Decreto nº 66/2022](decreto-66-2022.md) | 30/09/2022 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | nº 3196, 17/10/2022, p. 34 a 35 |
 | [Decreto nº 65/2022](decreto-65-2022.md) | 30/09/2022 | Nomeia membros para comporem o Conselho Municipal dos Direitos da Mulher – CMDM, e dá outras providências. | nº 3196, 17/10/2022, p. 33 a 34 |
 | [Decreto nº 64/2022](decreto-64-2022.md) | 23/09/2022 | Regulamenta a implantação do Sistema de Gestão de Documentos Arquivísticos Eletrônicos (SIGA) no âmbito da Prefeitura Municipal de Batayporã, e dá outras providências. | nº 3186, 28/09/2022, p. 86 |
@@ -65,7 +65,7 @@ hide:
 | [Decreto nº 29/2022](decreto-29-2022.md) | 24/03/2022 | Designa os membros da Comissão Permanente de Avaliação de Bens Imóveis, e dá outras providências. | — |
 | [Decreto nº 28/2022](decreto-28-2022.md) | 24/03/2022 | Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências. | — |
 | [Decreto nº 27/2022](decreto-27-2022.md) | 16/03/2022 | Nomeia a Comissão Organizadora da 41ª. Festa do Sereno do município de Batayporã-MS, e dá outras providências. | — |
-| [Decreto nº 26/2022](decreto-26-2022.md) | 16/03/2022 | Dispõe sobre a instituição do Núcleo da Escola Federativa do Município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências. | — |
+| [Decreto nº 26/2022](decreto-26-2022.md) | 16/03/2022 | Dispõe sobre a instituição do Núcleo da Escola Federativa do Município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências. | nº 3053, 17/03/2022, p. 119 |
 | [Decreto nº 25/2022](decreto-25-2022.md) | 11/03/2022 | Torna facultativo o uso de máscaras de proteção individual no território do município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências. | — |
 | [Decreto nº 24/2022](decreto-24-2022.md) | 10/03/2022 | Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências. | — |
 | [Decreto nº 23/2022](decreto-23-2022.md) | 08/03/2022 | Altera dispositivos do Decreto nº 4, de 27 de janeiro de 2022, que adotou, no âmbito do Município de Batayporã, medidas de prevenção, voltadas à contenção da proliferação da Influenza H3N2 e disseminação do COVID-19, e dá outras providências. | — |
