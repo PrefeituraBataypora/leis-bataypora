@@ -1723,6 +1723,7 @@ nav = [
     "decretos/index.md",
     { "2026" = [
       "decretos/2026/index.md",
+      "decretos/2026/decreto-103-2026.md",
       "decretos/2026/decreto-102-2026.md",
       "decretos/2026/decreto-101-2026.md",
       "decretos/2026/decreto-100-2026.md",
