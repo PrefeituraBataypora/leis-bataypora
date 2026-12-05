@@ -1,0 +1,65 @@
+---
+title: "Portaria nº 203/2025"
+data: 2025-09-09
+ementa: "Concede Adicional de Capacitação de 5% a servidora Auxiliar e/ou Técnico de Enfermagem."
+orgao: "Prefeitura Municipal"
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3924
+    data: 2025-09-11
+    paginas: "pág. 76"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/129228/3924---11-09-2025.pdf#page=76"
+hide:
+  - toc
+---
+
+# Portaria nº 203/2025
+
+> Concede Adicional de Capacitação de 5% a servidora Auxiliar e/ou Técnico de Enfermagem.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3924, de 11/09/2025, pág. 76](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/129228/3924---11-09-2025.pdf#page=76){ target="_blank" rel="noopener" }.
+
+!!! warning "Texto em revisão"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+Baixar: [PDF](../../baixar/portarias/2025/portaria-203-2025.pdf){ .md-button download="portaria-203-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-203-2025.docx){ .md-button download="portaria-203-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-203-2025.txt){ .md-button download="portaria-203-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-203-2025.md.txt){ .md-button download="portaria-203-2025.md" }
+
+**Portaria nº 203, 09 de setembro de 2025.**
+{ .centro }
+
+**O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais, atendendo o disposto na [Lei Complementar nº-020/2012](../../plano-cargos/lc-020-2012.md), de 04/04/2012 e alterações posteriores, expede a presente portaria:
+
+**RESOLVE:**
+
+**Art. 1º** - Conceder Adicional de Capacitação à Servidora constante do Anexo Único desta Portaria, conforme previsto no artigo 49, da [Lei Complementar 020/2012](../../plano-cargos/lc-020-2012.md).
+
+**Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
+
+**Art. 3º** Esta portaria entrará em vigor nesta data, retroagindo seus efeitos a partir de 01/08/2025, revogando-se as disposições em contrário.
+
+Prefeitura Municipal de Batayporã-MS., aos nove dias do mês de setembro de 2025.
+
+Germino da Roz Silva  
+Prefeito Municipal
+{ .centro }
+
+Publicado e afixado na forma da Lei.
+
+Gabril Boffo da Rocha  
+Secretário Municipal de Administração e Finanças
+{ .centro }
+
+**ANEXO ÚNICO**  
+**Portaria nº 203, 09 de setembro de 2025**
+{ .centro }
+
+| Nº de ordem | Nome | Cargo | Doc. capacitação | Acréscimo em % |
+|---|---|---|---|---|
+| 01 | Marina Cristina Ribeiro Gomes | Auxiliar E/Ou Técnico De Enfermagem | Certificado de conclusão do Curso de Pós Graduação Lato Sensu em Metodologia do Ensino de Matemática e Física. | 5% |
+
+Germino da Roz Silva  
+Prefeito Municipal
+{ .centro }

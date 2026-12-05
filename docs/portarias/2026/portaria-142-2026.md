@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4152, de 07/08/2026, págs. 61 a 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/151099/4152---07-08-2026.pdf#page=61){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4152, de 07/08/2026, págs. 61 a 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/151099/4152---07-08-2026.pdf#page=61){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-142-2026.pdf){ .md-button download="portaria-142-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-142-2026.docx){ .md-button download="portaria-142-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-142-2026.txt){ .md-button download="portaria-142-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-142-2026.md.txt){ .md-button download="portaria-142-2026.md" }
 
@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-142-2026.pdf){ .md-button dow
 
 **Art. 1º** Constitui e nomeia a Comissão Especial de Credenciamento responsável por conduzir o procedimento de credenciamento de Leiloeiros Oficiais, destinado à futura contratação para a alienação de bens móveis e/ou imóveis, pertencentes ao Patrimônio do Município de Batayporã, em conformidade com a Lei Federal nº 14.133/2021, conforme os membros abaixo relacionados.
 
-Vitória Brambila, Portaria n°85/2025, membro titular que exercerá a função de presidente da Comissão;  
+Vitória Brambila, [Portaria n°85/2025](../../portarias/2025/portaria-85-2025.md), membro titular que exercerá a função de presidente da Comissão;  
 Denise da Silva Pesqueira Passianoto, Matricula n°14/2010, membro titular;  
 Vanderlei Aparecido dos Santos Reis, Matricula n°003/2010, membro titular;  
 José Vieira Fernandes, Matricula n°011/2002, membro suplente.

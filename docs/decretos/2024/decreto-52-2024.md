@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3603, de 05/06/2024, pág. 53](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104839/3603---05-06-2024.pdf#page=53){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 3603, de 05/06/2024, pág. 53](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104839/3603---05-06-2024.pdf#page=53){ target="_blank" rel="noopener" }, porque o arquivo do decreto na pasta da prefeitura está vazio, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Observação"
     O título publicado diz “Decreto nº 52, de 06 de junho de 2024”, mas o fecho traz “Batayporã-MS, 04 de junho de 2024” e a publicação é de 05/06/2024 (edição 3603); a data considerada é 04/06/2024.

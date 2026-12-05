@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4229, de 30/11/2026, págs. 49 a 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157380/4229---30-11-2026.pdf#page=49){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4229, de 30/11/2026, págs. 49 a 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157380/4229---30-11-2026.pdf#page=49){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-188-2026.pdf){ .md-button download="portaria-188-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-188-2026.docx){ .md-button download="portaria-188-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-188-2026.txt){ .md-button download="portaria-188-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-188-2026.md.txt){ .md-button download="portaria-188-2026.md" }
 

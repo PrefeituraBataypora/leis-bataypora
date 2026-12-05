@@ -29,7 +29,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4007, de 09/01/2026, pág. 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136172/4007---09-01-2026.pdf#page=45){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4000, de 30/12/2025, págs. 69 a 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136002/4000---30-12-2025.pdf#page=69){ target="_blank" rel="noopener" }, porque este decreto ainda não está na pasta da prefeitura, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2025/decreto-95-2025.pdf){ .md-button download="decreto-95-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-95-2025.docx){ .md-button download="decreto-95-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-95-2025.txt){ .md-button download="decreto-95-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-95-2025.md.txt){ .md-button download="decreto-95-2025.md" }
 

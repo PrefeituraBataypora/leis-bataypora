@@ -152,7 +152,9 @@ def paragrafos(linhas):
         item = FUNCAO.match(l) or SECAO.fullmatch(l) or (ps and SECAO.fullmatch(ps[-1])) or (
             ps and l.isupper() and len(l) > 8 and (FUNCAO.match(ps[-1]) or re.search(r"[.;:]$", ps[-1])))
         if ps and not item and not NOVO.match(l) and (not re.search(r"([.;:]|[;,] e)$", ps[-1]) or l[:1].islower()
-                                         or l in ("e", "e;") or fim_de_frase) \
+                                         or l in ("e", "e;") or fim_de_frase
+                                         # "...196/2023, e" / "88/2024." (Portarias 84 e 85/2025)
+                                         or (ps[-1].endswith(", e") and re.match(r"\d+/\d{4}\.?$", l))) \
                 and len(re.split(r"\s{3,}", l)) < 3 and len(re.split(r"\s{3,}", ps[-1])) < 3:
             ps[-1] += " " + l
         else:
@@ -301,17 +303,12 @@ def pagina(ano, n, orgao, versoes):
     pubs = publicacoes(n, ano, orgao)
     tit = titulo(n, ano, orgao)
     s = slug(n, ano, orgao)
-    ed = indice.link({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "pagina_inicial": a["pagina_inicial"],
-                      "arquivo_edicao": arq})
-    ref = f"nº {arq[:4]}, de {br(json.loads((indice.FONTES / ano / 'atos' / f'{arq}.json').read_text())['data'])}, " \
-          f"{indice.paginas({'pagina_inicial': a['pagina_inicial'], 'pagina_final': a['pagina_final'] or a['pagina_inicial']})}"
-    fonte = f"[{ref}]({ed}){indice.NOVA_ABA}" if ed else ref
     cab = ["---", f'title: "{tit}"', *([f"data: {data}"] if data else []), f"ementa: {yaml(ementa)}",
            f"orgao: {yaml('Câmara Municipal' if orgao.lower().startswith('c') else 'Prefeitura Municipal')}",
            'extracao: "Diário Oficial dos Municípios (Assomasul)"', "revisao: pendente"] + indice.yaml_front(pubs) + [
            "hide:", "  - toc", "---", "", f"# {tit}", "", f"> {ementa}", ""] + indice.linhas_md(pubs) + [
            '!!! warning "Texto em revisão"',
-           f"    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) {fonte} e **ainda em revisão**.",
+           "    Este texto não substitui o publicado no Diário Oficial da Assomasul.",
            ""]
     if len(versoes) > 1:
         textos = {tuple(markdown(v[2]).split("\n")[2:]) for v in versoes}
@@ -363,10 +360,12 @@ def indice_ano(ano):
 
 
 def indice_geral():
-    anos = sorted((d.name for d in POR.iterdir() if d.is_dir()), reverse=True)
+    anos = sorted((d.name for d in POR.iterdir() if (d / "index.md").exists()), reverse=True)
+    qtd = {a: sum(l.startswith("| [Portaria") for l in (POR / a / "index.md").read_text().splitlines()) for a in anos}
     out = ["---", "title: Portarias", "hide:", "  - toc", "---", "", "# Portarias", "",
-           "Portarias do Poder Executivo e da Câmara Municipal de Batayporã, transcritas das publicações no Diário "
-           "Oficial dos Municípios (Assomasul).", ""] + [f"- [Portarias de {a}]({a}/index.md)" for a in anos]
+           "Portarias do Poder Executivo e da Câmara Municipal de Batayporã, separadas pelo ano de publicação. "
+           "Escolha o ano no menu ou na tabela abaixo.", "", "| Ano | Portarias |", "|---|---:|"] + \
+        [f"| [{a}]({a}/index.md) | {qtd[a] or '—'} |" for a in anos]
     (POR / "index.md").write_text("\n".join(out) + "\n")
 
 

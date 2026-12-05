@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4025, de 04/02/2026, pág. 76](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137977/4025---04-02-2026.pdf#page=76){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4025, de 04/02/2026, pág. 76](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137977/4025---04-02-2026.pdf#page=76){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
@@ -46,7 +46,7 @@ Suspende férias de servidor.
 
 **RESOLVE:**
 
-**Art. 1º** – Fica suspenso o período de gozo de férias da servidora Eduarda Gonçalves de Araujo, Lotada Na Secretaria Municipal de Educação, Cultura, Esporte E Lazer, Originalmente Prevista Para O Período de 29/01/2026 a 03/02/2026, Conforme Portaria nº 249/2025 de 11/12/2025, em virtude de licença-maternidade.
+**Art. 1º** – Fica suspenso o período de gozo de férias da servidora Eduarda Gonçalves de Araujo, Lotada Na Secretaria Municipal de Educação, Cultura, Esporte E Lazer, Originalmente Prevista Para O Período de 29/01/2026 a 03/02/2026, Conforme [Portaria nº 249/2025](../../portarias/2025/portaria-249-2025.md) de 11/12/2025, em virtude de licença-maternidade.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
 
@@ -78,7 +78,7 @@ Suspende férias de servidor.
 
 **RESOLVE:**
 
-**Art. 1º** – Fica suspenso o período de gozo de férias da servidora Eduarda Gonçalves de Araujo, Lotada Na Secretaria Municipal De Educação, Cultura, Esporte E Lazer, Originalmente Prevista Para O Período De 29/01/2026 A 27/07/2026, Conforme Portaria nº 249/2025 de 11/12/2025, em virtude de licença-maternidade.
+**Art. 1º** – Fica suspenso o período de gozo de férias da servidora Eduarda Gonçalves de Araujo, Lotada Na Secretaria Municipal De Educação, Cultura, Esporte E Lazer, Originalmente Prevista Para O Período De 29/01/2026 A 27/07/2026, Conforme [Portaria nº 249/2025](../../portarias/2025/portaria-249-2025.md) de 11/12/2025, em virtude de licença-maternidade.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
 

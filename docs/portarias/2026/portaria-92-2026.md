@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4084, de 04/05/2026, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/144679/4084---04-05-2026.pdf#page=73){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4084, de 04/05/2026, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/144679/4084---04-05-2026.pdf#page=73){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-92-2026.pdf){ .md-button download="portaria-92-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-92-2026.docx){ .md-button download="portaria-92-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-92-2026.txt){ .md-button download="portaria-92-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-92-2026.md.txt){ .md-button download="portaria-92-2026.md" }
 
@@ -42,12 +42,12 @@ CONSIDERANDO o disposto nos arts. 58 e ss, da Lei Federal n. 13.019/2014, c/c o 
 
 SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS  
 Titular: Anderson José Borges Claro, Matrícula n. 021/2014  
-Suplente: Gilmar Cezar Júnior, Portaria n. 79/2025  
+Suplente: Gilmar Cezar Júnior, [Portaria n. 79/2025](../../portarias/2025/portaria-79-2025.md)  
 SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL  
 Titular: Márcia Ribeiro Almeida, Matrícula n. 004/2011  
-Suplente: Adriana Cristina Ferroni, Portaria n. 86/2025  
+Suplente: Adriana Cristina Ferroni, [Portaria n. 86/2025](../../portarias/2025/portaria-86-2025.md)  
 SECRETARIA MUNICIPAL DE SAÚDE  
-Titular: Ludimila Mourão Michelini, Portaria n. 109/2025  
+Titular: Ludimila Mourão Michelini, [Portaria n. 109/2025](../../portarias/2025/portaria-109-2025.md)  
 Suplente: Viviane dos Santos Reis, [Portaria n. 63/2026](../../portarias/2026/portaria-63-2026.md)  
 SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA, ESPORTE E LAZER  
 Titular: Larissa Francisco Viana, Matrícula 002/2020  
@@ -57,7 +57,7 @@ Suplente: Adriana Ramos da Silva, Matrícula 010/2011
 
 § 2º As atribuições da Comissão de Seleção de Parcerias são as estabelecidas no Decreto Municipal n. 025/2017 de 21 de fevereiro de 2017.
 
-**Art. 2º** Revogam-se as disposições em contrário, e em especial a Portaria nº 102, de 4 de abril de 2025.
+**Art. 2º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 102, de 4 de abril de 2025](../../portarias/2025/portaria-102-2025.md).
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação e/ou afixação.
 

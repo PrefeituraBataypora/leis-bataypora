@@ -1555,10 +1555,15 @@ def main():
             extracao = "documento .doc da prefeitura"
             aviso = ('Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Esta lei não está publicada na '
                      f'[página de legislação da prefeitura]({LEGIS}); por isso não há PDF para conferir.')
+        copia = ""
+        if int(ANO) >= 2024:  # a partir das leis de 2024: aviso novo; o link da cópia da prefeitura fica fora do aviso
+            m = re.search(r"\[([^\]]+)\]\((\.\./\.\./assets/[^)]+)\)([^,]*)", aviso)
+            copia = f"**Cópia da prefeitura:** [{m.group(1)}]({m.group(2)}){m.group(3)}." if m else ""
+            aviso = "Este texto não substitui o publicado no Diário Oficial da Assomasul."
         cab = ["---", f'title: "{titulo}"', f"data: {r['data']}", f"ementa: {converter.yaml_str(r['ementa'])}",
                f'extracao: "{extracao}"', f"fonte_doc: {converter.yaml_str(doc if doc == DIARIO else doc + ' (arquivo da prefeitura)')}",
                "revisao: pendente", "hide:", "  - toc", "---", "", f"# {titulo}", "", f"> {r['ementa']}", "",
-               f'!!! warning "Texto em revisão"\n    {aviso}', ""]
+               f'!!! warning "Texto em revisão"\n    {aviso}', ""] + ([copia, ""] if copia else [])
         for n in NOTAS.get(num, []):
             cab += [n, ""]
         cab += [converter.botoes_download(f"{PASTA}/{slug}.md"), ""]

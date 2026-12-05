@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4148, de 03/08/2026, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150786/4148---03-08-2026.pdf#page=57){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4148, de 03/08/2026, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150786/4148---03-08-2026.pdf#page=57){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-138-2026.pdf){ .md-button download="portaria-138-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-138-2026.docx){ .md-button download="portaria-138-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-138-2026.txt){ .md-button download="portaria-138-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-138-2026.md.txt){ .md-button download="portaria-138-2026.md" }
 
@@ -50,7 +50,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-138-2026.pdf){ .md-button dow
 
 **Art. 8º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 9º** Esta Portaria entra em vigor nesta data, revogando as disposições em contrário, em especial as portarias 168/2025,086/2025 item 07, [84/2026](../../portarias/2026/portaria-84-2026.md), 189/2025, 127/2025, [53/2026](../../portarias/2026/portaria-53-2026.md), [54/2026](../../portarias/2026/portaria-54-2026.md).
+**Art. 9º** Esta Portaria entra em vigor nesta data, revogando as disposições em contrário, em especial as portarias [168/2025](../../portarias/2025/portaria-168-2025.md),[086/2025](../../portarias/2025/portaria-86-2025.md) item 07, [84/2026](../../portarias/2026/portaria-84-2026.md), [189/2025](../../portarias/2025/portaria-189-2025.md), [127/2025](../../portarias/2025/portaria-127-2025.md), [53/2026](../../portarias/2026/portaria-53-2026.md), [54/2026](../../portarias/2026/portaria-54-2026.md).
 
 Prefeitura Municipal de Batayporã-MS, aos trinta e um dias do mês de julho de 2026.
 

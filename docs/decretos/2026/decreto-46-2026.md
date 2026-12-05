@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4110, de 10/06/2026, págs. 36 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147560/4110---10-06-2026.pdf#page=36){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4110, de 10/06/2026, págs. 36 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147560/4110---10-06-2026.pdf#page=36){ target="_blank" rel="noopener" }, porque o arquivo do decreto na pasta da prefeitura está vazio, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Revogado em parte pelo Decreto nº 58/2026"
     Revogado a nomeação do candidato relacionado no Anexo I pelo [Decreto nº 58/2026](decreto-58-2026.md).

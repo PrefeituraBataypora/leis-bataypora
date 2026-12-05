@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4051, de 13/03/2026, pág. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/140059/4051---13-03-2026.pdf#page=42){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4051, de 13/03/2026, pág. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/140059/4051---13-03-2026.pdf#page=42){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-68-2026.pdf){ .md-button download="portaria-68-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-68-2026.docx){ .md-button download="portaria-68-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-68-2026.txt){ .md-button download="portaria-68-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-68-2026.md.txt){ .md-button download="portaria-68-2026.md" }
 
@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-68-2026.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Nomear LETICIA RODRIGUES SANCHES, inscrita no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº ******/SSP/SP, para exercer o Cargo em Comissão de SECRETÁRIA, da Secretaria Municipal de Saúde, a partir de 16 de março de 2026.
+**Art. 1º** Nomear LETICIA RODRIGUES SANCHES, inscrita no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº [omitido]/SSP/SP, para exercer o Cargo em Comissão de SECRETÁRIA, da Secretaria Municipal de Saúde, a partir de 16 de março de 2026.
 
 **Art. 2º** Delegar, à servidora acima, competência para, além das funções intrínsecas do cargo ora nomeado, praticar os atos de ordenadora de despesas da Secretaria da qual foi nomeada, como também ordenar as despesas do Fundo Municipal de Saúde.
 

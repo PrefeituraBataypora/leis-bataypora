@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4029, de 10/02/2026, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/138242/4029---10-02-2026.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4029, de 10/02/2026, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/138242/4029---10-02-2026.pdf#page=70){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-47-2026.pdf){ .md-button download="portaria-47-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-47-2026.docx){ .md-button download="portaria-47-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-47-2026.txt){ .md-button download="portaria-47-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-47-2026.md.txt){ .md-button download="portaria-47-2026.md" }
 
@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-47-2026.pdf){ .md-button down
 
 **Art. 1º** Designar o servidor GABRIEL BOFFO DA ROCHA, para responder INTERINAMENTE pelo cargo de SECRETÁRIO da Secretaria Municipal de Assistência Social – SMAS, no período de 9 de fevereiro de 2026 a 23 de fevereiro de 2026.
 
-**Art. 2º** º A presente designação não gera ônus para o Município e terá sua validade no período de afastamento da Secretaria Interina da pasta, designada por meio da Portaria n. 235, de 6 de novembro de 2025.
+**Art. 2º** º A presente designação não gera ônus para o Município e terá sua validade no período de afastamento da Secretaria Interina da pasta, designada por meio da [Portaria n. 235, de 6 de novembro de 2025](../../portarias/2025/portaria-235-2025.md).
 
 **Art. 3º** Delegar, ao servidor acima, competência para, além das funções intrínsecas do cargo ora nomeado, praticar os atos de ordenador de despesas da Secretaria Municipal de Assistência Social - SMAS.
 

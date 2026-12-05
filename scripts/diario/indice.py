@@ -163,7 +163,9 @@ def coluna(pubs):
     pg = paginas(x).replace("págs.", "p.").replace("pág.", "p.")
     texto = f"nº {x['edicao']}, {br(x['data'])}" + (f", {pg}" if pg else "")
     url = link(x)
-    return f"{pref}[{texto}]({url}){NOVA_ABA}" if url else pref + texto
+    # só houve a publicação tornada sem efeito, sem republicação (Portaria 18/2025)
+    aviso = " (publicação sem efeito)" if x["tipo"].strip().lower() == "publicação sem efeito" else ""
+    return (f"{pref}[{texto}]({url}){NOVA_ABA}" if url else pref + texto) + aviso
 
 
 def yaml_front(pubs):

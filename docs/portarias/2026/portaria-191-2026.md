@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4226, de 25/11/2026, págs. 1 a 2](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157165/4226---25-11-2026---SUPLEMENTO.pdf#page=1){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4226, de 25/11/2026, págs. 1 a 2](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157165/4226---25-11-2026---SUPLEMENTO.pdf#page=1){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-191-2026.pdf){ .md-button download="portaria-191-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-191-2026.docx){ .md-button download="portaria-191-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-191-2026.txt){ .md-button download="portaria-191-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-191-2026.md.txt){ .md-button download="portaria-191-2026.md" }
 
@@ -62,25 +62,25 @@ III- Micaely Cristina Morais dos Santos, ocupando o cargo comissionado de Assess
 
 IV- Agnes Hanameel de Araújo Rosa, ocupante do cargo efetivo de Assistente Administrativo, Matricula nº 012/2011, Setor de Tesouraria;
 
-V- Izabeli Moraes Gonçalves Pereira, ocupando o cargo comissionado de Assessor IV, conforme portaria nº 85/2025 de 02/04/2025, Setor de Licitação;
+V- Izabeli Moraes Gonçalves Pereira, ocupando o cargo comissionado de Assessor IV, conforme [portaria nº 85/2025](../../portarias/2025/portaria-85-2025.md) de 02/04/2025, Setor de Licitação;
 
-VI- Wesley Willian de Almeida, ocupando o cargo comissionado de Assessor IV, conforme portaria nº 85/2025 de 02/04/2025, Setor de Compras;
+VI- Wesley Willian de Almeida, ocupando o cargo comissionado de Assessor IV, conforme [portaria nº 85/2025](../../portarias/2025/portaria-85-2025.md) de 02/04/2025, Setor de Compras;
 
 VII- Julia Graciele Vrech Vidoto, ocupante do cargo efetivo de Coreógrafo, Matricula nº 013/2008, Setor de Compras;
 
 VIII- Lorena Alves dos Santos, ocupando o cargo comissionado de Assessor III, conforme [portaria nº 126/2026](../../portarias/2026/portaria-126-2026.md) de 14/07/2026, Setor de Licitação;
 
-IX- Mateus Barbosa Cruz, ocupando o cargo comissionado de Assessor V, conforme portaria nº 84/2025 de 02/04/2025, Setor de Frotas;
+IX- Mateus Barbosa Cruz, ocupando o cargo comissionado de Assessor V, conforme [portaria nº 84/2025](../../portarias/2025/portaria-84-2025.md) de 02/04/2025, Setor de Frotas;
 
-X- Vitória Brambila, ocupando o cargo comissionado de Assessor V, conforme portaria nº 85/2025 de 02/04/2025, Setor de Almoxarifado e Patrimônio;
+X- Vitória Brambila, ocupando o cargo comissionado de Assessor V, conforme [portaria nº 85/2025](../../portarias/2025/portaria-85-2025.md) de 02/04/2025, Setor de Almoxarifado e Patrimônio;
 
 XI- Dayane Alves dos Santos, servidora efetiva, Matricula nº 040/2007, ocupando o cargo comissionado de Diretor do Departamento de Contabilidade, conforme [portaria nº 113/2026](../../portarias/2026/portaria-113-2026.md) de 03/06/2026, Setor de Contabilidade;
 
-XII- Arlete Nogueira Batista, ocupando o cargo comissionado de Assessor I, conforme portaria nº 83/2025 de 02/04/2025, Setor de Obras e Infraestrutura;
+XII- Arlete Nogueira Batista, ocupando o cargo comissionado de Assessor I, conforme [portaria nº 83/2025](../../portarias/2025/portaria-83-2025.md) de 02/04/2025, Setor de Obras e Infraestrutura;
 
 XIII- Lucimara Polatti Almeida, servidora efetiva, Matricula nº 005/2002, ocupando o cargo comissionado de Controlador Geral, conforme [portaria nº 34/2026](../../portarias/2026/portaria-34-2026.md) de 03/02/2026, Setor de Controle Interno;
 
-XIV- Maria de Lourdes Pereira Azuma, servidora efetiva, Matricula nº 712, ocupando o cargo comissionado de Diretor do Departamento de Tributação, conforme portaria nº 93/2025 de 02/04/2025, Setor de Tributos;
+XIV- Maria de Lourdes Pereira Azuma, servidora efetiva, Matricula nº 712, ocupando o cargo comissionado de Diretor do Departamento de Tributação, conforme [portaria nº 93/2025](../../portarias/2025/portaria-93-2025.md) de 02/04/2025, Setor de Tributos;
 
 XV- Djalma Cesar Duarte, servidor efetivo, Matricula nº 004/2015, ocupando o cargo comissionado de Procurador Geral, conforme [portaria nº 183/2026](../../portarias/2026/portaria-183-2026.md) de 10/11/2026, Setor jurídico;
 
@@ -90,13 +90,13 @@ XVII- Dulcineia Francisco Borges, ocupando o cargo comissionado de Assessor V, c
 
 XVIII- Elaine Cristina Alves dos Santos de Oliveira, ocupante do cargo efetivo de Assistente Administrativo, Matricula nº 017/2002, Setor de Recursos Humanos;
 
-XIX- Anderson José Borges Claro, servidor efetivo, Matricula nº 021/2014, ocupando o cargo comissionado de Diretor do Departamento de Recursos Humanos, conforme portaria nº 91/2025 de 02/04/2025, Setor de Recursos Humanos;
+XIX- Anderson José Borges Claro, servidor efetivo, Matricula nº 021/2014, ocupando o cargo comissionado de Diretor do Departamento de Recursos Humanos, conforme [portaria nº 91/2025](../../portarias/2025/portaria-91-2025.md) de 02/04/2025, Setor de Recursos Humanos;
 
-XX- Thaissa Gessana Dias Giacomini, ocupando o cargo comissionado de Assessor I, conforme portaria nº 148/2025 de 30/05/2025, Setor de Educação;
+XX- Thaissa Gessana Dias Giacomini, ocupando o cargo comissionado de Assessor I, conforme [portaria nº 148/2025](../../portarias/2025/portaria-148-2025.md) de 30/05/2025, Setor de Educação;
 
-XXI- Antônio Carlos Firmino Junior, servidor efetivo, Matricula nº 007/2015, ocupando o cargo comissionado de Assessor II, conforme portaria nº 84/2025 de 02/04/2025, Setor de T. I.;
+XXI- Antônio Carlos Firmino Junior, servidor efetivo, Matricula nº 007/2015, ocupando o cargo comissionado de Assessor II, conforme [portaria nº 84/2025](../../portarias/2025/portaria-84-2025.md) de 02/04/2025, Setor de T. I.;
 
-XXII- Tarik Bocon Bocchi, ocupando de cargo comissionado de Agente de Contratação, conforme Portaria nº 12/2025, Câmara Municipal.
+XXII- Tarik Bocon Bocchi, ocupando de cargo comissionado de Agente de Contratação, conforme [Portaria nº 12/2025](../../portarias/2025/portaria-12-2025.md), Câmara Municipal.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

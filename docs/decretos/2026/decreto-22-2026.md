@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4051, de 13/03/2026, pág. 35](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/140059/4051---13-03-2026.pdf#page=35){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4051, de 13/03/2026, pág. 35](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/140059/4051---13-03-2026.pdf#page=35){ target="_blank" rel="noopener" }, porque o arquivo do decreto na pasta da prefeitura está vazio, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2026/decreto-22-2026.pdf){ .md-button download="decreto-22-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-22-2026.docx){ .md-button download="decreto-22-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-22-2026.txt){ .md-button download="decreto-22-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-22-2026.md.txt){ .md-button download="decreto-22-2026.md" }
 

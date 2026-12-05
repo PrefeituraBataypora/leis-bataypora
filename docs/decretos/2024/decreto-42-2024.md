@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3604, de 06/06/2024, pág. 56](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104903/3604---06-06-2024.pdf#page=56){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 3603, de 05/06/2024, pág. 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104839/3603---05-06-2024.pdf#page=52){ target="_blank" rel="noopener" }, porque o arquivo do decreto na pasta da prefeitura está vazio, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (06/06/2024)"
     A Retificação de Publicação no Diário Oficial nº 3604, de 06/06/2024, pág. 56, corrige o art. 1º: onde se leu “VALOR A CANCELAR – 69,48”, leia-se “VALOR A CANCELAR – 319,08”. O texto abaixo é o da publicação original.

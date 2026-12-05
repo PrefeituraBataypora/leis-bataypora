@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4105, de 02/06/2026, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147226/4105---02-06-2026.pdf#page=64){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4105, de 02/06/2026, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147226/4105---02-06-2026.pdf#page=64){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-111-2026.pdf){ .md-button download="portaria-111-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-111-2026.docx){ .md-button download="portaria-111-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-111-2026.txt){ .md-button download="portaria-111-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-111-2026.md.txt){ .md-button download="portaria-111-2026.md" }
 
@@ -40,7 +40,7 @@ Exonera servidor que especifica
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a Portaria nº 90/2025 de 02 de abril de 2025.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [Portaria nº 90/2025](../../portarias/2025/portaria-90-2025.md) de 02 de abril de 2025.
 
 **Art. 4º** Esta portaria entrará em vigor nesta data.
 

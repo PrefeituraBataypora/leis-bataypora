@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4090, de 12/05/2026, págs. 44 a 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/145242/4090---12-05-2026.pdf#page=44){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4090, de 12/05/2026, págs. 44 a 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/145242/4090---12-05-2026.pdf#page=44){ target="_blank" rel="noopener" }, porque o arquivo do decreto na pasta da prefeitura é só o modelo, sem a ementa nem a lista dos nomeados, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Revogado em parte pelo Decreto nº 65/2026"
     Revogado a nomeação da candidata Tamires Cardim Júlio para o cargo de Contador pelo [Decreto nº 65/2026](decreto-65-2026.md).

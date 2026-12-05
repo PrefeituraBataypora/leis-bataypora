@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4006, de 08/01/2026, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136145/4006---08-01-2026.pdf#page=66){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4006, de 08/01/2026, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136145/4006---08-01-2026.pdf#page=66){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
@@ -50,7 +50,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-1-2026.pdf){ .md-button downl
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial o item 15 da Portaria nº 084/2025 de 02 de abril de 2025.
+**Art. 3º** Revogam-se as disposições em contrário, em especial o item 15 da [Portaria nº 084/2025](../../portarias/2025/portaria-84-2025.md) de 02 de abril de 2025.
 
 **Art. 4º** Esta portaria entrará em vigor na data de sua publicação e/ou afixação.
 
@@ -82,7 +82,7 @@ Secretário Municipal de Administração e Finanças
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a Portaria nº 001/2025 de primeiro de janeiro de 2025.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [Portaria nº 001/2025](../../portarias/2025/portaria-1-2025.md) de primeiro de janeiro de 2025.
 
 **Art. 4º** Esta portaria entrará em vigor na data de sua publicação e/ou afixação.
 

@@ -6,11 +6,13 @@ hide:
 
 # Decretos
 
-Decretos do Poder Executivo Municipal de Batayporã, transcritos dos arquivos da prefeitura.
+Decretos do Poder Executivo Municipal de Batayporã, separados pelo ano de publicação. Escolha o ano no menu ou na tabela abaixo.
 
-- [Decretos de 2026](2026/index.md)
-- [Decretos de 2025](2025/index.md)
-- [Decretos de 2024](2024/index.md)
-- [Decretos de 2023](2023/index.md)
-- [Decretos de 2022](2022/index.md)
-- [Decretos de 2021](2021/index.md)
+| Ano | Decretos |
+|---|---:|
+| [2026](2026/index.md) | 100 |
+| [2025](2025/index.md) | 98 |
+| [2024](2024/index.md) | 124 |
+| [2023](2023/index.md) | 84 |
+| [2022](2022/index.md) | 83 |
+| [2021](2021/index.md) | 121 |

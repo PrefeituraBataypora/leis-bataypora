@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4060, de 26/03/2026, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/141278/4060---26-03-2026.pdf#page=53){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4060, de 26/03/2026, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/141278/4060---26-03-2026.pdf#page=53){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/portarias/2026/portaria-73-2026.pdf){ .md-button download="portaria-73-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-73-2026.docx){ .md-button download="portaria-73-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-73-2026.txt){ .md-button download="portaria-73-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-73-2026.md.txt){ .md-button download="portaria-73-2026.md" }
 
@@ -40,7 +40,7 @@ CONSIDERANDO que os atos normativos acima descritos, determinam a designação d
 
 **RESOLVE:**
 
-**Art. 1º** Designar, sem ônus para o município, a servidora LARISSA FRANCISCO VIANA, portadora do CPF nº [omitido] e RG nº *******/SSP/MS, como GESTORA das parcerias a serem celebradas por meio de Termo de Colaboração ou Termo de Fomento, para fins de controle e fiscalização das parcerias estabelecidas pelo Município de Batayporã com a Associação de Pais e Amigos dos Excepcionais – APAE - de Batayporã-MS, para a consecução de finalidades de interesse público e recíproco, mediante a execução de projetos previamente estabelecidos em Planos de Trabalho, nos termos da Lei Federal n. 13.019, de 31 de julho de 2014.
+**Art. 1º** Designar, sem ônus para o município, a servidora LARISSA FRANCISCO VIANA, portadora do CPF nº [omitido] e RG nº [omitido]/SSP/MS, como GESTORA das parcerias a serem celebradas por meio de Termo de Colaboração ou Termo de Fomento, para fins de controle e fiscalização das parcerias estabelecidas pelo Município de Batayporã com a Associação de Pais e Amigos dos Excepcionais – APAE - de Batayporã-MS, para a consecução de finalidades de interesse público e recíproco, mediante a execução de projetos previamente estabelecidos em Planos de Trabalho, nos termos da Lei Federal n. 13.019, de 31 de julho de 2014.
 
 **Art. 2º** Caberá à gestora das parcerias:
 

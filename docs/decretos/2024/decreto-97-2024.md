@@ -29,7 +29,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3720, de 19/11/2024, págs. 88 a 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111340/3720---19-11-2024.pdf#page=88){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 3714, de 08/11/2024, págs. 114 a 115](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111039/3714---08-11-2024.pdf#page=114){ target="_blank" rel="noopener" }, porque não há arquivo deste decreto na pasta da prefeitura, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (18/11/2024)"
     Retificação publicada no Diário Oficial dos Municípios (Assomasul) nº 3720, de 19/11/2024, págs. 88 a 90: o art. 1º passa a ter sete empenhos; sai o empenho 726/2022 (R$ 183.600,00, recurso 1.01.0000).

@@ -29,7 +29,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3720, de 19/11/2024, pág. 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111340/3720---19-11-2024.pdf#page=87){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 3714, de 08/11/2024, págs. 115 a 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111039/3714---08-11-2024.pdf#page=115){ target="_blank" rel="noopener" }, porque não há arquivo deste decreto na pasta da prefeitura, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (18/11/2024)"
     Retificação publicada no Diário Oficial dos Municípios (Assomasul) nº 3720, de 19/11/2024, pág. 87: no art. 1º, onde se leu “PREFEITURA MUNICIPAL DE BATAYPORÃ/SECEL”, leia-se “PREFEITURA MUNICIPAL DE BATAYPORÃ/SEGOV”.

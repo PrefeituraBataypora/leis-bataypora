@@ -153,6 +153,10 @@ def pagina_lei(n, ano, edicao, ini, fim, md, ementa):
     slug = f"lei-{n}-{ano}"
     # artigos com âncora, como nas outras leis
     md = re.sub(r"^(\*\*Art\. (\d+)[^*]*\*\*.*)$", lambda x: f"{x.group(1)}\n{{ #art-{x.group(2)} }}", md, flags=re.M)
+    aviso = ("Este texto não substitui o publicado no Diário Oficial da Assomasul." if int(ano) >= 2024 else  # novo aviso a partir das leis de 2024
+             f"Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº {info['edicao']}, de {d[8:]}/{d[5:7]}/{d[:4]}, {pags}]({link}){{ target=\"_blank\" rel=\"noopener\" }}, "
+             "porque esta lei ainda não está na pasta da prefeitura, e **ainda em revisão**. Esta lei não está publicada na "
+             "[página de legislação da prefeitura](https://bataypora.ms.gov.br/cidadao/legislacao-municipal).")
     texto = f"""---
 title: "Lei nº {n}/{ano}"
 data: {data}
@@ -168,7 +172,7 @@ hide:
 > {em}
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº {info['edicao']}, de {d[8:]}/{d[5:7]}/{d[:4]}, {pags}]({link}){{ target="_blank" rel="noopener" }}, porque esta lei ainda não está na pasta da prefeitura, e **ainda em revisão**. Esta lei não está publicada na [página de legislação da prefeitura](https://bataypora.ms.gov.br/cidadao/legislacao-municipal).
+    {aviso}
 
 Baixar: [PDF](../../baixar/leis-ordinarias/{ano}/{slug}.pdf){{ .md-button download="{slug}.pdf" }} [Word (.docx)](../../baixar/leis-ordinarias/{ano}/{slug}.docx){{ .md-button download="{slug}.docx" }} [Texto (.txt)](../../baixar/leis-ordinarias/{ano}/{slug}.txt){{ .md-button download="{slug}.txt" }} [Markdown (.md)](../../baixar/leis-ordinarias/{ano}/{slug}.md.txt){{ .md-button download="{slug}.md" }}
 

@@ -29,7 +29,8 @@ def paginas(texto):
 def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     """Linhas da portaria nº numero entre as páginas ini e fim+1, do título até "Matéria enviada por"."""
     pgs = paginas((FONTES / re.search(r"-(\d{4})(-|$)", arquivo).group(1) / "texto" / f"{arquivo}.txt").read_text())
-    linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, [])]
+    # sem marca solta na margem do PDF ("v" na Portaria 191/2025)
+    linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, []) if not re.fullmatch(r"\s{40,}[a-z]\s*", l)]
     linhas = [l for l in linhas if l and not LIXO.match(l)]
     tit = re.compile(rf"PORTARIA\s+(N[º°o]?\.?\s*)?0*{numero}\b", re.I)
     for i, l in enumerate(linhas):

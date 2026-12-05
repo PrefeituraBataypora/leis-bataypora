@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4044, de 04/03/2026, pág. 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139244/4044---04-03-2026.pdf#page=62){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 4044, de 04/03/2026, pág. 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139244/4044---04-03-2026.pdf#page=62){ target="_blank" rel="noopener" } e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.

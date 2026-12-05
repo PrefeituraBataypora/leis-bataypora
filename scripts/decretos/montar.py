@@ -168,7 +168,8 @@ def pagina(n, r):
     else:
         fonte = f"Transcrito da [cópia assinada]({link_pdf})" if link_pdf else "Transcrito da cópia assinada"
         extracao, fonte_doc = "PDF da prefeitura", pdf
-    aviso = f'!!! warning "Texto em revisão"\n    {fonte} e **ainda em revisão**.'
+    aviso = f'!!! warning "Texto em revisão"\n    ' + (
+        "Este texto não substitui o publicado no Diário Oficial da Assomasul." if r.get("_diario") else f"{fonte} e **ainda em revisão**.")
     if "[omitido]" in r["corpo"]:
         aviso += (" Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é "
                   "publicada.")
@@ -315,11 +316,14 @@ def main():
         f'---\ntitle: "Decretos de {ANO}"\nhide:\n  - toc\n---\n\n# Decretos de {ANO}\n\n| Norma | Data | Ementa | Publicação |\n|---|---|---|---|\n'
         + "".join(f"| [Decreto nº {n}/{ANO}]({slug(n)}.md) | {br(d) if d else '—'} | {e} | {coluna_publicacao(publicacoes(n))} |\n"
                   for d, n, e in linhas))
-    anos = sorted((d.name for d in DEC.iterdir() if d.is_dir()), reverse=True)
+    anos = sorted((d.name for d in DEC.iterdir() if (d / "index.md").exists()), reverse=True)
+    # quantos decretos cada ano tem: as linhas da tabela do índice do ano (inclusive os que estão sem texto)
+    qtd = {a: sum(l.startswith("| [Decreto") for l in (DEC / a / "index.md").read_text().splitlines()) for a in anos}
     (DEC / "index.md").write_text(
         '---\ntitle: "Decretos"\nhide:\n  - toc\n---\n\n# Decretos\n\nDecretos do Poder Executivo Municipal de '
-        "Batayporã, transcritos dos arquivos da prefeitura.\n\n"
-        + "".join(f"- [Decretos de {a}]({a}/index.md)\n" for a in anos))
+        "Batayporã, separados pelo ano de publicação. Escolha o ano no menu ou na tabela abaixo.\n\n"
+        "| Ano | Decretos |\n|---|---:|\n"
+        + "".join(f"| [{a}]({a}/index.md) | {qtd[a] or '—'} |\n" for a in anos))
     menu(list((DEC / ANO).glob("decreto-*.md")))
     subprocess.run([sys.executable, str(RAIZ / "scripts/revogados.py")] + [str(p) for p in DEC.glob("*/decreto-*.md")],
                    check=True)

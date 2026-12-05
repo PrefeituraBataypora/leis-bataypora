@@ -22,7 +22,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3695, de 14/10/2024, págs. 40 a 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/110109/3695---14-10-2024.pdf#page=40){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito da publicação no Diário Oficial dos Municípios (Assomasul) [nº 3695, de 14/10/2024, págs. 40 a 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/110109/3695---14-10-2024.pdf#page=40){ target="_blank" rel="noopener" }, porque não há arquivo deste decreto na pasta da prefeitura, e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Observação"
     A numeração dos artigos passa do art. 11 para o art. 13, sem art. 12, como na publicação no Diário Oficial.
