@@ -24,6 +24,44 @@ CONSELHOS = {
                   "intro": "Resoluções do Conselho Municipal de Assistência Social (CMAS) de Batayporã",
                   "ementa_art1": True, "cabecalho": True},
         "res": {
+            ("001", "2025"): {"pubs": [("3763-22-01-2025", "Resolução CMAS Nº 01/2025", "publicação")]},
+            ("002", "2025"): {"pubs": [("3763-22-01-2025", "Resolução CMAS Nº 02/2025", "publicação")]},
+            ("003", "2025"): {"pubs": [("3763-22-01-2025", "Resolução CMAS Nº 03/2025", "publicação")]},
+            ("004", "2025"): {"pubs": [("3763-22-01-2025", "Resolução CMAS Nº 04/2025", "publicação")]},
+            ("005", "2025"): {"pubs": [("3810-31-03-2025", "Resolução CMAS Nº 05/2025", "publicação")]},
+            ("006", "2025"): {"pubs": [("3810-31-03-2025", "Resolução CMAS Nº 06/2025", "publicação")]},
+            ("007", "2025"): {"pubs": [("3810-31-03-2025", "Resolução CMAS Nº 07/2025", "publicação")]},
+            ("008", "2025"): {"pubs": [("3810-31-03-2025", "Resolução CMAS Nº 08/2025", "publicação")]},
+            ("009", "2025"): {"pubs": [("3810-31-03-2025", "Resolução CMAS Nº 09/2025", "publicação")]},
+            ("010", "2025"): {"pubs": [("3835-08-05-2025", "Resolução CMAS Nº 10/2025", "publicação")],
+                              "ementa": "Institui a Comissão Organizadora da XIV Conferência Municipal de Assistência Social.",
+                              "trocas": [(" (gov.) Tatiane Henrique", " (gov.)\n- Tatiane Henrique"),
+                                         (" (gov.) Alessandra", " (gov.)\n- Alessandra"),
+                                         ("Sociedade Civil) Tatiane", "Sociedade Civil)\n- Tatiane"),
+                                         ("seguinte forma:\n\nAdriana", "seguinte forma:\n\n- Adriana")]},
+            ("011", "2025"): {"pubs": [("3863-17-06-2025", "Resolução CMAS Nº 11/2025", "publicação"),
+                                       ("3865-20-06-2025", "AVISO DE ANULAÇÃO DE PUBLICAÇÃO", "aviso de anulação da publicação")],
+                              "texto": 0,
+                              "nota": "A publicação no Diário nº 3863 foi tornada sem efeito pelo próprio Conselho, por aviso "
+                                      "de anulação publicado no Diário nº 3865, de 20/06/2025. Não foi encontrada nova "
+                                      "publicação desta resolução."},
+            ("012", "2025"): {"pubs": [("3886-21-07-2025", "Resolução CMAS Nº 12/2025", "publicação")]},
+            ("013", "2025"): {"pubs": [("3939-02-10-2025", "Resolução CMAS Nº 13/2025", "publicação")]},
+            ("014", "2025"): {"pubs": [("3980-01-12-2025", "Resolução CMAS Nº 14/2025", "publicação")]},
+            ("015", "2025"): {"pubs": [("3980-01-12-2025", "Resolução CMAS Nº 15/2025", "publicação")]},
+            ("016", "2025"): {"pubs": [("3980-01-12-2025", "Resolução CMAS Nº 16/2025", "publicação")]},
+            ("017", "2025"): {"pubs": [("3989-12-12-2025", "Resolução CMAS Nº 17/2025", "publicação")],
+                              # a assinatura saiu antes da data
+                              "trocas": [("Adriana Tavares da Anunciação Presidente do Conselho Municipal de Assistência "
+                                          "Social\n\n**Batayporã/MS, 11 de dezembro de 2025**\n{ .centro }",
+                                          "Batayporã/MS, 11 de dezembro de 2025.\n\nAdriana Tavares da Anunciação  \n"
+                                          "Presidente do Conselho Municipal de Assistência Social\n{ .centro }")]},
+            ("018", "2025"): {"pubs": [("3989-12-12-2025", "Resolução CMAS Nº 18/2025", "publicação")],
+                              # a assinatura saiu antes da data
+                              "trocas": [("Adriana Tavares da Anunciação Presidente do Conselho Municipal de Assistência "
+                                          "Social\n\n**Batayporã/MS, 11 de dezembro de 2025**\n{ .centro }",
+                                          "Batayporã/MS, 11 de dezembro de 2025.\n\nAdriana Tavares da Anunciação  \n"
+                                          "Presidente do Conselho Municipal de Assistência Social\n{ .centro }")]},
             ("001", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 01/2026", "publicação")]},
             ("002", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 02/2026", "publicação"),
                                        ("4020-28-01-2026", "Resolução CMAS Nº 02/2026", "republicação"),
