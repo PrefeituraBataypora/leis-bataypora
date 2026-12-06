@@ -94,9 +94,9 @@ II – Matrícula nova.
 I – Novos estudantes;  
 II – Estudantes que não confirmaram a permanência dentro do prazo estabelecido;  
 III – Estudantes que abandonaram os estudos;  
-IV – Estudantes que desejam se transferir para outra unidade escolar na Rede Municipal.  
-CAPÍTULO I –
+IV – Estudantes que desejam se transferir para outra unidade escolar na Rede Municipal.
 
+**CAPÍTULO I**  
 **DAS DATAS E DOCUMENTOS PARA MATRÍCULA NOVA**
 { .centro }
 

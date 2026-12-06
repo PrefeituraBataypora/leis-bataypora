@@ -58,6 +58,38 @@ RES = {
     ("016", "2026"): {"pubs": [("4200-16-10-2026", "Resolução SECEL nº. 016-2026", "publicação")]},
     ("017", "2026"): {"pubs": [("4217-11-11-2026", "Resolução/SECEL Nº 017", "publicação")]},
     ("018", "2026"): {"pubs": [("4222-18-11-2026", "RESOLUÇÃO SECEL Nº 018/2026", "publicação")]},
+    ("001", "2024"): {"pubs": [("3502-09-01-2024", "Resolução SECEL nº 001/2024", "publicação"),
+                               ("3522-06-02-2024", "Republica por incorreção a Resolução SECEL nº 001/2024", "republicação"),
+                               ("3530-19-02-2024", "Republica por incorreção a Resolução SECEL nº 001/2024", "republicação")],
+                      "nota": "Republicada por incorreção duas vezes (Diário nº 3522, de 06/02/2024, e Diário nº 3530, de "
+                              "19/02/2024), com mudanças nos dias do ano escolar e do ano letivo. O texto é o da última "
+                              "republicação.",
+                      "anexos_re": r"Anexo I{1,2}$",
+                      "anexos_graficos": "Os Anexos I e II são quadros de calendário e não foram transcritos.",
+                      # a Resolução 004/2024 deu nova redação ao caput e ao inciso IV do art. 3º
+                      "trocas": [("\n\n**Art. 4º** Caracteriza",
+                                  "\n\n!!! info \"Redação dada pela Resolução SECEL nº 004/2024\"\n"
+                                  "    Nova redação do caput e do inciso IV deste artigo, dada pelo [art. 1º da Resolução "
+                                  "SECEL nº 004/2024](resolucao-secel-004-2024.md):\n\n"
+                                  "    Art. 3º O ano letivo de 2024, nas unidades escolares, terá a duração de 200 (duzentos) "
+                                  "dias, dos quais 6,5% (seis e meio por cento) serão operacionalizados por meio de "
+                                  "Atividades Pedagógicas Complementares (APC), sendo: (...)\n\n"
+                                  "    IV- 04 (quatro) dias de Formação Continuada (FC). Passando a considerar como tal o dia "
+                                  "29 (vinte e nove) de maio, anteriormente destinado à dia letivo sem operacionalização de "
+                                  "APC.\n\n**Art. 4º** Caracteriza")]},
+    ("002", "2024"): {"pubs": [("3546-13-03-2024", "Resolução/SECEL n° 002/2022", "publicação")],
+                      "anexo_manual": ("MATRIZ CURRICULAR – ENSINO FUNDAMENTAL",
+                                       "resolucoes-secel/2024/resolucao-secel-002-2024-anexo.md"),
+                      "nota": "No Diário Oficial, o número saiu como 002/2022, com a data de 02 de fevereiro de 2024."},
+    ("003", "2024"): {"pubs": [("3577-26-04-2024", "Resolução SECEL nº 003/2024", "publicação")]},
+    # a nova redação do art. 3º da 001/2024 vai em citação, como nas leis que alteram outras
+    ("004", "2024"): {"pubs": [("3589-15-05-2024", "Resolução SECEL nº 004/2024", "publicação")],
+                      "trocas": [("\n\n**Art. 3º** O ano letivo de 2024", "\n\n> “Art. 3º O ano letivo de 2024"),
+                                 ("\n\nIV- 04 (quatro) dias de Formação", "\n>\n> IV- 04 (quatro) dias de Formação"),
+                                 ("sem operacionalização de APC.", "sem operacionalização de APC.”")]},
+    ("005", "2024"): {"pubs": [("3647-06-08-2024", "Resolução Secel nº. 005-2024", "publicação")]},
+    ("006", "2024"): {"pubs": [("3672-10-09-2024", "Resolução Secel nº. 006-2024", "publicação")]},
+    ("007", "2024"): {"pubs": [("3726-28-11-2024", "Resolução SECEL nº 007/2024", "publicação")]},
     ("001", "2025"): {"pubs": [("3763-22-01-2025", "Resolução SECEL nº 001/2025, 21 de janeiro", "publicação"),
                                ("3766-27-01-2025", "Resolução SECEL nº 001/2025, 21 de janeiro", "republicação")],
                       "nota": "Republicada por incorreção no Diário nº 3766, de 27/01/2025: nos itens II a V "
@@ -133,7 +165,7 @@ def recorte(arq, inicio):
         s = l.strip()
         if not dentro and s.startswith(inicio):
             dentro = True
-            s = re.sub(r"^Republica(da|ção) por incorreção\s+", "", s)
+            s = re.sub(r"^Republica(da|ção)? por incorreção\s+(a\s+)?", "", s)
         if not dentro:
             continue
         if s.startswith("Matéria enviada por"):
@@ -159,7 +191,8 @@ def divisoes(md):
     """"CAPÍTULO I" + "DAS DISPOSIÇÕES GERAIS" num título só, centralizado, como nas leis."""
     # "CAPÍTULO XII Dos Horários e Locais", na mesma linha e colado no fim de uma lista (Resolução 011/2026)
     md = re.sub(rf"(\S)  \n({DIV}) ([A-ZÀ-Ú][^\n]+)\n", r"\1\n\n**\2**  \n**\3**\n{ .centro }\n", md)
-    md = re.sub(rf"(\S)  \n({DIV})\n", r"\1\n\n\2\n", md)  # colado no fim de uma lista (Resolução 018/2026)
+    # colado no fim de uma lista (Resolução 018/2026); às vezes com um travessão solto ("CAPÍTULO I –", 008/2025)
+    md = re.sub(rf"(\S)  \n({DIV})(?: –)?\n", r"\1\n\n\2\n", md)
     md = re.sub(rf"(\S) ({DIV})\n\n(\*\*)", r"\1\n\n\2\n\n\3", md)  # colado no fim de um parágrafo (011/2026)
     md = re.sub(rf"(?m)^({DIV})\n\n\*\*(.+?)\*\*\n\{{ \.centro \}}", r"**\1**  \n**\2**\n{ .centro }", md)
     # em minúsculas, na mesma linha do nome: "Capítulo I Dos princípios..." (009/2025), às vezes vários juntos
@@ -191,7 +224,7 @@ def pagina(n, ano, cfg):
     data = cfg.get("data") or montar.data_do_titulo(linhas[0], ano) or montar.data_do_titulo(linhas[0].lower().replace("1º", "1"), ano)
     assert data, (tit, linhas[0])
     # anexos ("ANEXO ÚNICO", "ANEXO I"...): depois das assinaturas; cada um é montado como um texto à parte
-    ks = [i for i, l in enumerate(linhas) if i and re.match(r"ANEXO\b", l)]
+    ks = [i for i, l in enumerate(linhas) if i and re.match(cfg.get("anexos_re", r"ANEXO\b"), l.strip())]
     if cfg.get("anexo_manual"):
         marca, arq_anexo = cfg["anexo_manual"]
         ks = [next(i for i, l in enumerate(linhas) if i and l.strip() == marca)]

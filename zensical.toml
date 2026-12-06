@@ -3186,6 +3186,16 @@ nav = [
         "resolucoes-secel/2025/resolucao-secel-002-2025.md",
         "resolucoes-secel/2025/resolucao-secel-001-2025.md",
       ] },
+      { "2024" = [
+        "resolucoes-secel/2024/index.md",
+        "resolucoes-secel/2024/resolucao-secel-007-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-006-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-005-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-004-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-003-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-002-2024.md",
+        "resolucoes-secel/2024/resolucao-secel-001-2024.md",
+      ] },
     ] },
   ] },
 ]

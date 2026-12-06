@@ -12,3 +12,4 @@ Resoluções da Secretaria Municipal de Educação, Cultura, Esporte e Lazer (SE
 |---|---:|
 | [2026](2026/index.md) | 17 |
 | [2025](2025/index.md) | 11 |
+| [2024](2024/index.md) | 7 |
