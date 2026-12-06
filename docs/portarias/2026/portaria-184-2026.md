@@ -42,37 +42,23 @@ CONSIDERANDO o pedido de dispensa da servidora Elaine Cristina Alves dos Santos 
 
 **Art. 1º** Fica dispensada, a pedido, a servidora Elaine Cristina Alves dos Santos de Oliveira, da função de Secretária da Comissão Organizadora do Processo Seletivo Simplificado n° 003/2026 destinado à contratação de recursos humanos para atender as necessidades da Secretaria Municipal da Secretaria Municipal de Educação, Cultura, Esporte e Lazer de Batayporã-MS, designada pela [Portaria nº 176/2026](../../portarias/2026/portaria-176-2026.md).
 
-Art. 2º Fica designado o servidor Anderson José Borges Claro, para compor a referida Comissão na qualidade de  
-Secretário, em substituição à servidora mencionada no art. 1º
-{ .centro }
+**Art. 2º** Fica designado o servidor Anderson José Borges Claro, para compor a referida Comissão na qualidade de Secretário, em substituição à servidora mencionada no art. 1º.
 
-Art. 3º Em razão da alteração promovida por esta Portaria, a Comissão Especial do Processo Seletivo Simplificado nº  
-003/2026 da Secretaria Municipal da Secretaria Municipal de Educação, Cultura, Esporte e Lazer de Batayporã-MS passa
-{ .centro }
+**Art. 3º** Em razão da alteração promovida por esta Portaria, a Comissão Especial do Processo Seletivo Simplificado nº 003/2026 da Secretaria Municipal da Secretaria Municipal de Educação, Cultura, Esporte e Lazer de Batayporã-MS passa a vigorar com a seguinte composição:
 
-a vigorar com a seguinte composição:  
-I - Luís André dos Santos, membro titular e Presidente da Comissão;
-{ .centro }
-
+I - Luís André dos Santos, membro titular e Presidente da Comissão;  
 II - Anderson José Borges Claro, membro titular e Secretário da Comissão;  
-III - Katia Pimentel Vieira, membro titular;
-{ .centro }
-
+III - Katia Pimentel Vieira, membro titular;  
 IV - Vitória Maria Costa Oliveira de Souza, membro titular;  
 V - Gilmar Cesar Junior, membro titular
-{ .centro }
 
-Art. 4º A presente Comissão está autorizada a estabelecer as condições com vistas à realização do mesmo, bem como  
-autorizada a baixar editais e adotarem todas as providências necessárias à realização do Processo Seletivo Simplificado
-{ .centro }
+**Art. 4º** A presente Comissão está autorizada a estabelecer as condições com vistas à realização do mesmo, bem como autorizada a baixar editais e adotarem todas as providências necessárias à realização do Processo Seletivo Simplificado.
 
-Art. 5º Permanecem inalteradas e em pleno vigor as demais disposições contidas na [Portaria nº 176/2026](../../portarias/2026/portaria-176-2026.md), convalidando-  
-se os atos regularmente praticados pela Comissão até a presente data
-{ .centro }
+**Art. 5º** Permanecem inalteradas e em pleno vigor as demais disposições contidas na [Portaria nº 176/2026](../../portarias/2026/portaria-176-2026.md), convalidando- se os atos regularmente praticados pela Comissão até a presente data.
 
-Art. 6º Esta portaria entra em vigor na data de sua publicação, revogando-se as disposições em contrário.  
-Batayporã-MS, 11 de novembro de 2026
-{ .centro }
+**Art. 6º** Esta portaria entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+
+Batayporã-MS, 11 de novembro de 2026.
 
 Germino da Roz Silva  
 Prefeito Municipal

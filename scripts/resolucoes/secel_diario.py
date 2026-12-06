@@ -1,0 +1,310 @@
+"""Resoluções da Educação (SECEL) transcritas do Diário Oficial dos Municípios (Assomasul).
+
+Cada resolução vai para docs/resolucoes-secel/AAAA/resolucao-secel-NNN-AAAA.md, como as portarias: o texto vem do recorte
+do Diário (do título até "Matéria enviada por"), com o aviso de que não substitui o publicado. Depois refaz o índice
+da seção e o bloco do menu. A Resolução nº 009/2026 veio do PDF da página da prefeitura e não é refeita aqui.
+
+Número repetido para outro ato (001/2026 de 27/02 e 005/2026 de 17/06): fica só o primeiro, como nas portarias,
+até o Diário corrigir.
+
+Uso: python3 scripts/resolucoes/secel_diario.py
+"""
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RAIZ / "scripts/portarias"))
+sys.path.insert(0, str(RAIZ / "scripts/diario"))
+import extrair  # noqa: E402
+import indice  # noqa: E402
+import montar  # noqa: E402
+
+DOCS = RAIZ / "docs"
+SEC = DOCS / "resolucoes-secel"
+TEXTO = Path.home() / "Documents/leis-bataypora-fontes/diario"
+AVISO = "Este texto não substitui o publicado no Diário Oficial da Assomasul."
+
+# número: [(edição, começo da linha do título, tipo da publicação)], da mais antiga para a mais nova; o texto é o da
+# última. "nota": aviso sobre a publicação.
+RES = {
+    # sem número: a política foi publicada sem número de resolução e saiu duas vezes seguidas na mesma edição; o corpo
+    # (com as tabelas montadas à mão a partir do PDF) fica na pasta de fontes
+    ("sn", "2026"): {"manual": "resolucoes-secel/2026/resolucao-secel-sn-2026.md", "arq": "4197-13-10-2026",
+                     "paginas": (67, 81), "data": "2026-10-07",
+                     "titulo": "Resolução SECEL sem número/2026 (Política de Educação Integral em Tempo Integral)",
+                     "ementa": "Política de Educação Integral em Tempo Integral da Rede Municipal de Ensino de "
+                               "Batayporã/MS.",
+                     "nota": "O texto saiu duas vezes seguidas na mesma edição do Diário Oficial (páginas 67 a 81 e "
+                             "81 a 96), sem número de resolução. A transcrição é da primeira."},
+    ("001", "2026"): {"pubs": [("4008-12-01-2026", "Resolução SECEL nº 001/2026, 10 de janeiro", "publicação"),
+                               ("4011-15-01-2026", "Republicada por incorreção Resolução SECEL nº 001/2026", "republicação")],
+                      "anexos_graficos": "Os Anexos I e II (Calendário Escolar 2026 e Calendário Escolar da EJA 2026) são "
+                                         "quadros de calendário e não foram transcritos."},
+    ("002", "2026"): {"pubs": [("4042-02-03-2026", "Resolução SECEL nº 002/2026", "publicação")]},
+    ("003", "2026"): {"pubs": [("4100-26-05-2026", "Resolução SECEL nº. 003-2026", "publicação")]},
+    ("005", "2026"): {"pubs": [("4111-11-06-2026", "Resolução SECEL nº. 005-2026, de 10 de junho", "publicação")]},
+    ("007", "2026"): {"pubs": [("4128-06-07-2026", "Resolução SECEL nº. 007-2026", "publicação")]},
+    ("008", "2026"): {"pubs": [("4130-08-07-2026", "RESOLUÇÃO SECEL Nº 008", "publicação")]},
+    ("010", "2026"): {"pubs": [("4136-16-07-2026", "Resolução SECEL Nº 010, de 15 de julho", "publicação")]},
+    ("011", "2026"): {"pubs": [("4146-30-07-2026", "Resolução Secel nº. 011-2026", "publicação")]},
+    ("012", "2026"): {"pubs": [("4170-02-09-2026", "Resolução SECEL Nº 010, de 01 de setembro", "publicação"),
+                               ("4173-08-09-2026", "Republicação por incorreção Resolução SECEL Nº 012", "republicação")],
+                      "nota": "Publicada primeiro com o número 010 (Diário nº 4170, de 02/09/2026) e republicada por "
+                              "incorreção com o número 012."},
+    ("013", "2026"): {"pubs": [("4174-09-09-2026", "Resolução SECEL nº. 013-2026", "publicação")]},
+    ("014", "2026"): {"pubs": [("4175-10-09-2026", "Resolução SECEL nº. 014-2026", "publicação")]},
+    ("015", "2026"): {"pubs": [("4191-02-10-2026", "RESOLUÇÃO/SECEL Nº 15, DE 1º DE OUTUBRO", "publicação")]},
+    ("016", "2026"): {"pubs": [("4200-16-10-2026", "Resolução SECEL nº. 016-2026", "publicação")]},
+    ("017", "2026"): {"pubs": [("4217-11-11-2026", "Resolução/SECEL Nº 017", "publicação")]},
+    ("018", "2026"): {"pubs": [("4222-18-11-2026", "RESOLUÇÃO SECEL Nº 018/2026", "publicação")]},
+    ("001", "2025"): {"pubs": [("3763-22-01-2025", "Resolução SECEL nº 001/2025, 21 de janeiro", "publicação"),
+                               ("3766-27-01-2025", "Resolução SECEL nº 001/2025, 21 de janeiro", "republicação")],
+                      "nota": "Republicada por incorreção no Diário nº 3766, de 27/01/2025: nos itens II a V "
+                              "(distribuição dos bimestres), onde constou o ano de 2024, lê-se 2025.",
+                      "anexos_graficos": "Os Anexos I e II (Calendário Escolar 2025 e Calendário Escolar da EJA 2025) são "
+                                         "quadros de calendário e não foram transcritos.",
+                      "trocas": [("disposição: a. ", "disposição:  \na. "), ("; b. 10 a 14", ";  \nb. 10 a 14"),
+                                 ("; c. 17 de fev", ";  \nc. 17 de fev"), ("; d. 19 de dez", ";  \nd. 19 de dez"),
+                                 (" - 54 dias III.", " - 54 dias  \nIII."), (" - 53 dias IV.", " - 53 dias  \nIV."),
+                                 (" – 44 dias V.", " – 44 dias  \nV."), ("dias letivos II. 04", "dias letivos  \nII. 04")]},
+    # o título não tem data: é a do fecho ("Batayporã/MS,12 de março de 2025")
+    ("002", "2025"): {"pubs": [("3798-13-03-2025", "RESOLUÇÃO 002/2025", "publicação")], "data": "2025-03-12"},
+    ("003", "2025"): {"pubs": [("3873-02-07-2025", "Resolução Secel nº. 003-2025", "publicação")]},
+    ("004", "2025"): {"pubs": [("3878-09-07-2025", "Resolução SECEL nº 004/2025", "publicação")]},
+    ("005", "2025"): {"pubs": [("3908-20-08-2025", "Resolução Secel nº. 005-2025", "publicação")]},
+    ("006", "2025"): {"pubs": [("3927-16-09-2025", "Resolução Secel nº. 006-2025", "publicação")],
+                      "trocas": [
+                          ("REGULAMENTO INTERNO CAMPEONATO MUNICIPAL DE FUTEBOL AMADOR DE BATAYPORÃ/2025:  \nOBJETIVO:",
+                           "**REGULAMENTO INTERNO CAMPEONATO MUNICIPAL DE FUTEBOL AMADOR DE BATAYPORÃ/2025**\n"
+                           "{ .centro }\n\n**OBJETIVO:**"),
+                          ("Vitória: 3 pontos Empate: 1 ponto Derrota: 0 ponto Capítulo",
+                           "Vitória: 3 pontos  \nEmpate: 1 ponto  \nDerrota: 0 ponto\n\nCapítulo"),
+                          ("medalhas Vice:", "medalhas  \nVice:"), ("medalhas 3º Lugar:", "medalhas  \n3º Lugar:"),
+                          ("medalhas Artilheiro:", "medalhas  \nArtilheiro:"), ("troféu Goleiro", "troféu  \nGoleiro"),
+                          ("troféu Melhor jogador: ", "troféu  \nMelhor jogador: "),
+                          ("troféu Revelação:", "troféu  \nRevelação:"),
+                          ("troféu Melhor jogador da final:", "troféu  \nMelhor jogador da final:"),
+                          ("troféu Os valores", "troféu\n\nOs valores"),
+                          ("4º colocado Jogo 2:", "4º colocado  \nJogo 2:"),
+                          ("\nFase de Grupos\n", "\n**Fase de Grupos**\n"),
+                          ("Fases Eliminatórias Quartas", "**Fases Eliminatórias**\n\nQuartas"),
+                          ("Critérios de Desempate (fase de grupos) Maior",
+                           "**Critérios de Desempate (fase de grupos)**\n\nMaior"),
+                          ("campeonato.” Domingos: 15h00 e 17h00 Terças e Quartas: 19h00 Sábados:",
+                           "campeonato.”\n\nDomingos: 15h00 e 17h00  \nTerças e Quartas: 19h00  \nSábados:"),
+                          ("\nDisposições Finais\n", "\n**Disposições Finais**\n{ .centro }\n"),
+                          ("publicação Batayporã/MS, 18 de agosto", "publicação\n\nBatayporã/MS, 18 de agosto")]},
+    ("007", "2025"): {"pubs": [("3938-01-10-2025", "Resolução Secel nº. 007-2025", "publicação")]},
+    ("008", "2025"): {"pubs": [("3966-10-11-2025", "Resolução SECEL nº 008/2025", "publicação")],
+                      "data": "2025-11-07"},  # "07 novembro de 2025", sem o "de"
+    ("009", "2025"): {"pubs": [("3994-19-12-2025", "Resolução/SECEL n° 009/2025", "publicação")],
+                      # as matrizes do Anexo I, montadas à mão a partir do texto do Diário
+                      "anexo_manual": ("Anexo I", "resolucoes-secel/2025/resolucao-secel-009-2025-anexo.md")},
+    ("010", "2025"): {"pubs": [("3995-22-12-2025", "Resolução/SECEL n° 010/2025", "publicação")], "titulos_numerados": True},
+    ("011", "2025"): {"pubs": [("3995-22-12-2025", "Resolução/SECEL n° 011/2022", "publicação")],
+                      "nota": "No Diário Oficial, o número saiu como 011/2022, com a data de 22 de dezembro de 2025.",
+                      "trocas": [
+                          ("CAPÍTULO III DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE RECURSO MULTIFUNCIONAL**",
+                           "**CAPÍTULO III**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA DE RECURSO "
+                           "MULTIFUNCIONAL**"),
+                          ("CAPÍTULO IV DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE APOIO PEDAGÓGICO "
+                           "INTERDISCIPLINAR**", "**CAPÍTULO IV**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA "
+                           "DE APOIO PEDAGÓGICO INTERDISCIPLINAR**"),
+                          ("CAPÍTULO V DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM\n",
+                           "**CAPÍTULO V**  \n**DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM**\n"
+                           "{ .centro }\n"),
+                          ("Assistente Social.  \nDISPOSIÇÕES GERAIS\n",
+                           "Assistente Social.\n\n**DISPOSIÇÕES GERAIS**\n{ .centro }\n")]},
+}
+# começo do corpo, depois da ementa: "A SECRETÁRIA MUNICIPAL...", "A Secretaria Municipal...", "A professora Fernanda..."
+CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA)")
+
+
+def recorte(arq, inicio):
+    """Linhas do título até "Matéria enviada por", sem cabeçalho e rodapé do Diário; e a página de cada linha."""
+    ano = re.search(r"-(\d{4})$", arq).group(1)
+    linhas, pg, pags, dentro = [], None, [], False
+    for l in (TEXTO / ano / "texto" / f"{arq}.txt").read_text().split("\n"):
+        m = re.match(r"===== página (\d+) do Diário", l)
+        if m:
+            pg = int(m.group(1))
+            continue
+        s = l.strip()
+        if not dentro and s.startswith(inicio):
+            dentro = True
+            s = re.sub(r"^Republica(da|ção) por incorreção\s+", "", s)
+        if not dentro:
+            continue
+        if s.startswith("Matéria enviada por"):
+            break
+        if s and not extrair.LIXO.match(s):
+            linhas.append(re.sub(r"\s{2,}", "  ", l.strip()) if len(re.split(r"\s{3,}", s)) >= 3 else s)
+            pags.append(pg)
+    assert linhas, (arq, inicio)
+    return linhas, pags
+
+
+def ementa(linhas):
+    k = next(i for i, l in enumerate(linhas) if i and CORPO.match(l))
+    return re.sub(r"\s+", " ", " ".join(linhas[1:k])).strip().strip("“”\"").strip().rstrip(".") + "."
+
+
+DIV = r"(?:TÍTULO|CAPÍTULO|SEÇÃO) [IVXLC]+"
+DIVM = r"(?:Título|Capítulo|Capitulo|Seção) [IVXLC]+"
+DIVX = r"Capítulo (?:Primeiro|Segundo|Terceiro|Quarto|Quinto|Sexto|Sétimo|Oitavo|Nono|Décimo)"
+
+
+def divisoes(md):
+    """"CAPÍTULO I" + "DAS DISPOSIÇÕES GERAIS" num título só, centralizado, como nas leis."""
+    # "CAPÍTULO XII Dos Horários e Locais", na mesma linha e colado no fim de uma lista (Resolução 011/2026)
+    md = re.sub(rf"(\S)  \n({DIV}) ([A-ZÀ-Ú][^\n]+)\n", r"\1\n\n**\2**  \n**\3**\n{ .centro }\n", md)
+    md = re.sub(rf"(\S)  \n({DIV})\n", r"\1\n\n\2\n", md)  # colado no fim de uma lista (Resolução 018/2026)
+    md = re.sub(rf"(\S) ({DIV})\n\n(\*\*)", r"\1\n\n\2\n\n\3", md)  # colado no fim de um parágrafo (011/2026)
+    md = re.sub(rf"(?m)^({DIV})\n\n\*\*(.+?)\*\*\n\{{ \.centro \}}", r"**\1**  \n**\2**\n{ .centro }", md)
+    # em minúsculas, na mesma linha do nome: "Capítulo I Dos princípios..." (009/2025), às vezes vários juntos
+    # ("Título III Do Regime Escolar Capítulo I Da Matrícula Seção I Princípios Gerais"); e por extenso, "Capítulo
+    # Primeiro – Da Denominação e Participação" (regulamento da 006/2025)
+    md = re.sub(rf"(\S)  \n((?:{DIVM}|{DIVX}) )", r"\1\n\n\2", md)
+
+    def minusc(m):
+        partes = re.split(rf"\s(?=(?:Capítulo|Capitulo|Seção) [IVXLC]+ )", m.group(0))
+        return "\n\n".join(re.sub(rf"^({DIVM}|{DIVX})\s*[–-]?\s*(.+?)\s*$", lambda p: f"**{p.group(1).replace('Capitulo', 'Capítulo')}**  \n**{p.group(2)}**\n{{ .centro }}", s) for s in partes) + "\n"
+    md = re.sub(rf"(?m)^(?:{DIVM}|{DIVX}) [^\n]{{3,150}}$\n?", minusc, md)
+    return re.sub(r"\*\*Art\. (\d+)\.\*\* - ([A-Z]) –", r"**Art. \1-\2** –", md)
+
+
+def pagina(n, ano, cfg):
+    s = f"resolucao-secel-{n}-{ano}"
+    if cfg.get("manual"):
+        return pagina_manual(s, ano, cfg)
+    pubs, linhas = [], None
+    for arq, inicio, tipo in cfg["pubs"]:
+        linhas, pags = recorte(arq, inicio)
+        ini, fim = pags[0], pags[-1]
+        data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+        pubs.append({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": tipo,
+                     "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq})
+    tit = f"Resolução SECEL nº {n}/{ano}"
+    em = ementa(linhas)
+    # título em maiúsculas: "RESOLUÇÃO SECEL Nº 008, DE 08 DE JULHO DE 2026"
+    data = cfg.get("data") or montar.data_do_titulo(linhas[0], ano) or montar.data_do_titulo(linhas[0].lower().replace("1º", "1"), ano)
+    assert data, (tit, linhas[0])
+    # anexos ("ANEXO ÚNICO", "ANEXO I"...): depois das assinaturas; cada um é montado como um texto à parte
+    ks = [i for i, l in enumerate(linhas) if i and re.match(r"ANEXO\b", l)]
+    if cfg.get("anexo_manual"):
+        marca, arq_anexo = cfg["anexo_manual"]
+        ks = [next(i for i, l in enumerate(linhas) if i and l.strip() == marca)]
+    md = montar.markdown(linhas[:ks[0]] if ks else linhas)
+    if cfg.get("anexo_manual"):
+        md += "\n" + (Path.home() / "Documents/leis-bataypora-fontes" / arq_anexo).read_text()
+    if ks and cfg.get("anexos_graficos"):
+        url = indice.link({**pubs[-1], "pagina_inicial": pags[ks[0]]})
+        md += f"\n{cfg['anexos_graficos']} Veja na [publicação no Diário Oficial]({url}){indice.NOVA_ABA}.\n"
+    elif ks and not cfg.get("anexo_manual"):
+        for a, b in zip(ks, ks[1:] + [len(linhas)]):
+            t = re.sub(r"\s+", " ", linhas[a]).strip().rstrip(".")
+            md += "\n" + montar.markdown(linhas[a:b]).replace(f"**{t}.**", f"**{t}**", 1)
+    # a ementa entre aspas não termina em ponto ("...da diretora.”"): o corpo ("A Secretaria Municipal...") começa
+    # outro parágrafo
+    k = next(i for i, l in enumerate(linhas) if i and CORPO.match(l))
+    corpo = re.sub(r"\s+", " ", linhas[k]).strip()[:40]
+    md = md.replace(" " + corpo, "\n\n" + corpo, 1)
+    for old, new in cfg.get("trocas", []):
+        assert old in md, (tit, old)
+        md = md.replace(old, new)
+    md = divisoes(md)
+    if cfg.get("titulos_numerados"):
+        # "1. FUNDAMENTAÇÃO LEGAL Esta Proposta..." (anexo da 010/2025): o título vai para uma linha própria
+        md = re.sub(r"(?m)^(\d+(?:\.\d+)*\.?) ([A-ZÀ-Ú][A-ZÀ-Ú0-9 ,–()-]*[A-ZÀ-Ú)]) (?=[A-ZÀ-Ú][a-zà-ú])",
+                    r"**\1 \2**\n\n", md)
+    # links() é das portarias (docs/portarias/AAAA/), na mesma profundidade de docs/resolucoes-secel/AAAA/
+    md = montar.links(md, ano, s)
+    return gravar(s, ano, tit, data, em, pubs, md, cfg)
+
+
+def pagina_manual(s, ano, cfg):
+    """Texto montado à mão na pasta de fontes (tabelas que a extração embaralha)."""
+    arq = cfg["arq"]
+    data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+    ini, fim = cfg["paginas"]
+    pubs = [{"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": "publicação",
+             "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq}]
+    md = (Path.home() / "Documents/leis-bataypora-fontes" / cfg["manual"]).read_text()
+    md = montar.links(md, ano, s)
+    return gravar(s, ano, cfg["titulo"], cfg["data"], cfg["ementa"], pubs, md, cfg)
+
+
+def gravar(s, ano, tit, data, em, pubs, md, cfg):
+    if montar.baixar.omitir(md) != md:
+        raise SystemExit(f"{tit}: o texto tem número de documento pessoal")
+    b = f"../../baixar/resolucoes-secel/{ano}/{s}"
+    cab = ["---", f'title: "{tit}"', f"data: {data}", f"ementa: {montar.yaml(em)}", 'orgao: "Secretaria Municipal de '
+           'Educação, Cultura, Esporte e Lazer"', 'extracao: "Diário Oficial dos Municípios (Assomasul)"',
+           "revisao: pendente"] + indice.yaml_front(pubs) + [
+        "hide:", "  - toc", "---", "", f"# {tit}", "", f"> {em}", ""] + indice.linhas_md(pubs) + [
+        '!!! warning "Texto em revisão"', f"    {AVISO}", ""]
+    if cfg.get("nota"):
+        cab += ['!!! note "Publicação"', f"    {cfg['nota']}", ""]
+    cab += ["Baixar: " + " ".join(f"[{nome}]({b}{ext}){{ .md-button download=\"{s}{dl}\" }}" for nome, ext, dl in (
+        ("PDF", ".pdf", ".pdf"), ("Word (.docx)", ".docx", ".docx"), ("Texto (.txt)", ".txt", ".txt"),
+        ("Markdown (.md)", ".md.txt", ".md"))), "", md]
+    (SEC / ano).mkdir(exist_ok=True)
+    (SEC / ano / f"{s}.md").write_text("\n".join(cab).rstrip("\n") + "\n")
+    return s, data, em, indice.coluna(pubs)
+
+
+def campo(fm, k):
+    m = re.search(rf'^{k}: "?(.*?)"?$', fm, re.M)
+    return m.group(1) if m else ""
+
+
+def indice_secao():
+    """Índice geral (tabela de anos), um índice por ano e o menu, como nas portarias."""
+    por_ano = {}
+    for p in SEC.glob("*/resolucao-secel-*.md"):
+        fm = p.read_text().split("\n---\n", 1)[0]
+        pubs = [{"diario": indice.ASSOMASUL, "edicao": int(m.group(1)), "data": m.group(2), "tipo": m.group(4),
+                 "pagina_inicial": int(re.findall(r"\d+", m.group(3))[0]),
+                 "pagina_final": int(re.findall(r"\d+", m.group(3))[-1]), "arquivo_edicao": None}
+                for m in re.finditer(r"  - diario: .*\n    edicao: (\d+)\n    data: (\S+)\n    paginas: \"(.*)\"\n"
+                                     r"    tipo: \"(.*)\"", fm)]
+        pub = indice.coluna(pubs) if pubs else (f"[PDF da prefeitura]({campo(fm, 'fonte_pdf')}){indice.NOVA_ABA}"
+                                                 if campo(fm, "fonte_pdf") else "—")
+        por_ano.setdefault(p.parent.name, []).append(
+            (campo(fm, "data"), p.stem, campo(fm, "title"), campo(fm, "ementa").replace('\\"', '"'), pub))
+    anos = sorted(por_ano, reverse=True)
+    for ano in anos:
+        linhas = sorted(por_ano[ano], reverse=True)
+        out = ["---", f'title: "Resoluções da Educação (SECEL) de {ano}"', "hide:", "  - toc", "---", "",
+               f"# Resoluções da Educação (SECEL) de {ano}", "",
+               "| Norma | Data | Ementa | Publicação |", "|---|---|---|---|"]
+        out += [f"| [{t}]({s}.md) | {indice.br(d)} | {e} | {pub} |" for d, s, t, e, pub in linhas]
+        (SEC / ano / "index.md").write_text("\n".join(out) + "\n")
+        por_ano[ano] = linhas
+    out = ["---", 'title: "Resoluções da Educação (SECEL)"', "hide:", "  - toc", "---", "",
+           "# Resoluções da Educação (SECEL)", "",
+           "Resoluções da Secretaria Municipal de Educação, Cultura, Esporte e Lazer (SECEL) de Batayporã, separadas "
+           "pelo ano de publicação. Escolha o ano no menu ou na tabela abaixo.", "",
+           "| Ano | Resoluções |", "|---|---:|"]
+    out += [f"| [{ano}]({ano}/index.md) | {len(por_ano[ano])} |" for ano in anos]
+    (SEC / "index.md").write_text("\n".join(out) + "\n")
+    # menu: o bloco do grupo "Resoluções da Educação (SECEL)" no zensical.toml, com um subgrupo por ano
+    toml = RAIZ / "zensical.toml"
+    t = toml.read_text()
+    # entradas soltas (o menu antigo) ou subgrupos por ano, na indentação do índice; o "] }," do grupo fica
+    m = re.search(r'(?m)^( *)"resolucoes-secel/index\.md",\n(?:\1(?:  )?"resolucoes-secel/[^"]+",\n'
+                  r'|\1\{ "\d{4}" = \[\n|\1\] \},\n)*', t)
+    ind = m.group(1)
+    bloco = ind + '"resolucoes-secel/index.md",\n'
+    for ano in anos:
+        bloco += f'{ind}{{ "{ano}" = [\n{ind}  "resolucoes-secel/{ano}/index.md",\n'
+        bloco += "".join(f'{ind}  "resolucoes-secel/{ano}/{s}.md",\n' for _, s, *_ in por_ano[ano])
+        bloco += f"{ind}] }},\n"
+    toml.write_text(t[:m.start()] + bloco + t[m.end():])
+
+if __name__ == "__main__":
+    for (n, ano), cfg in RES.items():
+        pagina(n, ano, cfg)
+    indice_secao()
+    print(len(RES), "resoluções do Diário;", len(list(SEC.glob("*/resolucao-secel-*.md"))), "na seção")

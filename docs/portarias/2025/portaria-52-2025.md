@@ -40,7 +40,7 @@ CONSIDERANDO a [Lei Complementar nº. 55, de 21 de setembro de 2021](../../estat
 
 **RESOLVE:**
 
-**Art. 1º** Designar, sem ônus para o município, o servidor Anderson José Borges Claro, membro titular, instituído pela Portaria nº 047/2024, para exercer, a função de Presidente da Comissão Organizadora do Processo Seletivo Simplificado nº 002/2024, da Secretaria Municipal de Educação, Cultura, Esporte e Lazer – SECEL.
+**Art. 1º** Designar, sem ônus para o município, o servidor Anderson José Borges Claro, membro titular, instituído pela [Portaria nº 047/2024](../../portarias/2024/portaria-47-2024.md), para exercer, a função de Presidente da Comissão Organizadora do Processo Seletivo Simplificado nº 002/2024, da Secretaria Municipal de Educação, Cultura, Esporte e Lazer – SECEL.
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 

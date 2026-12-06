@@ -40,7 +40,7 @@ CONSIDERANDO o disposto nos arts. 58 e ss, da Lei Federal n. 13.019/2014, c/c o 
 
 **Art. 1º** Nomear, sem ônus para o município, os servidores abaixo relacionados, para integrarem a COMISSÃO DE MONITORAMENTO E AVALIAÇÃO DE PARCERIAS do Município de Batayporã com as Organizações da Sociedade Civil, pelo período de 02 (dois) anos.
 
-- Karine Leal Rodrigues dos Santos, Matrícula n. 013/2011 - Sônia Cristina Rodrigues Amaral, Matrícula n. 066 - Lorena Alves dos Santos, Portaria n. 86/2024
+- Karine Leal Rodrigues dos Santos, Matrícula n. 013/2011 - Sônia Cristina Rodrigues Amaral, Matrícula n. 066 - Lorena Alves dos Santos, [Portaria n. 86/2024](../../portarias/2024/portaria-86-2024.md)
 
 § 1º. Para presidir a Comissão de Seleção de Parcerias fica nomeada neste ato a servidora Karine Leal Rodrigues dos Santos, e para secretariar os serviços da Comissão fica nomeada a servidora Lorena Alves dos Santos.
 

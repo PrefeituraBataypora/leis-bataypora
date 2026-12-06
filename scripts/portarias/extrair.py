@@ -32,14 +32,22 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     # sem marca solta na margem do PDF ("v" na Portaria 191/2025)
     linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, []) if not re.fullmatch(r"\s{40,}[a-z]\s*", l)]
     linhas = [l for l in linhas if l and not LIXO.match(l)]
-    tit = re.compile(rf"PORTARIA\s+(N[º°o]?\.?\s*)?0*{numero}\b", re.I)
+    tit = re.compile(rf"PORTARIA\s+(N\.?[º°o]?\.?\s*)?0*{numero}\b", re.I)  # "Portaria N.º 015/2024" (Câmara)
     for i, l in enumerate(linhas):
         if tit.search(l) and not re.search(r"\b(da|na|pela|a) Portaria", l[:tit.search(l).start()], re.I):
-            j = next((k for k in range(i + 1, len(linhas)) if linhas[k].startswith("Matéria enviada por")), None)
+            # fim: "Matéria enviada por" ou, com várias portarias da Câmara na mesma matéria (2024), o cabeçalho
+            # "CÂMARA MUNICIPAL DE BATAYPORÃ" seguido do título da portaria seguinte
+            j = next((k for k in range(i + 1, len(linhas)) if linhas[k].startswith("Matéria enviada por") or (
+                linhas[k].upper() == "CÂMARA MUNICIPAL DE BATAYPORÃ" and k + 1 < len(linhas)
+                and re.match(r"PORTARIA\s+N", linhas[k + 1], re.I))), None)
             if j is None:
                 continue
+            r = linhas[i:j]
+            # data numa linha à parte: "Portaria n.º 033/2024." / "De 03 de junho de 2024." (Câmara, 2024)
+            if len(r) > 1 and re.fullmatch(r"de \d{1,2}º? de [a-zç]+ de \d{4}\.?", r[1], re.I):
+                r = [r[0].rstrip(" .") + " de " + r[1][3:]] + r[2:]
             # o cabeçalho da secretaria ("SECRETARIA ... - DEPARTAMENTO DE" / "HUMANOS") fica antes do título
-            return linhas[i:j]
+            return r
     return None
 
 

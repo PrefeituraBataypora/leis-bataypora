@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-157-2026.pdf){ .md-button dow
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá as anotações devidas, obedecendo as normas legais.
 
-**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 16 de setembro de 2026, revogando-se as disposições em contrário, em especial a Portaria nº 22 de 31 de janeiro de 2024.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 16 de setembro de 2026, revogando-se as disposições em contrário, em especial a [Portaria nº 22 de 31 de janeiro de 2024](../../portarias/2024/portaria-22-2024.md).
 
 Prefeitura Municipal de Batayporã-MS, aos quatorze dias do mês de setembro de 2026.
 

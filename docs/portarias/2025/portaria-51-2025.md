@@ -40,7 +40,7 @@ Exonera servidora que especifica
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº 87/2024.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 87/2024](../../portarias/2024/portaria-87-2024.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, surtindo seus efeitos a partir de 03 de março de 2025.
 

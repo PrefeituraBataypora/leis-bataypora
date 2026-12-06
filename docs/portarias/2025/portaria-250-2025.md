@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-250-2025.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 257, de 12 de dezembro de 2024, para a servidora SIMONE ALVES DE OLIVEIRA, matricula nº 012/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 13 de janeiro de 2026 a 12 de janeiro de 2029 sem ônus para o Município, atendendo ao requerimento da interessada conforme Processo nº 1819/2025 de 17/12/2025.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 257, de 12 de dezembro de 2024](../../portarias/2024/portaria-257-2024.md), para a servidora SIMONE ALVES DE OLIVEIRA, matricula nº 012/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 13 de janeiro de 2026 a 12 de janeiro de 2029 sem ônus para o Município, atendendo ao requerimento da interessada conforme Processo nº 1819/2025 de 17/12/2025.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

@@ -40,7 +40,7 @@ CONSIDERANDO o [Decreto nº 82, de 15 de agosto de 2024](../../decretos/2024/dec
 
 **Art. 1º** Nomear os servidores abaixo relacionados, para, sem ônus e sem prejuízo de suas atividades, comporem a Comissão de Recebimento de Compras no âmbito do Município de Batayporã, pelo período de até 31 de dezembro de 2025.
 
-Nome Ato de Nomeação Carlos Daniel Machado Portaria nº 79/2024 Aberilza Correa de Souza Portaria nº 81/2024 Vanderlei Aparecido dos Santos Reis Portaria 176/2024 Wesley Willian Almeida Portaria nº 83/2024 Vitória Brambila [Portaria nº 2/2025](../../portarias/2025/portaria-2-2025.md) Maria Fabiana dos Santos Pereira Matricula nº 91/2024
+Nome Ato de Nomeação Carlos Daniel Machado [Portaria nº 79/2024](../../portarias/2024/portaria-79-2024.md) Aberilza Correa de Souza [Portaria nº 81/2024](../../portarias/2024/portaria-81-2024.md) Vanderlei Aparecido dos Santos Reis [Portaria 176/2024](../../portarias/2024/portaria-176-2024.md) Wesley Willian Almeida [Portaria nº 83/2024](../../portarias/2024/portaria-83-2024.md) Vitória Brambila [Portaria nº 2/2025](../../portarias/2025/portaria-2-2025.md) Maria Fabiana dos Santos Pereira Matricula nº 91/2024
 
 **Art. 2º** A Comissão de Recebimento de Compras será presidida pelo servidor Carlos Daniel Machado .
 

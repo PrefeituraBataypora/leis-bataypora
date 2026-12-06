@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-136-2025.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 237, de 13 de novembro de 2024, para a servidora NAIARA BON COELHO, matricula nº 008/2013, lotada na Secretaria Municipal de Saúde, a partir do dia 19 de maio de 2025 a 18 de novembro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme Processo SIGA BA-ADM-Nº 2025/03314 de 19/05/2025.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 237, de 13 de novembro de 2024](../../portarias/2024/portaria-237-2024.md), para a servidora NAIARA BON COELHO, matricula nº 008/2013, lotada na Secretaria Municipal de Saúde, a partir do dia 19 de maio de 2025 a 18 de novembro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme Processo SIGA BA-ADM-Nº 2025/03314 de 19/05/2025.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

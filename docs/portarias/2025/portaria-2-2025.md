@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-2-2025.pdf){ .md-button downl
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e/ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a Portaria nº 89/2024 de 08 de abril de 2024.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [Portaria nº 89/2024](../../portarias/2024/portaria-89-2024.md) de 08 de abril de 2024.
 
 .
 

@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-185-2026.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por 04 (quatro) anos, o afastamento concedido pela portaria nº 237 de 13 de novembro de 2024, para a servidora NAIARA BON COELHO, matrícula nº 008/2013, ocupante do cargo de Recepcionista, lotado(a) na Secretaria Municipal de Saúde, a partir do dia 19 de novembro de 2026, sem ônus para o Município, atendendo ao requerimento do(a) interessado(a), protocolado sob o nº 2389/2026 de 17/11/2026.
+**Art. 1º** Prorrogar por 04 (quatro) anos, o afastamento concedido pela [portaria nº 237 de 13 de novembro de 2024](../../portarias/2024/portaria-237-2024.md), para a servidora NAIARA BON COELHO, matrícula nº 008/2013, ocupante do cargo de Recepcionista, lotado(a) na Secretaria Municipal de Saúde, a partir do dia 19 de novembro de 2026, sem ônus para o Município, atendendo ao requerimento do(a) interessado(a), protocolado sob o nº 2389/2026 de 17/11/2026.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
 

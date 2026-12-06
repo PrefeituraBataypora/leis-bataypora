@@ -29,7 +29,9 @@ NOVO = re.compile(r"^(Art\.?\s*\d|Parágrafo|§|[IVXL]+\s*[-–—]|[a-z]\)|RESO
                   r"\d{1,2}º? de [a-zç]+\s*[-–]|Das \d)", re.I)
 SECAO = re.compile(r"(DA|DAS|DO|DOS) [A-ZÀ-ÚÇ ,]+")  # "DAS ATRIBUIÇÕES", "DO MANDATO" (Portaria 192/2026)
 FUNCAO = re.compile(r"(Titular|Suplente|Enfermeir[oa]|Agente Comunitári[oa] de Saúde)\s*:")
-FECHO = re.compile(r"^(Batayporã|Prefeitura Municipal de Batayporã|Gabinete d[ao])\b.*(\d{4}|mil e [a-zà-ú ]+)\.?$", re.I)
+# com o mês da data: "Batayporã-MS, 01 de setembro de 2026." (não "Batayporã-MS, para o ano letivo de 2027.", linha
+# quebrada no meio de um artigo da Resolução SECEL 018/2026)
+FECHO = re.compile(r"^(Batayporã|Prefeitura Municipal de Batayporã|Gabinete d[ao])\b(?=.*(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)|.*\d{1,2}/\d{1,2}/\d{4}).*(\d{4}|mil e [a-zà-ú ]+)\.?$", re.I)
 
 
 MANUAL = Path.home() / "Documents/leis-bataypora-fontes/portarias"
@@ -287,6 +289,8 @@ def publicacoes(n, ano, orgao):
 
 def pagina(ano, n, orgao, versoes):
     """versoes: [(arquivo da edição, ato do Gemini, linhas)], da mais antiga para a mais nova."""
+    # o texto da publicação tornada sem efeito não entra como versão anterior (Portaria 116/2024, republicada)
+    versoes = [v for v in versoes if not v[1].get("sem_efeito")] or versoes
     arq, a, linhas = versoes[-1]
     # texto revisado à mão (ex.: anexo em tabela que o PDF embaralha): fontes/portarias/AAAA/<slug>.md
     revisado = MANUAL / ano / f"{slug(n, ano, orgao)}.md"

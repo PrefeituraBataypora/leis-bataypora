@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-20-2025.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** - Fica prorrogado por igual período o PROCESSO DE SINDICÂNCIA, instaurado pela Portaria nº 250/2024 de 03 de dezembro de 2024.
+**Art. 1º** - Fica prorrogado por igual período o PROCESSO DE SINDICÂNCIA, instaurado pela [Portaria nº 250/2024](../../portarias/2024/portaria-250-2024.md) de 03 de dezembro de 2024.
 
 **Art. 2º** - Esta Portaria entra em vigor nesta data.
 

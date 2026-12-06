@@ -56,7 +56,7 @@ RESOLVE,
 
 I- Victor de Andrade Galan, ocupante do cargo de efetivo de Contador, Matrícula nº 055, Setor de Contabilidade;
 
-II- Luzia Enilde Leon Trevisani, servidora efetiva, Matricula nº 024/2011, ocupando o cargo comissionado de Assessor II, conforme portaria nº 259/2024 de 17/12/2024, Setor de Contabilidade;
+II- Luzia Enilde Leon Trevisani, servidora efetiva, Matricula nº 024/2011, ocupando o cargo comissionado de Assessor II, conforme [portaria nº 259/2024](../../portarias/2024/portaria-259-2024.md) de 17/12/2024, Setor de Contabilidade;
 
 III- Micaely Cristina Morais dos Santos, ocupando o cargo comissionado de Assessor II, conforme [portaria nº 108/2026](../../portarias/2026/portaria-108-2026.md) de 29/05/2026, Setor de Tesouraria;
 

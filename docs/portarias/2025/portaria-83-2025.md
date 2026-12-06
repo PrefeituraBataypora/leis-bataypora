@@ -51,7 +51,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-83-2025.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs 58/2022, 191/2023, 63/2021, [106/2025](../../portarias/2025/portaria-106-2025.md), 6/2024, 179/2021, 8/2024, e 204/2021.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs 58/2022, 191/2023, 63/2021, [106/2025](../../portarias/2025/portaria-106-2025.md), [6/2024](../../portarias/2024/portaria-6-2024.md), 179/2021, [8/2024](../../portarias/2024/portaria-8-2024.md), e 204/2021.
 
 **Art. 4º** Esta portaria entra em vigor data de sua publicação e/ou afixação.
 

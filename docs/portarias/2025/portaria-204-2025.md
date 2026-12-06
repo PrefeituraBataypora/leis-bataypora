@@ -42,7 +42,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-204-2025.pdf){ .md-button dow
 
 **Art. 3º** Designar a servidora ALINE MUNIQUE SADAD DE MELO DUARTE, lotada no cargo de Assessor IV, na Secretaria Municipal de Assistência Social, para responder pela Coordenação da Vigilância Socioassistencial, a partir de 01/09/2024.
 
-**Art. 4º** Revogam-se as disposições em contrário, em especial o artigo 2º da portaria 153/2022 de 24/08/2022 e a portaria 174/2024 de 05/07/2024 .
+**Art. 4º** Revogam-se as disposições em contrário, em especial o artigo 2º da portaria 153/2022 de 24/08/2022 e a [portaria 174/2024](../../portarias/2024/portaria-174-2024.md) de 05/07/2024 .
 
 **Art. 5º** E sta portaria entrará em vigor na data de sua publicação e/ou afixação, retroagindo seus efeitos a partir de 1º de setembro.
 

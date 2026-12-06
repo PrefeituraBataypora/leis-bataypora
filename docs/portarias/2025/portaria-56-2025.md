@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-56-2025.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 60, de 26 de março de 2024, para a servidora DULCELINA ALVES DE LIMA CRUZ, matricula nº 009/2013, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 05 de março de 2025 a 04 de março de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 45163 de 28 de fevereiro de 2025.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 60, de 26 de março de 2024](../../portarias/2024/portaria-60-2024.md), para a servidora DULCELINA ALVES DE LIMA CRUZ, matricula nº 009/2013, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 05 de março de 2025 a 04 de março de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 45163 de 28 de fevereiro de 2025.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

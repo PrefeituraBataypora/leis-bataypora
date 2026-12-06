@@ -59,7 +59,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-84-2025.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs [3/2025](../../portarias/2025/portaria-3-2025.md), 259/2024, 82/2024, 23/2021, 156/2021, 81/2024, 84/2024, [7/2025](../../portarias/2025/portaria-7-2025.md), 125/2023, 91/2024, 89/2024, 150/2024, 113/2024, [6/2025](../../portarias/2025/portaria-6-2025.md), 196/2023, e 88/2024.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs [3/2025](../../portarias/2025/portaria-3-2025.md), [259/2024](../../portarias/2024/portaria-259-2024.md), [82/2024](../../portarias/2024/portaria-82-2024.md), 23/2021, 156/2021, [81/2024](../../portarias/2024/portaria-81-2024.md), [84/2024](../../portarias/2024/portaria-84-2024.md), [7/2025](../../portarias/2025/portaria-7-2025.md), 125/2023, [91/2024](../../portarias/2024/portaria-91-2024.md), [89/2024](../../portarias/2024/portaria-89-2024.md), [150/2024](../../portarias/2024/portaria-150-2024.md), [113/2024](../../portarias/2024/portaria-113-2024.md), [6/2025](../../portarias/2025/portaria-6-2025.md), 196/2023, e [88/2024](../../portarias/2024/portaria-88-2024.md).
 
 **Art. 4º** Esta portaria entra em vigor data de sua publicação e/ou afixação.
 

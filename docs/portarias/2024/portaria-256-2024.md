@@ -1,0 +1,237 @@
+---
+title: "Portaria nº 256/2024"
+data: 2024-12-12
+ementa: "Concede férias regulamentares aos servidores da Secretaria Municipal de Educação, Cultura, Esporte e Lazer."
+orgao: "Prefeitura Municipal"
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3740
+    data: 2024-12-18
+    paginas: "págs. 22 a 26"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/112875/3740---18-12-2024.pdf#page=22"
+hide:
+  - toc
+---
+
+# Portaria nº 256/2024
+
+> Concede férias regulamentares aos servidores da Secretaria Municipal de Educação, Cultura, Esporte e Lazer.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3740, de 18/12/2024, págs. 22 a 26](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/112875/3740---18-12-2024.pdf#page=22){ target="_blank" rel="noopener" }.
+
+!!! warning "Texto em revisão"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+Baixar: [PDF](../../baixar/portarias/2024/portaria-256-2024.pdf){ .md-button download="portaria-256-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-256-2024.docx){ .md-button download="portaria-256-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-256-2024.txt){ .md-button download="portaria-256-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-256-2024.md.txt){ .md-button download="portaria-256-2024.md" }
+
+**Portaria nº. 256, de 12 de dezembro de 2024.**
+{ .centro }
+
+**O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais, expede a presente portaria:
+
+**RESOLVE:**
+
+Artigo 1º - Conceder férias regulamentares aos servidores da Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 02/01/2025 a 31/01/2025:
+
+ADRIANA ALVES PEARGENTILE, matrícula nº 054/2011;  
+ADRIANA APARECIDA CALIZOTTI COSTA, matrículas nº 777 – 609;  
+ADRIANA MONTEIRO TEIXEIRA, matrícula nº 795;  
+ADRIANA RAMOS DA SILVA, matrícula nº 10/2011;  
+ADRIANA TAVARES DA ANUNCIAÇÃO, matrícula nº002/2011;  
+ANA CLAUDIA MARCHET NOGUEIRA, matrícula nº 003/2018;  
+ANDRÉ DE MOURA PEREIRA, matrícula nº001/2012;  
+ANGÉLICA SOARES DE ALMEIDA KRUNGEL, matrícula nº 052/2002;  
+BENEDITA TEIXEIRA PIRES GOMES, matrícula nº 055/2002 – 715;  
+BENEDITO APARECIDO DO NASCIMENTO, matrícula nº776;  
+CELIA APARECIDA DA COSTA ROCHA, matrícula nº 785;  
+CELIA REGINA PEREIRA DOS SANTOS, matrícula nº 679;  
+CLAUDIA DE AMORIM REIS, matrícula nº 056/2002;  
+CLAUDOMIRO NOGUEIRA DIAS, matrícula nº 028/2002;  
+CLEONICE DE MELLO MACEDA, matrícula nº 677;  
+CLEONICE FELICIANO DA SILVA LIMA, matrícula nº 611;  
+CRISTHIANY RODRIGUES DE OLIVEIRA, matrícula nº006/2022;  
+DIEGO RICARDY DA COSTA VIEIRA, matricula nº 001/2018;  
+DEYLLA CRISTINA DA SILVA LOPES DA NÓBREGA, matrícula nº 001/2023;  
+ELIANE APARECIDA DA COSTA RUFINO, matrícula n° 039/2011;  
+ELIANE DE JESUS OLIVEIRA, matrícula n° 010/2014;  
+ELENIR MIRANDA MARTINS DE LIRA, matrícula nº 015/2015;  
+ELIANE MARIA DOS SANTOS SANTA CRUZ, matrícula nº 009/2007;  
+ELCIO DE ALMEIDA BARROS, matrícula nº 035/2014;  
+ELZA BITTENCOURT MARTINS, matrícula nº 797 - 058/2002;  
+ENILZE DE SOUZA BREGUEDO, matrícula nº 638 e 757;  
+EVELIM DO PRADO BOM, matrícula nº 55/2011;  
+FERNANDA GONÇALVES GIMENES, matrícula nº 010/2016;  
+GENÉSIO OLEGÁRIO NETO, matrícula nº 45/2007;  
+GENILDA GURGEL DE SOUZA, matrícula nº 684;  
+INES MONTEIRO DE SOUZA SOLIQUE, matrícula nº38/2011;  
+ILZA RODRIGUES TREVIZANI FIUMARI, matrícula nº 012/2009;  
+IVANILZA BARBOSA DUARTE, matrícula nº044/2014;  
+IVANILDE PAIÃO FERREIRA KUNZ, matrícula nº 606 - 053/2002;  
+JAQUELINE DE SOUZA, matrícula nº 019/2011;  
+JOSÉ CÍCERO ALVES, matrícula nº 051/2008;  
+JOSÉ ROBERTO LOPES, matrícula nº030/2002;  
+JULIANE SANTANA DA SILVA, matrícula n° 050/2011;  
+JULIANNA ANTONAGI CASEIRO, matrícula n° 004/2022;  
+JÚNIOR CESAR DE SOUZA, matrículas nº 636 - 014/2015;  
+KATIA PIMENTEL VIEIRA DE OLIVEIRA, matrícula nº 625;  
+KESSIANE BEZERRA DOS SANTOS VIEIRA, matrícula nº 007/2011;  
+LUCIANA PEREIRA RODRIGUES, matrícula nº 101/07;  
+LUCILHA ARAUJO DO NASCIMENTO FAZZIO, matrículas nº 604 - 803;  
+LUCILENE ALVES DE ALMEIDA RAVAZZI, matrícula nº 578;  
+LUCIMARIA ARAUJO DO NASCIMENTO, matrícula nº 84/2007;  
+LUIS ANDRÉ DOS SANTOS, matrícula nº 012/2002;  
+LUZIA MENDES DE OLIVEIRA, matrícula nº 135/2007;  
+MAGALI DE ALMEIDA MACHADO, matrícula nº 050/2008;  
+MAGNA MARIA DA SILVA, matrícula nº 005/2014;  
+MARCIA CRISTINA MONTEIRO MORAES, matrícula nº 051/2002 e 005/2018;  
+MARCIA SANCHES PASSADOR DE SOUZA, matrícula nº 001/2021;  
+MARIA APARECIDA MIRANDA DA SILVA, matrícula nº 057/02;  
+MARIA DA GLORIA SILVA, matrícula nº 605;  
+MARIA DE FÁTIMA OLIVEIRA SILVA, matrícula nº 007/2016 MARIA FRANCINEIDE SILVA DE SOUZA, matrícula nº 007/2010;  
+MARIA GLORIA RAMOS TRACHTA, matrículas nº 063/2002 - 085/2007;  
+MARIA JACINETE DO NASCIMENTO SOUZA, matriculas nº 637 - 790;  
+MARIA JOVELINA NUNES RAMOS, matrícula nº 562;  
+MARLENE MARIA DE ALMEIDA, matrículas nº 086/07 - 001/22;  
+MARIA NILCE DOS SANTOS NASCIMENTO , matricula nº 528;  
+MARLENE WRUCK DA SILVA, matrícula nº 633;  
+MIRIAN CLAY COTA DA ROCHA, matrícula nº 003/2020;  
+MIRIAN VICENTE RAMOS DE SOUZA, matricula nº 061/2007;  
+NEDINA EMBOAVA DE SOUZA, matrícula nº 66/02 e 04/08;  
+NIVALDO FERREIRA MOREIRA, matrícula nº 004/2003;  
+NILZA DE MORAES COTA, matrículas nº 705 -004/2018 PATRICIA ALVES DA SILVA, matrícula nº 796;  
+PATRICIA NASCIMENTO DAS NEVES, matrícula nº 725;  
+PAULO ROBERTO DA SILVA, matrícula nº 003/2009;  
+RENATA DE SOUZA BOM ENZ, matrícula nº 006/2008;  
+RENATA VRECH VIDOTO DA SILVA, matrícula nº 041/2011;  
+RIDALVA DA SILVA NANTES, matrículas nº 788 - 091/2007;  
+ROSANGELA FERREIRA DO NASCIMENTO, matrícula nº 541;  
+ROSELEI DE SOUZA CASTRO, matrícula nº 005/2022;  
+SIDNEI FERREIRA DA SILVA, matrícula nº 092/2007;  
+SILVANA DE LIRA ALVES, matrícula nº 093/2007;  
+SÔNIA NANTES DE LIMA, matrícula nº 062/2002 – 607;  
+SUZANA APARECIDA SOARES MARTINS VANZELA , matricula nº 002/2022;  
+SUZI DARLEN TEIXEIRA SOARES, matrícula nº 794;  
+TANIA CRISTINA DE MELO ALMEIDA, matrículas nº 282 - 595;  
+TEREZA DE OLIVEIRA CALDEIRA, matrícula nº 025/2007;  
+VALDEMIR DIAS FARIAS, matrícula nº 133/2007;  
+VERA LÚCIA CRIVELLI CORREA, matrícula nº 745;  
+ZORADIA SANTOS DA SILVA BITU, matrícula nº 007/2008;  
+WAGNER MONTEIRO DE SOUZA, matrícula nº 004/2012;
+
+**Art. 2º** - Conceder férias regulamentares aos servidores contratados da Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 02/01/2025 a 31/01/2025:
+
+ANDRESSA CATARINA DUARTE ;  
+ANTONIO VALTER ANDRADE MICHELINI ;  
+ADRIANA ALVES FERREIRA;  
+ANDERSON GILBERTO ROCALSQUI SOAVE ;  
+ADRIANA REGINA DO NASCIMENTO;  
+ANGELA CRISTINA KRUNGEL DE BARROS ;  
+ALINE FIGUEREDO DA SILVA;  
+ALINE CRISTINA SANTOS SILVA;  
+ALINE DE OLIVEIRA FERNANDES;  
+AMELIA DIAS PEREIRA;  
+AMANDA NANTES AMARO;  
+ANA CLAUDIA SILVA CORREA;  
+ANA MARIA PEREIRA DA SILVA ;  
+ANDREIA FELICIANA TEIXEIRA ;  
+ANA FERNANDA MENDES;  
+ALEXANDRA DRUMONTE ;  
+CAROLINE DE OLIVEIRA SANTOS;  
+ALEXANDRA MARIA FIUMARI DA SILVA RODRIGUES;  
+CARLA FERNANDA DE CARVALHO CARDOSO ;  
+CARLA SENA DE PAIVA ÂNGELO;  
+CELIA CRISTINA RODRIGUES GOMES CARDOSO ;  
+CARLOS JOSE RIBEIRO;  
+CARLOS MALHORQUIM JUNIOR ;  
+CHARLES BATISTA PALAGANO;  
+CLAUDIA ALVES DA SILVA MAGGRI;  
+CLAUDINÉIA SILVA CORREA;  
+DEYSE LUCENA BREGUEDO;  
+DEISIANE CRISTINA DE SOUZA CARVALHO ;  
+DIENE BEZERRA LOPES IBRAHIM ;  
+DIEGO JÚNIOR DE SOUZA;  
+EDUARDA GONÇALVES DE ARAUJO ;  
+ELAINE MARTINEZ DOURADO ZACCHI ;  
+ELAINE REGINA HAUPTMAM RANIERO ;  
+ELISANGELA RODRIGUES XAVIER;  
+EMILIA NUNES MARUCHI ALVES , FERNANDA CASTRO GODOY GARCIA ;  
+FRANCIELLI RODRIGUES DOS SANTOS ;  
+FRANCIELLE DE SOUZA ALECRIM ;  
+GRACIELI SILVA DOS SANTOS ;  
+GABRIELLE FERNANDA LEITE THILL CANTADORI;  
+GEOVANI PONTES PEREIRA ;  
+GIANDELLE IZABEL DOS SANTOS;  
+HEBE THATIEN CARDOSO CONSOLI ;  
+HELLEN CRISTINA DA SILVA FONSECA ;  
+IARA FERREIRA DE ARAUJO;  
+JAIR SALES MIUDO ;  
+JAQUELINE FRAGA DA SILVA ;  
+JOSIANE DOS SANTOS FARIAS;  
+KATIA ANDREIA DE AQUINO;  
+KAROLAINE DOS SANTOS MOREL;  
+KENYA RODRIGUES PEREIRA DE LIMA ;  
+LAUDICEIA RAVAZE CHAMBO;  
+LEIA GOMES DA CRUZ ;  
+LETICIA VICENTIN ZANARDO ANGELO ;  
+LEIDJENY ALVES DA SILVA;  
+LUANA SOUZA DA SILVA;  
+LUCIENE APARECIDA BACCI DE ARAUJO ;  
+MAGDA SILVA DA COSTA ;  
+MARIA APARECIDA RODRIGUES DE SOUZA ;  
+MARIA DAS DORES DE SOUZA LEITE;  
+MARIA DAS GRACAS DE SOUZA;  
+MARIA FERNANDA GREGORIO;  
+MARIANA FONTANETTI DOS SANTOS;  
+MARIA ROSANGELA BARBOSA CRESCENCIO ;  
+MARIA APARECIDA DOS SANTOS SOUZA ;  
+MONICA CRISTINA PEREIRA DE OLIVEIRA DA SILVA ;  
+MARIA LUCIA AVENIA BORGES ;  
+MARIZETE ALVES DE SOUZA ;  
+MARTA BATISTA DA SILVA ;  
+MELRY SILVANA SAOVESSO FARIA ;  
+NIZILENE CARDIN DUARTE ALVES ODIRLEI CODOGNOTO DA SILVA ;  
+PATRICIA FELIX OLIVEIRA;  
+PATRICIA VIEIRA CRUZ;  
+RAYANE DA SILVA CARDOSO ;  
+RENATA JULI ANE DA SILVA GIANINI DUARTE ;  
+ROBERTA BRAZ DE MEDEIROS;  
+ROSANGELA CARVALHO DE ARAUJO ;  
+ROSANGELA KLEIN RIBEIRO ;  
+ROSELY DE ARAUJO;  
+ROSIMEIRE CRISTINA MARTINS BORGES TOLOTTI ;  
+ROSENILDE DIAS DOS SANTOS ;  
+ROSILENE SANCHES CABREIRA ;  
+ROZELI GARCIA DE ARAUJO PEREIRA ;  
+SANDRA MARA FULIOTTO ;  
+SILVELANE PEREIRA MIYAMOTO ;  
+SIMONE DE LOURDES DOS SANTOS SHENIA RIBEIRO DE LIMA ;  
+SONIA FERNANDES CANUTO ;  
+TAIS CESAR VIEIRA ;  
+TAMARA SCARLAT PEREIRA DE SOUZA ;  
+THAMYRIS CASTRO ALMEIDA ;  
+VALDELI DE JESUS SOARES DOS ANJOS ;  
+VANESSA ALVES NUNES CORREA ;  
+VANESSA ANAINARA FELIPE;  
+VINICIUS DUARTE ENZ ;  
+VIVIANE OLIVEIRA DA SILVA ;  
+VIVIANE VIDAL DOS SANTOS ;  
+ZELIA DO CARMO MANFRE ;
+
+**Art. 3º** A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
+
+**Art. 4º** Esta Portaria entra em vigor na data de sua publicação, surtindo efeitos a partir do dia 02 de janeiro de 2025.
+
+Prefeitura Municipal de Batayporã-MS., aos 12 dias do mês de dezembro de dois mil e vinte e quatro.
+
+Germino da Roz Silva  
+Prefeito Municipal
+{ .centro }
+
+Publicado e afixado na forma da Lei.
+
+Gabriel Boffo da Rocha  
+Secretaria Municipal de Administração e Finanças e Planejamento
+{ .centro }

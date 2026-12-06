@@ -23,7 +23,7 @@ hide:
 !!! note "Como está no original"
     No original, depois do art. 6º vem o art. 7º-A (não há art. 7º), e o título “Do Registro e Documentação” aparece sem número de capítulo (não há Capítulo IV). A numeração foi mantida como está na resolução publicada.
 
-Baixar: [PDF](../baixar/resolucoes-secel/resolucao-secel-009-2026.pdf){ .md-button download="resolucao-secel-009-2026.pdf" } [Word (.docx)](../baixar/resolucoes-secel/resolucao-secel-009-2026.docx){ .md-button download="resolucao-secel-009-2026.docx" } [Texto (.txt)](../baixar/resolucoes-secel/resolucao-secel-009-2026.txt){ .md-button download="resolucao-secel-009-2026.txt" } [Markdown (.md)](../baixar/resolucoes-secel/resolucao-secel-009-2026.md.txt){ .md-button download="resolucao-secel-009-2026.md" }
+Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.pdf){ .md-button download="resolucao-secel-009-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.docx){ .md-button download="resolucao-secel-009-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.txt){ .md-button download="resolucao-secel-009-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.md.txt){ .md-button download="resolucao-secel-009-2026.md" }
 
 !!! abstract "Índice"
     | Divisão | Assunto | Artigos |

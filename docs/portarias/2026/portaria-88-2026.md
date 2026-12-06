@@ -42,7 +42,7 @@ CONSIDERANDO a [Lei Complementar nº 77 de 09 de abril de 2026](../../plano-carg
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário e em especial o art. 2 da Portaria nº 41, de 28 de fevereiro de 2024.
+**Art. 3º** Revogam-se as disposições em contrário e em especial o art. 2 da [Portaria nº 41, de 28 de fevereiro de 2024](../../portarias/2024/portaria-41-2024.md).
 
 **Art. 4º** Esta portaria entrará em vigor na data de sua publicação e/ou afixação, retroagindo seus efeitos a partir de 10 de abril de 2026.
 

@@ -42,7 +42,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-99-2025.pdf){ .md-button down
 
 **Art. 3º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e admissão de pessoal.
 
-**Art. 4º** Revogam-se as disposições em contrário, e em especial a Portaria nº 111/2024.
+**Art. 4º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 111/2024](../../portarias/2024/portaria-111-2024.md).
 
 **Art. 5º** Esta portaria entra em vigor data de sua publicação e/ou afixação.
 
