@@ -1,0 +1,45 @@
+---
+title: "Resolução CMAS nº 028/2026"
+data: 2026-11-18
+ementa: "Convocar o Processo Eleitoral da Sociedade Civil para compor o CMAS no biênio 2026/2028."
+orgao: "Conselho Municipal de Assistência Social"
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 4224
+    data: 2026-11-23
+    paginas: "pág. 206"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/156815/4224---23-11-2026.pdf#page=206"
+hide:
+  - toc
+---
+
+# Resolução CMAS nº 028/2026
+
+> Convocar o Processo Eleitoral da Sociedade Civil para compor o CMAS no biênio 2026/2028.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4224, de 23/11/2026, pág. 206](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/156815/4224---23-11-2026.pdf#page=206){ target="_blank" rel="noopener" }.
+
+!!! warning "Texto em revisão"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-028-2026.pdf){ .md-button download="resolucao-cmas-028-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-028-2026.docx){ .md-button download="resolucao-cmas-028-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-028-2026.txt){ .md-button download="resolucao-cmas-028-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-028-2026.md.txt){ .md-button download="resolucao-cmas-028-2026.md" }
+
+**Resolução CMAS Nº 028/2026, de 18 de novembro de 2026.**
+{ .centro }
+
+O Conselho Municipal de Assistência Social - CMAS, no uso de suas atribuições legais, com base em reunião ordinária realizada em 17 de novembro de 2026 às 8h, nas dependências da Secretaria Municipal de Assistência Social;
+
+Resolve:
+
+**Art. 1º** - Convocar o Processo Eleitoral da Sociedade Civil para compor o CMAS no biênio 2026/2028;
+
+**Art. 2º** - Esta resolução entra em vigor na data de sua publicação; revogadas as disposições em contrário.
+
+Batayporã, 19 de novembro de 2026.
+
+Adriana Tavares da Anunciação  
+Presidente do Conselho Municipal de Assistência Social
+{ .centro }

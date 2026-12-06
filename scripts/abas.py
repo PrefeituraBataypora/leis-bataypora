@@ -9,7 +9,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 # dentro da aba Leis, estas vêm primeiro; as outras categorias seguem na ordem do menu
 LEIS_PRIMEIRO = ("Lei Orgânica", "Leis Ordinárias", "Leis Complementares")
-RESOLUCOES = ("Resoluções da Educação (SECEL)",)
+RESOLUCOES = ("Resoluções da Educação (SECEL)", "Resoluções do CMAS")
 FORA_DE_LEIS = ("Início", "Decretos", "Portarias", "Resoluções") + RESOLUCOES
 
 

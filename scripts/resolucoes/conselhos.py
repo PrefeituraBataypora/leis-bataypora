@@ -1,0 +1,148 @@
+"""Resoluções dos conselhos municipais transcritas do Diário Oficial dos Municípios (Assomasul).
+
+Usa a montagem das resoluções da SECEL (secel_diario.py) com outra seção: cada conselho tem a sua pasta em docs/
+(resolucoes-cmas/AAAA/resolucao-cmas-NNN-AAAA.md), o seu índice com a tabela de anos e o seu grupo no menu, dentro da aba
+Resoluções. As resoluções dos conselhos não têm ementa: a do site é o texto do art. 1º. O cabeçalho do conselho que vem
+depois do título ("CMAS – BATAYPORÃ-MS", "CONSELHO MUNICIPAL...", as leis de criação e o título repetido) sai.
+
+Número repetido para outro ato: fica só o primeiro, como nas portarias, até o Diário corrigir. Ato de outro conselho
+publicado com a sigla errada (a "Resolução CMAS Nº 001/2026" de 12/03/2026, que é do CMDM) vai para o conselho certo.
+
+Uso: python3 scripts/resolucoes/conselhos.py
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import secel_diario as base  # noqa: E402
+
+CONSELHOS = {
+    "cmas": {
+        "secao": {"dir": "resolucoes-cmas", "prefixo": "resolucao-cmas", "nome": "Resolução CMAS",
+                  "orgao": "Conselho Municipal de Assistência Social",
+                  "titulo": "Resoluções do CMAS",
+                  "intro": "Resoluções do Conselho Municipal de Assistência Social (CMAS) de Batayporã",
+                  "ementa_art1": True, "cabecalho": True},
+        "res": {
+            ("001", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 01/2026", "publicação")]},
+            ("002", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 02/2026", "publicação"),
+                                       ("4020-28-01-2026", "Resolução CMAS Nº 02/2026", "republicação"),
+                                       ("4042-02-03-2026", "Errata da Resolução CMAS Nº 02/2026", "errata")],
+                              "texto": 1, "anexar": [2],
+                              "anexo_manual": ("PARTILHA DE RECURSOS ORIUNDOS DO FEAS PARA O EXERCÍCIO DE 2025",
+                                               "resolucoes-cmas/2026/resolucao-cmas-002-2026-anexo.md"),
+                              "nota": "Publicada sem o anexo no Diário nº 4019 e de novo, com o Anexo I, no Diário nº "
+                                      "4020. A errata do Diário nº 4042, de 02/03/2026, corrige o título do anexo: onde "
+                                      "se lê “exercício de 2025”, leia-se “exercício de 2026”."},
+            ("003", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 03/2026", "publicação")]},
+            ("004", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 04/2026", "publicação"),
+                                       ("4042-02-03-2026", "Segunda Errata da Resolução CMAS Nº 04/2026", "errata")],
+                              "texto": 0, "anexar": [1],
+                              "nota": "No Diário nº 4020, de 28/01/2026, saiu com o número desta resolução o texto da "
+                                      "Resolução nº 02/2026, com a mesma tabela de partilha do FEAS. A “Segunda Errata da "
+                                      "Resolução CMAS Nº 04/2026” (Diário nº 4042, de 02/03/2026) corrige o título dessa "
+                                      "tabela de 2025 para 2026. O texto aqui é o da publicação no Diário nº 4019."},
+            ("005", "2026"): {"pubs": [("4019-27-01-2026", "Resolução CMAS Nº 05/2026", "publicação")]},
+            ("007", "2026"): {"pubs": [("4051-13-03-2026", "Resolução CMAS Nº 07/2026", "publicação")]},
+            ("008", "2026"): {"pubs": [("4051-13-03-2026", "Resolução CMAS Nº 08/2026", "publicação")]},
+            ("009", "2026"): {"pubs": [("4051-13-03-2026", "Resolução CMAS Nº 09/2026", "publicação")]},
+            ("010", "2026"): {"pubs": [("4051-13-03-2026", "Resolução CMAS Nº 010/2026", "publicação")]},
+            ("011", "2026"): {"pubs": [("4051-13-03-2026", "Resolução CMAS Nº 11/2026", "publicação")],
+                              "trocas": [("Mês Dia Hora Janeiro 23/01/2026 8h Fevereiro 24/02/2026 8h Março 12/03/2026 8h Abril 22/04/2026 8h Maio 21/05/2026 8h Junho 25/06/2026 8h julho 23/07/2026 8h Agosto 20/08/2026 8h Setembro 24/09/2026 8h Outubro 22/10/2026 8h Novembro 26/11/2026 8h Dezembro 15/12/2026 8h",
+                                          "| Mês | Dia | Hora |\n|---|---|---|\n| Janeiro | 23/01/2026 | 8h |\n| Fevereiro | 24/02/2026 | 8h |\n| Março | 12/03/2026 | 8h |\n| Abril | 22/04/2026 | 8h |\n| Maio | 21/05/2026 | 8h |\n| Junho | 25/06/2026 | 8h |\n| julho | 23/07/2026 | 8h |\n| Agosto | 20/08/2026 | 8h |\n| Setembro | 24/09/2026 | 8h |\n| Outubro | 22/10/2026 | 8h |\n| Novembro | 26/11/2026 | 8h |\n| Dezembro | 15/12/2026 | 8h |\n")]},
+            ("012", "2026"): {"pubs": [("4069-09-04-2026", "Resolução CMAS Nº 12/2026", "publicação")]},
+            ("013", "2026"): {"pubs": [("4082-29-04-2026", "Resolução CMAS Nº 013/2026", "publicação")]},
+            ("014", "2026"): {"pubs": [("4082-29-04-2026", "Resolução CMAS Nº 14/2026", "publicação"),
+                                       ("4132-10-07-2026", "RETIFICAÇÃO DA RESOLUÇÃO CMAS Nº14/2026", "retificação")],
+                              "data": "2026-04-28", "texto": 0, "anexar": [1],
+                              "trocas": [("FEAS, do exercício 2025.\n\n**Art. 2º**",
+                                          "FEAS, do exercício 2025.\n\n!!! info \"Retificado no Diário nº 4132\"\n"
+                                          "    A retificação publicada no Diário nº 4132, de 10/07/2026, deu nova redação a "
+                                          "este artigo e acrescentou um parágrafo único (veja o fim da página).\n\n"
+                                          "**Art. 2º**")],
+                              "nota": "Retificada no Diário nº 4132, de 10/07/2026, que deu nova redação ao art. 1º. "
+                                      "A retificação está no fim da página."},
+            ("015", "2026"): {"pubs": [("4083-30-04-2026", "Resolução CMAS Nº 15/2026", "publicação")]},
+            ("016", "2026"): {"pubs": [("4083-30-04-2026", "Resolução CMAS Nº 16/2026", "publicação")]},
+            ("017", "2026"): {"pubs": [("4083-30-04-2026", "Resolução CMAS Nº 17/2026", "publicação")]},
+            ("018", "2026"): {"pubs": [("4099-25-05-2026", "Resolução CMAS Nº 18/2026", "publicação")],
+                              "trocas": [("\n2. I - Serviços", "\nI - Serviços"), ("\n3. II - Equipes", "\nII - Equipes")]},
+            ("019", "2026"): {"pubs": [("4122-26-06-2026", "Resolução CMAS Nº 19/2026", "publicação")]},
+            ("020", "2026"): {"pubs": [("4137-17-07-2026", "Resolução CMAS Nº 20/2026", "publicação")]},
+            ("021", "2026"): {"pubs": [("4137-17-07-2026", "Resolução CMAS Nº 21/2026", "publicação")]},
+            ("022", "2026"): {"pubs": [("4140-22-07-2026", "Resolução CMAS Nº 22/2026", "publicação")],
+                              "trocas": [("disposições em contrário Batayporã,21 de julho",
+                                          "disposições em contrário\n\nBatayporã,21 de julho")]},
+            ("023", "2026"): {"pubs": [("4141-23-07-2026", "Resolução CMAS Nº 23/2026", "publicação")]},
+            ("024", "2026"): {"pubs": [("4141-23-07-2026", "Resolução CMAS Nº 24/2026", "publicação")]},
+            ("025", "2026"): {"pubs": [("4144-28-07-2026", "Resolução CMAS Nº 25/2026", "publicação")],
+                              # o plano de aplicação, montado à mão a partir do texto do Diário
+                              "anexo_manual": ("ANEXO I", "resolucoes-cmas/2026/resolucao-cmas-025-2026-anexo.md")},
+            ("026", "2026"): {"pubs": [("4172-04-09-2026", "Resolução CMAS Nº 26/2026", "publicação")]},
+            ("027", "2026"): {"pubs": [("4208-28-10-2026", "Resolução CMAS Nº 27/2026", "publicação"),
+                                       ("4209-29-10-2026", "Republicação por Incorreção da Resolução CMAS Nº 27/2026",
+                                        "republicação")],
+                              "ementa": "Dispõe sobre os critérios e prazos para a concessão dos Benefícios Eventuais "
+                                        "no âmbito municipal do Sistema Único de Assistência Social (SUAS).",
+                              "nota": "Saiu duas vezes seguidas no Diário nº 4208 e foi republicada por incorreção no "
+                                      "Diário nº 4209, de 29/10/2026. O texto é o da republicação.",
+                              "anexo_nota": {"ANEXO II": "O Anexo II (fluxo municipal para concessão de benefícios "
+                                                         "eventuais em situações atendidas pelo CREAS) é um fluxograma e "
+                                                         "não foi transcrito."},
+                              "trocas": [("MARIA APARECIDA MELO DA SILVA Coordenadora CIB/MS CONCEIÇÃO ISABEL AIVI DE "
+                                          "FIGUEIREDO COEGEMAS/MS Fontes de conferência:",
+                                          "MARIA APARECIDA MELO DA SILVA  \nCoordenadora CIB/MS\n\n"
+                                          "CONCEIÇÃO ISABEL AIVI DE FIGUEIREDO  \nCOEGEMAS/MS\n\nFontes de conferência:")]},
+            ("028", "2026"): {"pubs": [("4224-23-11-2026", "Resolução CMAS Nº 028/2026", "publicação")]},
+            ("029", "2026"): {"pubs": [("4224-23-11-2026", "Resolução CMAS Nº 029/2026", "publicação")],
+                              "trocas": [("Representante da OSC - APAE Alessandra Vanessa Sanches Rodrigues PRESIDENTE "
+                                          "Representante dos Trabalhadores do SUAS Tatiane do Espírito Santo de Almeida Sá "
+                                          "COORDENADORA Representante dos Usuários do SUAS Zelinda Munhoz Segóvia RELATORA",
+                                          "| Representação | Nome | Função |\n|---|---|---|\n"
+                                          "| Representante da OSC - APAE | Alessandra Vanessa Sanches Rodrigues | PRESIDENTE |\n"
+                                          "| Representante dos Trabalhadores do SUAS | Tatiane do Espírito Santo de Almeida Sá | "
+                                          "COORDENADORA |\n"
+                                          "| Representante dos Usuários do SUAS | Zelinda Munhoz Segóvia | RELATORA |")]},
+            ("030", "2026"): {"pubs": [("4224-23-11-2026", "RESOLUÇÃO CMAS Nº 30", "publicação"),
+                                       ("4228-27-11-2026", "RETIFICAÇÃO DA RESOLUÇÃO CMAS Nº 30", "retificação")],
+                              "texto": 0, "fim_manual": "resolucoes-cmas/2026/resolucao-cmas-030-2026-retificacao.md",
+                              "anexos_graficos": "O Anexo I (requerimento de habilitação) é um formulário em branco e "
+                                                 "não foi transcrito.",
+                              "trocas": [("\n\n**Art. 6º** A documentação",
+                                          "\n\n!!! info \"Retificado no Diário nº 4228\"\n    A retificação publicada no "
+                                          "Diário nº 4228, de 27/11/2026, deu nova redação a este artigo (veja o fim da "
+                                          "página).\n\n**Art. 6º** A documentação"),
+                                         ("\n\n**Art. 7º** A direção",
+                                          "\n\n!!! info \"Retificado no Diário nº 4228\"\n    A retificação publicada no "
+                                          "Diário nº 4228, de 27/11/2026, deu nova redação a este artigo e prorrogou o prazo "
+                                          "para 01/12/2026 (veja o fim da página).\n\n**Art. 7º** A direção")],
+                              "nota": "Retificada no Diário nº 4228, de 27/11/2026, que deu nova redação aos arts. 5º e "
+                                      "6º e incluiu os Anexos II, III e IV. A retificação está no fim da página."},
+            ("031", "2026"): {"pubs": [("4225-24-11-2026", "RESOLUÇÃO CMAS Nº 31/2026", "publicação")],
+                              "ementa": "Regimento Interno Eleitoral da Assembleia Geral Extraordinária dos órgãos e "
+                                        "entidades não governamentais de Assistência Social.",
+                              "trocas": [("ASSEMBLEIA GERAL EXTRAORDINÁRIA DOS ÓRGÃOS E ENTIDADES NÃO GOVERNAMENTAIS DE "
+                                          "ASSISTÊNCIA SOCIAL REGIMENTO INTERNO ELEITORAL A Comissão",
+                                          "**ASSEMBLEIA GERAL EXTRAORDINÁRIA DOS ÓRGÃOS E ENTIDADES NÃO GOVERNAMENTAIS DE "
+                                          "ASSISTÊNCIA SOCIAL**  \n**REGIMENTO INTERNO ELEITORAL**\n{ .centro }\n\n"
+                                          "A Comissão")]},
+            ("032", "2026"): {"pubs": [("4229-30-11-2026", "Resolução CMAS Nº 32/2026", "publicação")]},
+            ("033", "2026"): {"pubs": [("4229-30-11-2026", "Resolução CMAS Nº 33/2026", "publicação")]},
+        },
+    },
+}
+
+
+def montar(sigla):
+    c = CONSELHOS[sigla]
+    base.SECAO = c["secao"]
+    base.SEC = base.DOCS / c["secao"]["dir"]
+    for (n, ano), cfg in c["res"].items():
+        base.pagina(n, ano, cfg)
+    base.indice_secao()
+    print(sigla.upper(), len(c["res"]), "resoluções")
+
+
+if __name__ == "__main__":
+    for sigla in sys.argv[1:] or CONSELHOS:
+        montar(sigla)

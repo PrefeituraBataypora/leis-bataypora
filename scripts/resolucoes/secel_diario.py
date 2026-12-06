@@ -21,7 +21,12 @@ import indice  # noqa: E402
 import montar  # noqa: E402
 
 DOCS = RAIZ / "docs"
-SEC = DOCS / "resolucoes-secel"
+# a seção do site; scripts/resolucoes/conselhos.py troca SECAO e SEC para montar as resoluções dos conselhos
+SECAO = {"dir": "resolucoes-secel", "prefixo": "resolucao-secel", "nome": "Resolução SECEL",
+         "orgao": "Secretaria Municipal de Educação, Cultura, Esporte e Lazer",
+         "titulo": "Resoluções da Educação (SECEL)",
+         "intro": "Resoluções da Secretaria Municipal de Educação, Cultura, Esporte e Lazer (SECEL) de Batayporã"}
+SEC = DOCS / SECAO["dir"]
 TEXTO = Path.home() / "Documents/leis-bataypora-fontes/diario"
 AVISO = "Este texto não substitui o publicado no Diário Oficial da Assomasul."
 
@@ -150,7 +155,7 @@ RES = {
                            "Assistente Social.\n\n**DISPOSIÇÕES GERAIS**\n{ .centro }\n")]},
 }
 # começo do corpo, depois da ementa: "A SECRETÁRIA MUNICIPAL...", "A Secretaria Municipal...", "A professora Fernanda..."
-CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA)")
+CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA|Conselho|CONSELHO)")
 
 
 def recorte(arq, inicio):
@@ -165,7 +170,7 @@ def recorte(arq, inicio):
         s = l.strip()
         if not dentro and s.startswith(inicio):
             dentro = True
-            s = re.sub(r"^Republica(da|ção)? por incorreção\s+(a\s+)?", "", s)
+            s = re.sub(r"^(Republica(da|ção)? por incorreção\s+(da\s+|a\s+)?|RETIFICAÇÃO DA\s+)", "", s, flags=re.I)
         if not dentro:
             continue
         if s.startswith("Matéria enviada por"):
@@ -178,6 +183,11 @@ def recorte(arq, inicio):
 
 
 def ementa(linhas):
+    if SECAO.get("ementa_art1"):
+        # sem ementa (resoluções dos conselhos): o texto do art. 1º ("Aprovar os Balancetes...")
+        txt = re.sub(r"\s+", " ", " ".join(linhas))
+        m = re.search(r"Art\.?\s*1\s*[º°o]?\s*[-–.]?\s*(.+?)(?:;|\.)?\s*Art\.?\s*2", txt)
+        return m.group(1).strip().rstrip(";.") + "."
     k = next(i for i, l in enumerate(linhas) if i and CORPO.match(l))
     return re.sub(r"\s+", " ", " ".join(linhas[1:k])).strip().strip("“”\"").strip().rstrip(".") + "."
 
@@ -199,6 +209,8 @@ def divisoes(md):
     # ("Título III Do Regime Escolar Capítulo I Da Matrícula Seção I Princípios Gerais"); e por extenso, "Capítulo
     # Primeiro – Da Denominação e Participação" (regulamento da 006/2025)
     md = re.sub(rf"(\S)  \n((?:{DIVM}|{DIVX}) )", r"\1\n\n\2", md)
+    # o primeiro artigo do capítulo na mesma linha ("Capítulo I – Do objetivo... Artigo 1º - ...", 031/2026 do CMAS)
+    md = re.sub(rf"(?m)^((?:{DIVM}|{DIVX})\b[^\n]*?) (Art(?:igo|\.)\s*\d+\s*º)", r"\1\n\n\2", md)
 
     def minusc(m):
         partes = re.split(rf"\s(?=(?:Capítulo|Capitulo|Seção) [IVXLC]+ )", m.group(0))
@@ -207,24 +219,43 @@ def divisoes(md):
     return re.sub(r"\*\*Art\. (\d+)\.\*\* - ([A-Z]) –", r"**Art. \1-\2** –", md)
 
 
+def sem_cabecalho(linhas, pags):
+    """Sem o cabeçalho do conselho depois do título ("CMAS – BATAYPORÃ-MS", "CONSELHO MUNICIPAL...", as leis), até o
+    título repetido."""
+    if not SECAO.get("cabecalho"):
+        return linhas, pags
+    norm = lambda x: re.sub(r"\W", "", x.lower())
+    k = next((i for i in range(1, min(9, len(linhas))) if norm(linhas[i]).endswith(norm(linhas[0]))), 0)
+    # o título repetido é o completo ("RETIFICAÇÃO DA RESOLUÇÃO..."; recorte() tira o "RETIFICAÇÃO DA" do primeiro)
+    return linhas[k:k + 1] + linhas[k + 1:], pags[k:k + 1] + pags[k + 1:]
+
+
 def pagina(n, ano, cfg):
-    s = f"resolucao-secel-{n}-{ano}"
+    s = f"{SECAO['prefixo']}-{n}-{ano}"
     if cfg.get("manual"):
         return pagina_manual(s, ano, cfg)
-    pubs, linhas = [], None
+    pubs, recs = [], []
     for arq, inicio, tipo in cfg["pubs"]:
-        linhas, pags = recorte(arq, inicio)
-        ini, fim = pags[0], pags[-1]
+        recs.append(recorte(arq, inicio))
+        ini, fim = recs[-1][1][0], recs[-1][1][-1]
         data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
         pubs.append({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": tipo,
                      "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq})
-    tit = f"Resolução SECEL nº {n}/{ano}"
-    em = ementa(linhas)
+    # o texto é o da última publicação, ou o de cfg["texto"] (quando a última é uma errata)
+    k_texto = cfg.get("texto", -1)
+    linhas, pags = sem_cabecalho(*recs[k_texto])
+    tit = f"{SECAO['nome']} nº {n}/{ano}"
+    em = cfg.get("ementa") or ementa(linhas)
     # título em maiúsculas: "RESOLUÇÃO SECEL Nº 008, DE 08 DE JULHO DE 2026"
     data = cfg.get("data") or montar.data_do_titulo(linhas[0], ano) or montar.data_do_titulo(linhas[0].lower().replace("1º", "1"), ano)
     assert data, (tit, linhas[0])
     # anexos ("ANEXO ÚNICO", "ANEXO I"...): depois das assinaturas; cada um é montado como um texto à parte
     ks = [i for i, l in enumerate(linhas) if i and re.match(cfg.get("anexos_re", r"ANEXO\b"), l.strip())]
+    if SECAO.get("cabecalho") and not ks:
+        # anexo sem o nome "ANEXO" (resoluções dos conselhos): o que vem depois da assinatura do presidente
+        a = next((i for i, l in enumerate(linhas) if re.match(r"(Vice-)?Presidente do Conselho", l)), None)
+        if a is not None and a + 1 < len(linhas):
+            ks = [a + 1]
     if cfg.get("anexo_manual"):
         marca, arq_anexo = cfg["anexo_manual"]
         ks = [next(i for i, l in enumerate(linhas) if i and l.strip() == marca)]
@@ -232,20 +263,34 @@ def pagina(n, ano, cfg):
     if cfg.get("anexo_manual"):
         md += "\n" + (Path.home() / "Documents/leis-bataypora-fontes" / arq_anexo).read_text()
     if ks and cfg.get("anexos_graficos"):
-        url = indice.link({**pubs[-1], "pagina_inicial": pags[ks[0]]})
+        url = indice.link({**pubs[k_texto], "pagina_inicial": pags[ks[0]]})
         md += f"\n{cfg['anexos_graficos']} Veja na [publicação no Diário Oficial]({url}){indice.NOVA_ABA}.\n"
     elif ks and not cfg.get("anexo_manual"):
         for a, b in zip(ks, ks[1:] + [len(linhas)]):
             t = re.sub(r"\s+", " ", linhas[a]).strip().rstrip(".")
+            if t in cfg.get("anexo_nota", {}):
+                # anexo gráfico (fluxograma, quadro): só o título e um aviso com o link para a página do Diário
+                url = indice.link({**pubs[k_texto], "pagina_inicial": pags[a]})
+                md += (f"\n**{t}**\n{{ .centro }}\n\n{cfg['anexo_nota'][t]} Veja na [publicação no Diário Oficial]"
+                       f"({url}){indice.NOVA_ABA}.\n")
+                continue
             md += "\n" + montar.markdown(linhas[a:b]).replace(f"**{t}.**", f"**{t}**", 1)
     # a ementa entre aspas não termina em ponto ("...da diretora.”"): o corpo ("A Secretaria Municipal...") começa
     # outro parágrafo
-    k = next(i for i, l in enumerate(linhas) if i and CORPO.match(l))
+    k = next((i for i, l in enumerate(linhas) if i and CORPO.match(l)), 1)
     corpo = re.sub(r"\s+", " ", linhas[k]).strip()[:40]
     md = md.replace(" " + corpo, "\n\n" + corpo, 1)
+    # erratas e retificações "onde se lê / leia-se": o texto delas vai no fim da página
+    for k in cfg.get("anexar", []):
+        ad = montar.markdown(sem_cabecalho(*recs[k])[0])
+        ad = re.sub(r"\s*\b(Onde se lê:|Leia-se:)\s*", r"\n\n**\1**\n\n", ad)
+        md += "\n" + re.sub(r"(\S) (Batayporã\s*[–-]\s*MS,)", r"\1\n\n\2", ad)
+    if cfg.get("fim_manual"):
+        # retificação longa, montada à mão na pasta de fontes
+        md += "\n" + (Path.home() / "Documents/leis-bataypora-fontes" / cfg["fim_manual"]).read_text()
     for old, new in cfg.get("trocas", []):
         assert old in md, (tit, old)
-        md = md.replace(old, new)
+        md = md.replace(old, new, 1)
     md = divisoes(md)
     if cfg.get("titulos_numerados"):
         # "1. FUNDAMENTAÇÃO LEGAL Esta Proposta..." (anexo da 010/2025): o título vai para uma linha própria
@@ -253,6 +298,8 @@ def pagina(n, ano, cfg):
                     r"**\1 \2**\n\n", md)
     # links() é das portarias (docs/portarias/AAAA/), na mesma profundidade de docs/resolucoes-secel/AAAA/
     md = montar.links(md, ano, s)
+    # "Lei Orgânica da Assistência Social" (LOAS, a Lei Federal nº 8.742/1993) não é a Lei Orgânica do Município
+    md = re.sub(r"\[(Lei Orgânica)\]\([^)]*\)(?=\s+da\s+Assistência|\s+de\s+Assistência|\s*da\s+Assistência| da AS|\s*–\s*LOAS|\s*\(LOAS)", r"\1", md)
     return gravar(s, ano, tit, data, em, pubs, md, cfg)
 
 
@@ -271,9 +318,8 @@ def pagina_manual(s, ano, cfg):
 def gravar(s, ano, tit, data, em, pubs, md, cfg):
     if montar.baixar.omitir(md) != md:
         raise SystemExit(f"{tit}: o texto tem número de documento pessoal")
-    b = f"../../baixar/resolucoes-secel/{ano}/{s}"
-    cab = ["---", f'title: "{tit}"', f"data: {data}", f"ementa: {montar.yaml(em)}", 'orgao: "Secretaria Municipal de '
-           'Educação, Cultura, Esporte e Lazer"', 'extracao: "Diário Oficial dos Municípios (Assomasul)"',
+    b = f"../../baixar/{SECAO['dir']}/{ano}/{s}"
+    cab = ["---", f'title: "{tit}"', f"data: {data}", f"ementa: {montar.yaml(em)}", f'orgao: "{SECAO["orgao"]}"', 'extracao: "Diário Oficial dos Municípios (Assomasul)"',
            "revisao: pendente"] + indice.yaml_front(pubs) + [
         "hide:", "  - toc", "---", "", f"# {tit}", "", f"> {em}", ""] + indice.linhas_md(pubs) + [
         '!!! warning "Texto em revisão"', f"    {AVISO}", ""]
@@ -295,7 +341,7 @@ def campo(fm, k):
 def indice_secao():
     """Índice geral (tabela de anos), um índice por ano e o menu, como nas portarias."""
     por_ano = {}
-    for p in SEC.glob("*/resolucao-secel-*.md"):
+    for p in SEC.glob(f"*/{SECAO['prefixo']}-*.md"):
         fm = p.read_text().split("\n---\n", 1)[0]
         pubs = [{"diario": indice.ASSOMASUL, "edicao": int(m.group(1)), "data": m.group(2), "tipo": m.group(4),
                  "pagina_inicial": int(re.findall(r"\d+", m.group(3))[0]),
@@ -309,16 +355,15 @@ def indice_secao():
     anos = sorted(por_ano, reverse=True)
     for ano in anos:
         linhas = sorted(por_ano[ano], reverse=True)
-        out = ["---", f'title: "Resoluções da Educação (SECEL) de {ano}"', "hide:", "  - toc", "---", "",
-               f"# Resoluções da Educação (SECEL) de {ano}", "",
+        out = ["---", f'title: "{SECAO["titulo"]} de {ano}"', "hide:", "  - toc", "---", "",
+               f"# {SECAO['titulo']} de {ano}", "",
                "| Norma | Data | Ementa | Publicação |", "|---|---|---|---|"]
         out += [f"| [{t}]({s}.md) | {indice.br(d)} | {e} | {pub} |" for d, s, t, e, pub in linhas]
         (SEC / ano / "index.md").write_text("\n".join(out) + "\n")
         por_ano[ano] = linhas
-    out = ["---", 'title: "Resoluções da Educação (SECEL)"', "hide:", "  - toc", "---", "",
-           "# Resoluções da Educação (SECEL)", "",
-           "Resoluções da Secretaria Municipal de Educação, Cultura, Esporte e Lazer (SECEL) de Batayporã, separadas "
-           "pelo ano de publicação. Escolha o ano no menu ou na tabela abaixo.", "",
+    out = ["---", f'title: "{SECAO["titulo"]}"', "hide:", "  - toc", "---", "",
+           f"# {SECAO['titulo']}", "",
+           f"{SECAO['intro']}, separadas pelo ano de publicação. Escolha o ano no menu ou na tabela abaixo.", "",
            "| Ano | Resoluções |", "|---|---:|"]
     out += [f"| [{ano}]({ano}/index.md) | {len(por_ano[ano])} |" for ano in anos]
     (SEC / "index.md").write_text("\n".join(out) + "\n")
@@ -326,13 +371,14 @@ def indice_secao():
     toml = RAIZ / "zensical.toml"
     t = toml.read_text()
     # entradas soltas (o menu antigo) ou subgrupos por ano, na indentação do índice; o "] }," do grupo fica
-    m = re.search(r'(?m)^( *)"resolucoes-secel/index\.md",\n(?:\1(?:  )?"resolucoes-secel/[^"]+",\n'
+    d = SECAO["dir"]
+    m = re.search(rf'(?m)^( *)"{d}/index\.md",\n(?:\1(?:  )?"{d}/[^"]+",\n'
                   r'|\1\{ "\d{4}" = \[\n|\1\] \},\n)*', t)
     ind = m.group(1)
-    bloco = ind + '"resolucoes-secel/index.md",\n'
+    bloco = ind + f'"{d}/index.md",\n'
     for ano in anos:
-        bloco += f'{ind}{{ "{ano}" = [\n{ind}  "resolucoes-secel/{ano}/index.md",\n'
-        bloco += "".join(f'{ind}  "resolucoes-secel/{ano}/{s}.md",\n' for _, s, *_ in por_ano[ano])
+        bloco += f'{ind}{{ "{ano}" = [\n{ind}  "{d}/{ano}/index.md",\n'
+        bloco += "".join(f'{ind}  "{d}/{ano}/{s}.md",\n' for _, s, *_ in por_ano[ano])
         bloco += f"{ind}] }},\n"
     toml.write_text(t[:m.start()] + bloco + t[m.end():])
 
@@ -340,4 +386,4 @@ if __name__ == "__main__":
     for (n, ano), cfg in RES.items():
         pagina(n, ano, cfg)
     indice_secao()
-    print(len(RES), "resoluções do Diário;", len(list(SEC.glob("*/resolucao-secel-*.md"))), "na seção")
+    print(len(RES), "resoluções do Diário;", len(list(SEC.glob(f"*/{SECAO['prefixo']}-*.md"))), "na seção")
