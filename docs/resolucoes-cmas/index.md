@@ -12,3 +12,4 @@ Resoluções do Conselho Municipal de Assistência Social (CMAS) de Batayporã, 
 |---|---:|
 | [2026](2026/index.md) | 32 |
 | [2025](2025/index.md) | 18 |
+| [2024](2024/index.md) | 25 |
