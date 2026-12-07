@@ -22,7 +22,7 @@ publicacao:
     edicao: 4233
     data: 2026-12-04
     paginas: "pág. 55"
-    tipo: "publicação"
+    tipo: "publicação sem efeito"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157752/4233---04-12-2026.pdf#page=55"
 hide:
   - toc
@@ -34,7 +34,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4228, de 27/11/2026, págs. 64 a 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157285/4228---27-11-2026.pdf#page=64){ target="_blank" rel="noopener" }.  
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4232, de 03/12/2026, pág. 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157657/4232---03-12-2026.pdf#page=60){ target="_blank" rel="noopener" }.  
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4233, de 04/12/2026, pág. 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157752/4233---04-12-2026.pdf#page=55){ target="_blank" rel="noopener" }.
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 4233, de 04/12/2026, pág. 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157752/4233---04-12-2026.pdf#page=55){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

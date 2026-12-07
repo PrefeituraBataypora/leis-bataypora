@@ -2354,6 +2354,7 @@ nav = [
     "portarias/index.md",
     { "2026" = [
       "portarias/2026/index.md",
+      "portarias/2026/portaria-193-2026.md",
       "portarias/2026/portaria-192-2026.md",
       "portarias/2026/portaria-191-2026.md",
       "portarias/2026/portaria-189-2026.md",
