@@ -2354,6 +2354,7 @@ nav = [
     "portarias/index.md",
     { "2026" = [
       "portarias/2026/index.md",
+      "portarias/2026/portaria-194-2026.md",
       "portarias/2026/portaria-193-2026.md",
       "portarias/2026/portaria-192-2026.md",
       "portarias/2026/portaria-191-2026.md",
@@ -3202,6 +3203,7 @@ nav = [
       "resolucoes-cmas/index.md",
       { "2026" = [
         "resolucoes-cmas/2026/index.md",
+        "resolucoes-cmas/2026/resolucao-cmas-034-2026.md",
         "resolucoes-cmas/2026/resolucao-cmas-033-2026.md",
         "resolucoes-cmas/2026/resolucao-cmas-032-2026.md",
         "resolucoes-cmas/2026/resolucao-cmas-031-2026.md",
