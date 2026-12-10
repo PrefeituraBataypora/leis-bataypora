@@ -14,7 +14,7 @@ hide:
 > Dispõe sobre a elaboração dos Estudos Técnicos Preliminares – ETP, regidos pela Lei Federal n° 14.133, de 1° de abril de 2021, para a aquisição de bens e a contratação de serviços e obras de qualquer natureza, no âmbito da Administração Municipal de Batayporã-MS.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-84-2023/decreto-84-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-84-2023.pdf){ .md-button download="decreto-84-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-84-2023.docx){ .md-button download="decreto-84-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-84-2023.txt){ .md-button download="decreto-84-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-84-2023.md.txt){ .md-button download="decreto-84-2023.md" }
 

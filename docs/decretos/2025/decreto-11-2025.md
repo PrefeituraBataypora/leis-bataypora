@@ -37,7 +37,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3785, de 21/02/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116477/3785---21-02-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-11-2025/decreto-11-2025.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (19/02/2025)"
     Tornou sem efeito a publicação do Decreto nº 11, de 11 de fevereiro de 2025, realizada em 12/02/2025 no Diário Oficial da Associação dos Municípios de Mato Grosso do Sul (Edição nº 3778, págs. 50 e 51), sendo o decreto republicado por incorreção em 20/02/2025.

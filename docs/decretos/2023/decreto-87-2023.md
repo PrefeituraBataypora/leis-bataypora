@@ -14,7 +14,7 @@ hide:
 > Dispõe sobre os procedimentos administrativos para a realização de pesquisa de preços para a aquisição de bens e a contratação de serviços no âmbito dos órgãos da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã–MS, nos termos da Lei Federal nº. 14.133, de 1º de abril de 2021, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-87-2023/decreto-87-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 57/2024"
     O [Decreto nº 57/2024](../2024/decreto-57-2024.md) alterou o § 2º do art. 5º (acrescenta os incisos V e VI).

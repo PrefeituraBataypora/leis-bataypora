@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3905, de 15/08/2025, págs. 44 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127788/3905---15-08-2025.pdf#page=44){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-62-2025/decreto-62-2025.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2025/decreto-62-2025.pdf){ .md-button download="decreto-62-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-62-2025.docx){ .md-button download="decreto-62-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-62-2025.txt){ .md-button download="decreto-62-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-62-2025.md.txt){ .md-button download="decreto-62-2025.md" }
 

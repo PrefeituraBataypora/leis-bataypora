@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a concessão de empréstimo consignado em folha de pagame
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 023.2023-CONSIGNAÇÃO EM FOLHA 45%.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3314
+    data: 2023-04-05
+    paginas: "pág. 63"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84287/3314---05-04-2023.pdf#page=63"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre a concessão de empréstimo consignado em folha de pagamento do servidor público municipal do Poder Executivo, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3314, de 05/04/2023, pág. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84287/3314---05-04-2023.pdf#page=63){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-23-2023.pdf){ .md-button download="decreto-23-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-23-2023.docx){ .md-button download="decreto-23-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-23-2023.txt){ .md-button download="decreto-23-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-23-2023.md.txt){ .md-button download="decreto-23-2023.md" }
 

@@ -5,6 +5,13 @@ ementa: "Dispõe sobre o lançamento do IPTU - Imposto Predial e Territorial Urb
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 002.2023-LANÇAMENTO IPTU 2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3259
+    data: 2023-01-16
+    paginas: "pág. 20"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77552/3259---16-01-2023.pdf#page=20"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre o lançamento do IPTU - Imposto Predial e Territorial Urbano do Exercício de 2023, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3259, de 16/01/2023, pág. 20](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77552/3259---16-01-2023.pdf#page=20){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-2-2023.pdf){ .md-button download="decreto-2-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-2-2023.docx){ .md-button download="decreto-2-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-2-2023.txt){ .md-button download="decreto-2-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-2-2023.md.txt){ .md-button download="decreto-2-2023.md" }
 

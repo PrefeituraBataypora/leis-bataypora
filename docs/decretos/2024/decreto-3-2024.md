@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3509, de 18/01/2024, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95983/3509---18-01-2024.pdf#page=66){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-3-2024/decreto-3-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (17/01/2024)"
     Tornou sem efeito a publicação de 17/01/2024 (Edição nº 3508, p. 83) no Diário Oficial da Associação dos Municípios de Mato Grosso do Sul, sendo o decreto republicado em 18/01/2024 (Edição nº 3509, p. 66).

@@ -5,6 +5,13 @@ ementa: "Nomeia Comissão de Avaliação de Bens móveis pertencentes ao Patrim�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 054.2023-NOMEIA COMISSÃO AVALIAÇÃO BENS MÓVEIS INSERVÍVEIS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3393
+    data: 2023-07-31
+    paginas: "págs. 113 a 115"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=113"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Nomeia Comissão de Avaliação de Bens móveis pertencentes ao Patrimônio Público do Município de Batayporã–MS, declarados inservíveis por meio dos Decretos de nºs 50/2019 e 53/2023, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3393, de 31/07/2023, págs. 113 a 115](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=113){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (07/08/2023)"
     Tornou sem efeito a publicação do Decreto nº 54, de 28 de julho de 2023, efetuada em 31/07/2023 (páginas 113 a 115, Edição nº 3393 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul).

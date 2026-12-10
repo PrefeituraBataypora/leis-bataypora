@@ -11,6 +11,13 @@ publicacao:
     data: 2023-01-13
     paginas: "págs. 19 a 20"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77536/3258---13-01-2023.pdf#page=19"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3310
+    data: 2023-03-30
+    paginas: "pág. 223"
+    tipo: "retificação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/83981/3310---30-03-2023.pdf#page=223"
 hide:
   - toc
 ---
@@ -19,10 +26,11 @@ hide:
 
 > Delega competências e autorização para ordenadores de despesas assinarem documentos contábeis, de licitações, de prestação de contas, entre outros, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3258, de 13/01/2023, págs. 19 a 20.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3258, de 13/01/2023, págs. 19 a 20](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77536/3258---13-01-2023.pdf#page=19){ target="_blank" rel="noopener" }.  
+**Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3310, de 30/03/2023, pág. 223](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/83981/3310---30-03-2023.pdf#page=223){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-1-2023/decreto-1-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (02/05/2023)"
     Retificou a publicação de 13/01/2023 no Diário Oficial da ASSOMASUL (Edição nº 3258, pp. 19 e 20) quanto ao parágrafo único do art. 7º: onde se leu "Secretário Municipal de Educação, Cultura, Esportes e Lazer", leia-se "Secretário Municipal de Governo".

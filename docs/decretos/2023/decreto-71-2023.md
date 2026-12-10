@@ -14,7 +14,7 @@ hide:
 > Institui a Comissão Municipal de Acompanhamento de Regularização Fundiária – COMARF, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 104/2024"
     O [Decreto nº 104/2024](../2024/decreto-104-2024.md) alterou os membros da Secretaria Municipal de Saúde.

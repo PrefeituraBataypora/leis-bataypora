@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3521, de 05/02/2024, pág. 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97412/3521---05-02-2024.pdf#page=116){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (02/02/2024)"
     Retificou o art. 6º (referido no aviso como 'Parágrafo único do art. 6º') da publicação no Diário Oficial de 31/01/2024 (Edição nº 3518, p. 147): onde se lia 'Este Decreto entra em vigor na data de sua publicação.', leia-se 'Este Decreto entra em vigor na data de sua publicação, com efeitos contados a partir de 1º de janeiro de 2024 a 31 de dezembro de 2024.' (publicado no Diário Oficial nº 3521, em 05/02/2024).

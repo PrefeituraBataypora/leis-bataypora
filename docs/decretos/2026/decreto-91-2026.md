@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4200, de 16/10/2026, págs. 93 a 101](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154642/4200---16-10-2026.pdf#page=93){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-91-2026/decreto-91-2026.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 98/2026"
     O [Decreto nº 98/2026](decreto-98-2026.md) alterou os Anexos II, III e IV.

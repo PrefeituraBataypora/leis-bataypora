@@ -14,7 +14,7 @@ hide:
 > Da nova redação ao Decreto nº. 077/2015 de 27 de julho de 2015, que instituiu o Comitê de Investigação e Prevenção de Mortalidade Materna, Infantil e Fetal do Batayporã-MS, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-69-2023.pdf){ .md-button download="decreto-69-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-69-2023.docx){ .md-button download="decreto-69-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-69-2023.txt){ .md-button download="decreto-69-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-69-2023.md.txt){ .md-button download="decreto-69-2023.md" }
 

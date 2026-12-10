@@ -14,7 +14,7 @@ hide:
 > Dispõe sobre o marco temporal para a utilização das Leis nº. 8.666/93 e nº. 10.520/02 e os procedimentos de transição para a Lei nº. 14.133/21, no âmbito dos órgãos da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã–MS.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-86-2023/decreto-86-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-86-2023.pdf){ .md-button download="decreto-86-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-86-2023.docx){ .md-button download="decreto-86-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-86-2023.txt){ .md-button download="decreto-86-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-86-2023.md.txt){ .md-button download="decreto-86-2023.md" }
 

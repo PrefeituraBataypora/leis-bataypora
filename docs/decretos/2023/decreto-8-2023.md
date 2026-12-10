@@ -5,6 +5,13 @@ ementa: "Designa os membros da Comissão Permanente de Avaliação de Bens Imóv
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 008.2023-NOMEAÇÃO DESIGNAÇÃO COMISSÃO PERMANENTE DE AVALIAÇÃO BENS IMÓVEIS PARA 2023 E 2024.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3264
+    data: 2023-01-23
+    paginas: "pág. 55"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77762/3264---23-01-2023.pdf#page=55"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Designa os membros da Comissão Permanente de Avaliação de Bens Imóveis, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3264, de 23/01/2023, pág. 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77762/3264---23-01-2023.pdf#page=55){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-8-2023.pdf){ .md-button download="decreto-8-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-8-2023.docx){ .md-button download="decreto-8-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-8-2023.txt){ .md-button download="decreto-8-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-8-2023.md.txt){ .md-button download="decreto-8-2023.md" }
 

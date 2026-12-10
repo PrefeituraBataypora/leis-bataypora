@@ -11,6 +11,7 @@ publicacao:
     data: 2023-03-27
     paginas: "pág. 157"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/82789/3307---27-03-2023.pdf#page=157"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Nomeia a Comissão Organizadora da 42ª. Festa do Sereno do município de Batayporã-MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3307, de 27/03/2023, pág. 157.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3307, de 27/03/2023, pág. 157](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/82789/3307---27-03-2023.pdf#page=157){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-21-2023.pdf){ .md-button download="decreto-21-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-21-2023.docx){ .md-button download="decreto-21-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-21-2023.txt){ .md-button download="decreto-21-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-21-2023.md.txt){ .md-button download="decreto-21-2023.md" }
 

@@ -22,7 +22,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3464, de 13/11/2023, págs. 52 a 53.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-70-2023/decreto-70-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-70-2023.pdf){ .md-button download="decreto-70-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-70-2023.docx){ .md-button download="decreto-70-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-70-2023.txt){ .md-button download="decreto-70-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-70-2023.md.txt){ .md-button download="decreto-70-2023.md" }
 

@@ -5,6 +5,13 @@ ementa: "Substitui membros do Conselho Municipal de Assistência Social - CMAS, 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 045.2023-SUBSTITUIÇÃO MEMBROS CONSELHO MUNICIPAL DA ASSISTENCIA SOCIAL-CMAS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3373
+    data: 2023-07-03
+    paginas: "pág. 87"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87564/3373---03-07-2023.pdf#page=87"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Substitui membros do Conselho Municipal de Assistência Social - CMAS, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3373, de 03/07/2023, pág. 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87564/3373---03-07-2023.pdf#page=87){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-45-2023.pdf){ .md-button download="decreto-45-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-45-2023.docx){ .md-button download="decreto-45-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-45-2023.txt){ .md-button download="decreto-45-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-45-2023.md.txt){ .md-button download="decreto-45-2023.md" }
 

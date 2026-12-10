@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3809, de 28/03/2025, pág. 144](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/120273/3809---28-03-2025.pdf#page=144){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (27/03/2025)"
     Retificou o art. 1º na publicação de 27/03/2025 no Diário Oficial dos Municípios do Estado de Mato Grosso do Sul (Edição nº 3808, p. 164): onde se lia Valdemir dos Santos Reis, leia-se Vanderlei Aparecido dos Santos Reis.

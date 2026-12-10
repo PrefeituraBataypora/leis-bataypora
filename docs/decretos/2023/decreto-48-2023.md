@@ -5,6 +5,13 @@ ementa: "Determina Ponto Facultativo nas Repartições Públicas Municipais, e d
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 048.2023-PONTO FACULTATIVO FESTA DO SERENO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3373
+    data: 2023-07-03
+    paginas: "pág. 90"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87564/3373---03-07-2023.pdf#page=90"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Determina Ponto Facultativo nas Repartições Públicas Municipais, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3373, de 03/07/2023, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87564/3373---03-07-2023.pdf#page=90){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-48-2023.pdf){ .md-button download="decreto-48-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-48-2023.docx){ .md-button download="decreto-48-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-48-2023.txt){ .md-button download="decreto-48-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-48-2023.md.txt){ .md-button download="decreto-48-2023.md" }
 

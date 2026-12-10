@@ -5,6 +5,13 @@ ementa: "Integra na zona urbana do município de Batayporã a área que especifi
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 052.2023-URBANIZAÇÃO DE AREA URBANA-VALDIR DE JESUS SANTOS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3393
+    data: 2023-07-31
+    paginas: "pág. 111"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=111"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Integra na zona urbana do município de Batayporã a área que especifica, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3393, de 31/07/2023, pág. 111](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=111){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-52-2023.pdf){ .md-button download="decreto-52-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-52-2023.docx){ .md-button download="decreto-52-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-52-2023.txt){ .md-button download="decreto-52-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-52-2023.md.txt){ .md-button download="decreto-52-2023.md" }
 

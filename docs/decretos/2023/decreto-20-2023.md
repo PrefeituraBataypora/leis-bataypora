@@ -11,11 +11,13 @@ publicacao:
     data: 2023-03-15
     paginas: "págs. 170 a 171"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/81131/3299---15-03-2023.pdf#page=170"
   - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 3325
     data: 2023-04-24
     paginas: "pág. 75"
     tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84896/3325---24-04-2023.pdf#page=75"
 hide:
   - toc
 ---
@@ -24,11 +26,11 @@ hide:
 
 > Declara “Situação de Emergência” no Município de Batayporã, afetadas por desastre, classificado e codificado como CHUVAS INTENSAS – 1.3.2.1.4, conforme Portaria n. 260 de 02 de fevereiro de 2022, alterada pela Portaria 3.646 de 20 de setembro de 2022, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3299, de 15/03/2023, págs. 170 a 171.  
-**Republicação:** Diário Oficial dos Municípios (Assomasul) nº 3325, de 24/04/2023, pág. 75.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3299, de 15/03/2023, págs. 170 a 171](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/81131/3299---15-03-2023.pdf#page=170){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3325, de 24/04/2023, pág. 75](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84896/3325---24-04-2023.pdf#page=75){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-20-2023/decreto-20-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação (24/04/2023)"
     Republicação por incorreção no Diário Oficial nº 3325, de 24/04/2023, incluindo no art. 7º o prazo de validade de 180 (cento e oitenta) dias, que havia sido omitido na publicação anterior do extrato.

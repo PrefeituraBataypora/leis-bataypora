@@ -5,6 +5,13 @@ ementa: "Dispõe sobre Luto Oficial, e dá outras providências."
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 015.2023-LUTO OFICIAL-PERLIN-21.02.23.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3290
+    data: 2023-03-02
+    paginas: "pág. 134"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80225/3290---02-03-2023.pdf#page=134"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre Luto Oficial, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3290, de 02/03/2023, pág. 134](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80225/3290---02-03-2023.pdf#page=134){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-15-2023.pdf){ .md-button download="decreto-15-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-15-2023.docx){ .md-button download="decreto-15-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-15-2023.txt){ .md-button download="decreto-15-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-15-2023.md.txt){ .md-button download="decreto-15-2023.md" }
 

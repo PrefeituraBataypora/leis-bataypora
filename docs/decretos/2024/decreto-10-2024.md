@@ -37,7 +37,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3978, de 27/11/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/133664/3978---27-11-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-10-2024/decreto-10-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (01/03/2024)"
     Tornou sem efeito a publicação do Decreto nº 10, de 6 de fevereiro de 2024, realizada em 07/02/2024, à página 85, Edição nº 3523 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

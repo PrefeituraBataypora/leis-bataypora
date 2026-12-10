@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3594, de 22/05/2024, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104240/3594---22-05-2024.pdf#page=59){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (21/05/2024)"
     Tornou sem efeito a publicação do Decreto nº 45, de 17 de maio de 2024, veiculada em 21/05/2024, à página 116, Edição nº 3593 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

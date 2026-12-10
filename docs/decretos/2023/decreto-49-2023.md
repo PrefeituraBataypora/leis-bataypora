@@ -5,6 +5,13 @@ ementa: "Dispõe sobre o horário de funcionamento das repartições públicas m
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 049.2022-HORÁRIOS EXPEDIENTE COPA FEMININA 2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3388
+    data: 2023-07-24
+    paginas: "pág. 73"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/88348/3388---24-07-2023.pdf#page=73"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre o horário de funcionamento das repartições públicas municipais nos dias da participação da Seleção Brasileira na Copa do Mundo FIFA de Futebol Feminino 2023, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3388, de 24/07/2023, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/88348/3388---24-07-2023.pdf#page=73){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-49-2023.pdf){ .md-button download="decreto-49-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-49-2023.docx){ .md-button download="decreto-49-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-49-2023.txt){ .md-button download="decreto-49-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-49-2023.md.txt){ .md-button download="decreto-49-2023.md" }
 

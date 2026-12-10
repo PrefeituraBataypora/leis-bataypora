@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3625, de 05/07/2024, págs. 207 a 208](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105958/3625---05-07-2024.pdf#page=207){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-64-2024/decreto-64-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 69/2024](decreto-69-2024.md).

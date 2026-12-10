@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3669, de 05/09/2024, pág. 115](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/108654/3669---05-09-2024.pdf#page=115){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 32/2025](../2025/decreto-32-2025.md).

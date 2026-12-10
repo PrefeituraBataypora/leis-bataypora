@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3949, de 16/10/2025, pág. 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/131228/3949---16-10-2025.pdf#page=57){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 Baixar: [PDF](../../baixar/decretos/2025/decreto-74-2025.pdf){ .md-button download="decreto-74-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-74-2025.docx){ .md-button download="decreto-74-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-74-2025.txt){ .md-button download="decreto-74-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-74-2025.md.txt){ .md-button download="decreto-74-2025.md" }
 

@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3597, de 27/05/2024, págs. 37 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104495/3597---27-05-2024.pdf#page=37){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-46-2024/decreto-46-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 35/2025](../2025/decreto-35-2025.md).

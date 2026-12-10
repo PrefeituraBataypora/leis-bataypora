@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3540, de 04/03/2024, pág. 118](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/98790/3540---04-03-2024.pdf#page=118){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2024/decreto-13-2024.pdf){ .md-button download="decreto-13-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-13-2024.docx){ .md-button download="decreto-13-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-13-2024.txt){ .md-button download="decreto-13-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-13-2024.md.txt){ .md-button download="decreto-13-2024.md" }
 

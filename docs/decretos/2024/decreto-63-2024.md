@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3625, de 05/07/2024, pág. 209](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105958/3625---05-07-2024.pdf#page=209){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 !!! info "Retificação (04/07/2024)"
     Retificou o CONSIDERANDO na publicação do Diário Oficial de 04/07/2024 (Edição nº 3624, p. 74): onde se lia "OFÍCIO SIGA Nº BA-OFI-2024/00026 de 2 de fevereiro de 2024", leia-se "OFÍCIO SIGA Nº BA-OFI-2024/00210 de 3 de julho de 2024".

@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4021, de 29/01/2026, págs. 178 a 185](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137442/4021---29-01-2026.pdf#page=178){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-2-2026/decreto-2-2026.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (28/01/2026)"
     Tornou sem efeito a publicação do Decreto nº 2, de 6 de janeiro de 2026, veiculada no dia 07/01/2026, às páginas 86 a 232, Edição nº 4005 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

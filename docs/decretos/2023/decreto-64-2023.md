@@ -14,7 +14,7 @@ hide:
 > Dispõe sobre nomeação dos membros do Conselho Municipal de Meio Ambiente de Batayporã-MS, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-64-2023/decreto-64-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 67/2024"
     O [Decreto nº 67/2024](../2024/decreto-67-2024.md) alterou substitui membros do Conselho Municipal de Meio Ambiente (Poder Legislativo Municipal).

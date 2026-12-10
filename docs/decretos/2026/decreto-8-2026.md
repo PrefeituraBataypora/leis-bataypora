@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4013, de 19/01/2026, págs. 165 a 166](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136463/4013---19-01-2026.pdf#page=165){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-8-2026/decreto-8-2026.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2026/decreto-8-2026.pdf){ .md-button download="decreto-8-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-8-2026.docx){ .md-button download="decreto-8-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-8-2026.txt){ .md-button download="decreto-8-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-8-2026.md.txt){ .md-button download="decreto-8-2026.md" }
 

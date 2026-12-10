@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a nomeação dos membros do Conselho Municipal de Promoç
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 025.2023-NOMEAÇÃO CONSELHO MUNICIPAL DE PROMOÇÃO E IGUALDADE RACIAL - COMPIR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3328
+    data: 2023-04-27
+    paginas: "pág. 56"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=56"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre a nomeação dos membros do Conselho Municipal de Promoção da Igualdade Racial - COMPIR do Município de Batayporã/MS, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3328, de 27/04/2023, pág. 56](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=56){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 13/2024"
     O [Decreto nº 13/2024](../2024/decreto-13-2024.md) alterou substitui membros do Conselho Municipal de Promoção da Igualdade Racial - COMPIR nomeados pelo Decreto nº 25/2023.

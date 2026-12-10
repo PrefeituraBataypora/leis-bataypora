@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3990, de 15/12/2025, pág. 75](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135000/3990---15-12-2025.pdf#page=75){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2025/decreto-86-2025.pdf){ .md-button download="decreto-86-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-86-2025.docx){ .md-button download="decreto-86-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-86-2025.txt){ .md-button download="decreto-86-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-86-2025.md.txt){ .md-button download="decreto-86-2025.md" }
 

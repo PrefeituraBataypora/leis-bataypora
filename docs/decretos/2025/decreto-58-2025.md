@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3897, de 05/08/2025, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127208/3897---05-08-2025.pdf#page=48){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (30/07/2025)"
     Tornou sem efeito a publicação do Decreto nº 58, de 29 de julho de 2025, veiculada em 30/07/2025, às páginas 32 e 33, Edição nº 3893 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

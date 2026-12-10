@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3861, de 13/06/2025, pág. 77](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124247/3861---13-06-2025.pdf#page=77){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (12/06/2025)"
     Tornou sem efeito a publicação do Decreto nº 37, de 11 de junho de 2025, veiculada em 12/06/2025, à página 73, Edição nº 3860 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul; o decreto foi republicado em 13/06/2025, na Edição nº 3861 (aviso publicado na mesma edição, pág. 77). O arquivo de anulação vinculado a este decreto na pasta da prefeitura traz, por engano, o texto do aviso de anulação do [Decreto nº 46/2025](decreto-46-2025.md).

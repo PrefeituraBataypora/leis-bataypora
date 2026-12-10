@@ -5,6 +5,13 @@ ementa: "Dispõe sobre Luto Oficial, e dá outras providências."
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 003.2023-LUTO OFICIAL-DONA MARISA-15.01.23.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3261
+    data: 2023-01-18
+    paginas: "pág. 48"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre Luto Oficial, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3261, de 18/01/2023, pág. 48](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 34/2025](../2025/decreto-34-2025.md).

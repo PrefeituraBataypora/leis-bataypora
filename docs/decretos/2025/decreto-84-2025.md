@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3987, de 10/12/2025, págs. 54 a 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/134622/3987---10-12-2025.pdf#page=54){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/12/2025)"
     Tornou sem efeito a publicação do Decreto nº 84, de 4 de dezembro de 2025, veiculada no dia 8 de dezembro de 2025, à página 79, Edição nº 3985 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

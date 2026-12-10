@@ -14,7 +14,7 @@ hide:
 > Regulamenta o disposto no § 3º do art. 8º da Lei Federal nº. 14.133, de 1º de abril de 2021, para dispor sobre regras para atuação do agente de contratação e da equipe de apoio, funcionamento da comissão de contratação e a atuação dos gestores e fiscais de contratos, no âmbito da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã – MS.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-83-2023/decreto-83-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-83-2023.pdf){ .md-button download="decreto-83-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-83-2023.docx){ .md-button download="decreto-83-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-83-2023.txt){ .md-button download="decreto-83-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-83-2023.md.txt){ .md-button download="decreto-83-2023.md" }
 

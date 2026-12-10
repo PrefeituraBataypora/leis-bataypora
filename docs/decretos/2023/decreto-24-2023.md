@@ -5,6 +5,13 @@ ementa: "Regulamenta o processo de Consulta Pública para a função gratificada
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 024.2023-DIRETOR DE ESCOLAS-REGULAMENTA CONSULTA PUBLICA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3324
+    data: 2023-04-20
+    paginas: "págs. 143 a 145"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84846/3324---20-04-2023.pdf#page=143"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Regulamenta o processo de Consulta Pública para a função gratificada de Diretor Escolar das instituições de ensino da Rede Pública Municipal de Ensino de Batayporã, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3324, de 20/04/2023, págs. 143 a 145](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84846/3324---20-04-2023.pdf#page=143){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-24-2023.pdf){ .md-button download="decreto-24-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-24-2023.docx){ .md-button download="decreto-24-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-24-2023.txt){ .md-button download="decreto-24-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-24-2023.md.txt){ .md-button download="decreto-24-2023.md" }
 

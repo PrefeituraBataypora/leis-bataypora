@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3755, de 10/01/2025, págs. 62 a 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/113762/3755---10-01-2025.pdf#page=62){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 30/2025"
     O [Decreto nº 30/2025](decreto-30-2025.md) alterou o art. 2º.

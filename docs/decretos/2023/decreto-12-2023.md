@@ -5,6 +5,19 @@ ementa: "Institui o Comitê Municipal de Mobilização, Prevenção e Combate ao
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 012.2023-INSTITUI COMITE DENGUE - ANEXO REGIMENTO.doc (o nome tem ANEXO, mas é o decreto) (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3277
+    data: 2023-02-09
+    paginas: "págs. 58 a 61"
+    tipo: "publicação sem efeito"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=58"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3278
+    data: 2023-02-10
+    paginas: "págs. 237 a 239"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79356/3278---10-02-2023.pdf#page=237"
 hide:
   - toc
 ---
@@ -13,8 +26,11 @@ hide:
 
 > Institui o Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti, e dá outras providências.
 
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3277, de 09/02/2023, págs. 58 a 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=58){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3278, de 10/02/2023, págs. 237 a 239](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79356/3278---10-02-2023.pdf#page=237){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-12-2023/decreto-12-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/02/2023)"
     Tornou sem efeito a publicação do Decreto nº 12, de 8 de fevereiro de 2023, feita em 09/02/2023 na Edição nº 3277 (páginas 58 a 61) do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

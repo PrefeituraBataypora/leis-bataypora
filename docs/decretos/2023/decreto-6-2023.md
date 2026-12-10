@@ -11,6 +11,7 @@ publicacao:
     data: 2023-01-23
     paginas: "págs. 52 a 53"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77762/3264---23-01-2023.pdf#page=52"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Cria a Comissão Interdisciplinar Municipal de implementação da nova Lei de Licitações no Município de Batayporã-MS, e dispõe acerca do planejamento de transição entre as leis que regem o tema no âmbito do Poder Executivo Municipal, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3264, de 23/01/2023, págs. 52 a 53.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3264, de 23/01/2023, págs. 52 a 53](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77762/3264---23-01-2023.pdf#page=52){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-6-2023.pdf){ .md-button download="decreto-6-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-6-2023.docx){ .md-button download="decreto-6-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-6-2023.txt){ .md-button download="decreto-6-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-6-2023.md.txt){ .md-button download="decreto-6-2023.md" }
 

@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3599, de 29/05/2024, pág. 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104681/3599---29-05-2024.pdf#page=57){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-49-2024/decreto-49-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (28/05/2024)"
     Retificou o art. 1º na publicação de 28/05/2024 no Diário Oficial da Assomasul (Edição nº 3598, págs. 134 e 135): onde se lia "para o biênio 2021/2022", leia-se "para o biênio 2024/2025".

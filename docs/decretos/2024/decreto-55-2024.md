@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3614, de 20/06/2024, págs. 29 a 30](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105439/3614---20-06-2024.pdf#page=29){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-55-2024/decreto-55-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (19/06/2024)"
     Tornou sem efeito a publicação de 19/06/2024 (Edição nº 3613, páginas 55 e 56) no Diário Oficial da ASSOMASUL, sendo o decreto republicado em 20/06/2024 (Edição nº 3614, páginas 29 e 30).

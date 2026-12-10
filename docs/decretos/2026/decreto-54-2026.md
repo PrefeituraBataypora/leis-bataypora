@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4127, de 03/07/2026, págs. 51 a 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148870/4127---03-07-2026.pdf#page=51){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-54-2026/decreto-54-2026.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2026/decreto-54-2026.pdf){ .md-button download="decreto-54-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-54-2026.docx){ .md-button download="decreto-54-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-54-2026.txt){ .md-button download="decreto-54-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-54-2026.md.txt){ .md-button download="decreto-54-2026.md" }
 

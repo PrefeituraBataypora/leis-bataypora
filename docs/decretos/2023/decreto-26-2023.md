@@ -11,6 +11,7 @@ publicacao:
     data: 2023-04-27
     paginas: "págs. 56 a 57"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=56"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Substitui membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS, do Município de Batayporã, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3328, de 27/04/2023, págs. 56 a 57.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3328, de 27/04/2023, págs. 56 a 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=56){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-26-2023/decreto-26-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-26-2023.pdf){ .md-button download="decreto-26-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-26-2023.docx){ .md-button download="decreto-26-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-26-2023.txt){ .md-button download="decreto-26-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-26-2023.md.txt){ .md-button download="decreto-26-2023.md" }
 

@@ -5,6 +5,25 @@ ementa: "Cria a Extensão da Escola Municipal Anízio Teixeira da Silva - Polo, 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 014.2023-CRIA A ESCOLA MUNICIPAL ANÍZIO TEIXEIRA DA SILVA - EXTENSÃO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3284
+    data: 2023-02-22
+    paginas: "pág. 38"
+    tipo: "publicação sem efeito"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79772/3284---22-02-2023.pdf#page=38"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3288
+    data: 2023-02-28
+    paginas: "pág. 44"
+    tipo: "publicação sem efeito"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80014/3288---28-02-2023.pdf#page=44"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3293
+    data: 2023-03-07
+    paginas: "pág. 182"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=182"
 hide:
   - toc
 ---
@@ -13,8 +32,12 @@ hide:
 
 > Cria a Extensão da Escola Municipal Anízio Teixeira da Silva - Polo, denominada Escola Municipal Anízio Teixeira da Silva - Extensão, localizada na Rua Levino Lopes da Silva n°1181, centro, município de Batayporã, Estado de Mato Grosso do Sul.
 
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3284, de 22/02/2023, pág. 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79772/3284---22-02-2023.pdf#page=38){ target="_blank" rel="noopener" }.  
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3288, de 28/02/2023, pág. 44](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80014/3288---28-02-2023.pdf#page=44){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, pág. 182](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=182){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (27/02/2023)"
     Tornou sem efeito a publicação do Decreto nº 14, de 17 de fevereiro de 2023, efetuada em 22/02/2023, página 38, Edição nº 3284 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

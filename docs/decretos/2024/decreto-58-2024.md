@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3606, de 10/06/2024, págs. 64 a 65](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105037/3606---10-06-2024.pdf#page=64){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-58-2024/decreto-58-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 49/2025"
     O [Decreto nº 49/2025](../2025/decreto-49-2025.md) alterou substitui membros da Comissão Municipal Intersetorial para elaboração do Plano Municipal pela Primeira Infância – PMPI.

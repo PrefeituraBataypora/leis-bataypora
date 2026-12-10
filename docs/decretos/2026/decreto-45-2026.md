@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4116, de 18/06/2026, págs. 84 a 86](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148116/4116---18-06-2026.pdf#page=84){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (17/06/2026)"
     Tornou sem efeito a publicação do Decreto nº 45, de 9 de junho de 2026, efetuada em 17/06/2026, às páginas 73 e 74, Edição nº 4115 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

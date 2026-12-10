@@ -7,10 +7,17 @@ fonte_doc: "DECRETO 027.2023-NOMEAÇÃO COMISSÃO ESPECIAL DIST. DE CALCARIO-LEI
 revisao: pendente
 publicacao:
   - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3328
+    data: 2023-04-27
+    paginas: "págs. 57 a 58"
+    tipo: "publicação sem efeito"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=57"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 3329
     data: 2023-04-28
     paginas: "pág. 184"
-    tipo: "publicação"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85059/3329---28-04-2023.pdf#page=184"
 hide:
   - toc
 ---
@@ -19,10 +26,11 @@ hide:
 
 > Dispõe sobre a nomeação da Comissão Especial designada para analisar deliberar sobre as documentações apresentadas pelos agricultores familiares, assentados e pequenos produtores rurais interessados no Programa Municipal de Distribuição de Calcário aos Pequenos Produtores Rurais, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3329, de 28/04/2023, pág. 184.
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3328, de 27/04/2023, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=57){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3329, de 28/04/2023, pág. 184](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85059/3329---28-04-2023.pdf#page=184){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-27-2023/decreto-27-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (27/04/2023)"
     Tornou sem efeito a publicação do Decreto nº 27, de 26 de abril de 2023, efetuada em 27/04/2023 no Diário Oficial da ASSOMASUL (Edição nº 3328, páginas 57 e 58).

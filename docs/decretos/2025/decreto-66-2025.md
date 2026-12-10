@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3928, de 17/09/2025, págs. 67 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/129520/3928---17-09-2025.pdf#page=67){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2025/decreto-66-2025.pdf){ .md-button download="decreto-66-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-66-2025.docx){ .md-button download="decreto-66-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-66-2025.txt){ .md-button download="decreto-66-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-66-2025.md.txt){ .md-button download="decreto-66-2025.md" }
 

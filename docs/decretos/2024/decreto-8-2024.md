@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3520, de 02/02/2024, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97341/3520---02-02-2024.pdf#page=59){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 !!! info "Alterado pelo Decreto nº 93/2024"
     O [Decreto nº 93/2024](decreto-93-2024.md) alterou o art. 2º.

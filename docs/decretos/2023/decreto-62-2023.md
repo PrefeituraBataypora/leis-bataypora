@@ -14,7 +14,7 @@ hide:
 > Decreta LUTO OFICIAL e PONTO FACULTATIVO nas repartições públicas municipais pelo falecimento de Cecília Egidio Marchi, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-62-2023.pdf){ .md-button download="decreto-62-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-62-2023.docx){ .md-button download="decreto-62-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-62-2023.txt){ .md-button download="decreto-62-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-62-2023.md.txt){ .md-button download="decreto-62-2023.md" }
 

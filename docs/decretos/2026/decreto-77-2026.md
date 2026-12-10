@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4175, de 10/09/2026, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152778/4175---10-09-2026.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/09/2026)"
     Tornou sem efeito a publicação de 03/09/2026 na Edição nº 4171 (páginas 48 e 49) do Diário Oficial da ASSOMASUL, sendo o decreto republicado no mesmo diário em 10/09/2026.

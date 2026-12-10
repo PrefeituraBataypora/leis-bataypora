@@ -11,6 +11,12 @@ publicacao:
     data: 2022-12-20
     paginas: "pág. 50"
     tipo: "publicação"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3293
+    data: 2023-03-07
+    paginas: "pág. 184"
+    tipo: "retificação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=184"
 hide:
   - toc
 ---
@@ -19,7 +25,8 @@ hide:
 
 > Dispõe sobre a nomeação do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3240, de 20/12/2022, pág. 50.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3240, de 20/12/2022, pág. 50.  
+**Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, pág. 184](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=184){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-78-2022/decreto-78-2022.pdf), e **ainda em revisão**.

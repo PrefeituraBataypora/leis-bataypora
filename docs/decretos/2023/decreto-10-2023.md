@@ -5,6 +5,13 @@ ementa: "Regulamenta o horário de funcionamento do Conselho Tutelar de Bataypor
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 010.2023-HORÁRIO DE FUNCIONAMENTO CONSELHO TUTELAR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3272
+    data: 2023-02-02
+    paginas: "pág. 92"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/78832/3272---02-02-2023.pdf#page=92"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Regulamenta o horário de funcionamento do Conselho Tutelar de Batayporã-MS, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3272, de 02/02/2023, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/78832/3272---02-02-2023.pdf#page=92){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-10-2023.pdf){ .md-button download="decreto-10-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-10-2023.docx){ .md-button download="decreto-10-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-10-2023.txt){ .md-button download="decreto-10-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-10-2023.md.txt){ .md-button download="decreto-10-2023.md" }
 

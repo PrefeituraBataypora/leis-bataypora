@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3650, de 09/08/2024, págs. 51 a 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/107641/3650---09-08-2024.pdf#page=51){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (08/08/2024)"
     Tornou sem efeito a publicação do Decreto nº 79, de 7 de agosto de 2024, veiculada em 08/08/2024, às páginas 38 e 39, Edição nº 3649 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

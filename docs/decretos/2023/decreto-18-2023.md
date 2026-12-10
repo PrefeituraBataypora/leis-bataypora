@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a nomeação dos membros do Conselho Municipal da Juventu
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 018.2023-NOMEAÇÃO CONSELHO MUNICIPAL DA JUVENTUDE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3295
+    data: 2023-03-09
+    paginas: "págs. 67 a 68"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80677/3295---09-03-2023.pdf#page=67"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre a nomeação dos membros do Conselho Municipal da Juventude, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3295, de 09/03/2023, págs. 67 a 68](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80677/3295---09-03-2023.pdf#page=67){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 66/2024"
     O [Decreto nº 66/2024](../2024/decreto-66-2024.md) alterou membros do Conselho Municipal da Juventude (Representante: Poder Legislativo Municipal).

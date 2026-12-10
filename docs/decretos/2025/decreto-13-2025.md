@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3781, de 17/02/2025, pág. 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116183/3781---17-02-2025.pdf#page=74){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 34/2026](../2026/decreto-34-2026.md).

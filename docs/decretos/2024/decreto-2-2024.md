@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3508, de 17/01/2024, págs. 83 a 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95937/3508---17-01-2024.pdf#page=83){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-2-2024/decreto-2-2024.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 45/2024"
     O [Decreto nº 45/2024](decreto-45-2024.md) alterou o art. 2º.

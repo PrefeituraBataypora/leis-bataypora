@@ -23,6 +23,7 @@ DOCS = RAIZ / "docs"
 DEC = DOCS / "decretos"
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ANO
 TRAB = FONTES / "trabalho"
+ANOS_AVISO_DIARIO = {"2023", "2024", "2025", "2026"}  # anos em que todo decreto leva o aviso curto, mesmo os transcritos do arquivo da prefeitura
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
 
@@ -169,7 +170,8 @@ def pagina(n, r):
         fonte = f"Transcrito da [cópia assinada]({link_pdf})" if link_pdf else "Transcrito da cópia assinada"
         extracao, fonte_doc = "PDF da prefeitura", pdf
     aviso = f'!!! warning "Texto em revisão"\n    ' + (
-        "Este texto não substitui o publicado no Diário Oficial da Assomasul." if r.get("_diario") else f"{fonte} e **ainda em revisão**.")
+        "Este texto não substitui o publicado no Diário Oficial da Assomasul." if r.get("_diario") or ANO in ANOS_AVISO_DIARIO
+        else f"{fonte} e **ainda em revisão**.")
     if "[omitido]" in r["corpo"]:
         aviso += (" Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é "
                   "publicada.")

@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a regularização junto ao Serviço de Registro de Imóve
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 004.2023-ENTREGA DE IMÓVEL- PERMUTA CECILIA SANCHES.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3261
+    data: 2023-01-18
+    paginas: "pág. 48"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre a regularização junto ao Serviço de Registro de Imóveis, dos bens imóveis a serem permutados entre o Município de Batayporã e Cecília Egydio Marchi, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3261, de 18/01/2023, pág. 48](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-4-2023.pdf){ .md-button download="decreto-4-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-4-2023.docx){ .md-button download="decreto-4-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-4-2023.txt){ .md-button download="decreto-4-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-4-2023.md.txt){ .md-button download="decreto-4-2023.md" }
 

@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3657, de 20/08/2024, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/108076/3657---20-08-2024.pdf#page=59){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 Baixar: [PDF](../../baixar/decretos/2024/decreto-83-2024.pdf){ .md-button download="decreto-83-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-83-2024.docx){ .md-button download="decreto-83-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-83-2024.txt){ .md-button download="decreto-83-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-83-2024.md.txt){ .md-button download="decreto-83-2024.md" }
 

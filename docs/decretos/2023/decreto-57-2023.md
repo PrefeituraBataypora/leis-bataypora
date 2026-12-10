@@ -14,7 +14,7 @@ hide:
 > Nomeia membros do Conselho Municipal de Saúde-CMS, e dá outras providências.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-57-2023/decreto-57-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 16/2024"
     O [Decreto nº 16/2024](../2024/decreto-16-2024.md) alterou membros do Conselho Municipal de Saúde.

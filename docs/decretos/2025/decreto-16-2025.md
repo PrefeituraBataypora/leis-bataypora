@@ -30,7 +30,7 @@ hide:
 **Anulação:** Diário Oficial dos Municípios (Assomasul) [nº 3788, de 26/02/2025, pág. 164](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116844/3788---26-02-2025.pdf#page=164){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (25/02/2025)"
     Tornou sem efeito a publicação do Decreto nº 16/2025 veiculada em 25/02/2025, à página 50, Edição nº 3787 do Diário Oficial da ASSOMASUL (aviso publicado em 26/02/2025, Edição nº 3788, página 164).

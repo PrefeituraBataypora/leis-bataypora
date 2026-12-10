@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3884, de 17/07/2025, págs. 106 a 108](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125925/3884---17-07-2025.pdf#page=106){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 84/2025"
     O [Decreto nº 84/2025](decreto-84-2025.md) alterou os arts. 4º (§§ 1º, 2º e 4º), 8º (inciso I e § 3º), 10 (§ 2º, inciso I) e 16 (caput e incisos I e III).

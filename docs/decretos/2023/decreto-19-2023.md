@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a nomeação da Coordenação Executiva do Conselho Munic
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 019.2023-NOMEAÇÃO COORDENAÇÃO DO CONSELHO MUNICIPAL DA JUVENTUDE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3295
+    data: 2023-03-09
+    paginas: "pág. 67"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80677/3295---09-03-2023.pdf#page=67"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Dispõe sobre a nomeação da Coordenação Executiva do Conselho Municipal da Juventude, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3295, de 09/03/2023, pág. 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80677/3295---09-03-2023.pdf#page=67){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-19-2023.pdf){ .md-button download="decreto-19-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-19-2023.docx){ .md-button download="decreto-19-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-19-2023.txt){ .md-button download="decreto-19-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-19-2023.md.txt){ .md-button download="decreto-19-2023.md" }
 

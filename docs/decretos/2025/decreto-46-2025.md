@@ -30,7 +30,7 @@ hide:
 **Anulação:** Diário Oficial dos Municípios (Assomasul) [nº 3871, de 30/06/2025, pág. 100](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125026/3871---30-06-2025.pdf#page=100){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-46-2025/decreto-46-2025.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (30/06/2025)"
     Tornou sem efeito a publicação do Decreto nº 46, de 26 de junho de 2025, efetuada em 27/06/2025 no Diário Oficial da ASSOMASUL (Edição nº 3870, pp. 35-36), em aviso publicado no Diário Oficial nº 3871 de 30/06/2025 (constando no fecho do aviso a data de 12/06/2025).

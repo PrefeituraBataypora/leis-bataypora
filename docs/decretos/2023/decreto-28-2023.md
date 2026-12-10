@@ -11,6 +11,7 @@ publicacao:
     data: 2023-05-02
     paginas: "págs. 17 a 21"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85121/3330---02-05-2023.pdf#page=17"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Estabelece procedimentos para contratação direta, nas hipóteses de dispensa de licitação, de que tratam os arts. 72 e 75 da Lei Federal n. 14.133/2021, no âmbito dos órgãos da Administração Direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã–MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3330, de 02/05/2023, págs. 17 a 21.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3330, de 02/05/2023, págs. 17 a 21](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85121/3330---02-05-2023.pdf#page=17){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 56/2024"
     O [Decreto nº 56/2024](../2024/decreto-56-2024.md) alterou o art. 18.

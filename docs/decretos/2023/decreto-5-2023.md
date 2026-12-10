@@ -11,6 +11,7 @@ publicacao:
     data: 2023-01-18
     paginas: "págs. 48 a 49"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Divulga os dias de feriados nacional, estadual e municipal, e estabelece os dias de pontos facultativos no ano de 2023, para os órgãos públicos da Administração Municipal de Batayporã-MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3261, de 18/01/2023, págs. 48 a 49.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3261, de 18/01/2023, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 41/2023"
     O [Decreto nº 41/2023](decreto-41-2023.md) alterou o Anexo Único.

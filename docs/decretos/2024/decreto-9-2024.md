@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3521, de 05/02/2024, pág. 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97412/3521---05-02-2024.pdf#page=116){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 63/2024](decreto-63-2024.md).

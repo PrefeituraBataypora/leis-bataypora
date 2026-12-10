@@ -5,6 +5,13 @@ ementa: "Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 040.2023-SERVIDORES CEDIDOS AO ESTADO MS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3338
+    data: 2023-05-12
+    paginas: "pág. 54"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85514/3338---12-05-2023.pdf#page=54"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá outras providencias.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3338, de 12/05/2023, pág. 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85514/3338---12-05-2023.pdf#page=54){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-40-2023.pdf){ .md-button download="decreto-40-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-40-2023.docx){ .md-button download="decreto-40-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-40-2023.txt){ .md-button download="decreto-40-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-40-2023.md.txt){ .md-button download="decreto-40-2023.md" }
 

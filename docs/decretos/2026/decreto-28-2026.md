@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4071, de 13/04/2026, pág. 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/142526/4071---13-04-2026.pdf#page=102){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (10/04/2026)"
     Retificou a numeração do decreto publicado em 09/04/2026 no Diário Oficial da ASSOMASUL (Edição nº 4069, p. 80), em matéria publicada em 13/04/2026: onde se lia "DECRETO Nº. 24, DE 9 DE ABRIL DE 2026", leia-se "DECRETO Nº. 28, DE 9 DE ABRIL DE 2026".

@@ -11,6 +11,7 @@ publicacao:
     data: 2023-03-29
     paginas: "pág. 344"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/83607/3309---29-03-2023.pdf#page=344"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Dispõe sobre impropriedades do Sistema de Execução Orçamentária, Financeira e Patrimonial e a perspectiva de impossibilidade de envio dos Balanços anuais ao Tribunal de Contas/MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3309, de 29/03/2023, pág. 344.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3309, de 29/03/2023, pág. 344](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/83607/3309---29-03-2023.pdf#page=344){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-22-2023/decreto-22-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-22-2023.pdf){ .md-button download="decreto-22-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-22-2023.docx){ .md-button download="decreto-22-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-22-2023.txt){ .md-button download="decreto-22-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-22-2023.md.txt){ .md-button download="decreto-22-2023.md" }
 

@@ -14,7 +14,7 @@ hide:
 > Regulamenta os arts. 82 a 86 da Lei nº 14.133, de 1º de abril de 2021, para dispor sobre o procedimento auxiliar do Sistema de Registro de Preços, para a contratação de bens e serviços, inclusive de obras e serviços de engenharia, no âmbito da administração pública municipal direta, autárquica e fundacional.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-89-2023/decreto-89-2023.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-89-2023.pdf){ .md-button download="decreto-89-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-89-2023.docx){ .md-button download="decreto-89-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-89-2023.txt){ .md-button download="decreto-89-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-89-2023.md.txt){ .md-button download="decreto-89-2023.md" }
 

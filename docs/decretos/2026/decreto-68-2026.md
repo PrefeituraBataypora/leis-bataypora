@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4148, de 03/08/2026, pág. 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150786/4148---03-08-2026.pdf#page=49){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (31/07/2026)"
     Retificou a publicação de 30/07/2026 no Diário Oficial da ASSOMASUL (Edição nº 4146, p. 42) referente ao inciso VI do art. 2º: onde se lia "Goleiro mais vazado: R$ 500,00 (quinhentos reais);", leia-se "Goleiro menos vazado: R$ 500,00 (quinhentos reais);" (retificação publicada no Diário Oficial da ASSOMASUL em 03/08/2026).

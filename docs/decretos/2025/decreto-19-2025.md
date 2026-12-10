@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3804, de 21/03/2025, pág. 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/118945/3804---21-03-2025.pdf#page=67){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-19-2025/decreto-19-2025.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 46/2025](decreto-46-2025.md).

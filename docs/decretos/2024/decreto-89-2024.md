@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3679, de 19/09/2024, pág. 305](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/109144/3679---19-09-2024.pdf#page=305){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2024/decreto-89-2024.pdf){ .md-button download="decreto-89-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-89-2024.docx){ .md-button download="decreto-89-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-89-2024.txt){ .md-button download="decreto-89-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-89-2024.md.txt){ .md-button download="decreto-89-2024.md" }
 

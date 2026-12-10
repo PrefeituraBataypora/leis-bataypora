@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4033, de 16/02/2026, págs. 73 a 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/138571/4033---16-02-2026.pdf#page=73){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 Baixar: [PDF](../../baixar/decretos/2026/decreto-12-2026.pdf){ .md-button download="decreto-12-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-12-2026.docx){ .md-button download="decreto-12-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-12-2026.txt){ .md-button download="decreto-12-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-12-2026.md.txt){ .md-button download="decreto-12-2026.md" }
 

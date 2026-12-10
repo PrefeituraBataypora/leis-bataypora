@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4109, de 09/06/2026, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147469/4109---09-06-2026.pdf#page=92){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
 
 !!! info "Anulação de publicação (08/06/2026)"
     Tornou sem efeito a publicação de 05/06/2026, à página 37, Edição nº 4107 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.

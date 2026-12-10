@@ -11,6 +11,7 @@ publicacao:
     data: 2023-02-09
     paginas: "págs. 61 a 62"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=61"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Designa membros do Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3277, de 09/02/2023, págs. 61 a 62.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3277, de 09/02/2023, págs. 61 a 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=61){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 11/2024"
     O [Decreto nº 11/2024](../2024/decreto-11-2024.md) alterou substitui membros do Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti.
