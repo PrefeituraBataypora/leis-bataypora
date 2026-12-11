@@ -5,6 +5,13 @@ ementa: "Nomeia os membros para comporem o Comitê de Investigação e Prevenç�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 072.2022-EQUIPE MORTALIDADE MATERNA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3474
+    data: 2023-11-28
+    paginas: "pág. 98"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93787/3474---28-11-2023.pdf#page=98"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 72/2023
 
 > Nomeia os membros para comporem o Comitê de Investigação e Prevenção de Mortalidade Materna, Infantil e Fetal do Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3474, de 28/11/2023, pág. 98](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93787/3474---28-11-2023.pdf#page=98){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

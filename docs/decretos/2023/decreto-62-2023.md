@@ -5,6 +5,13 @@ ementa: "Decreta LUTO OFICIAL e PONTO FACULTATIVO nas repartições públicas mu
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 062.2023-LUTO OFICIAL-CECILIA SANCHES-12.09.2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3424
+    data: 2023-09-13
+    paginas: "págs. 77 a 78"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90462/3424---13-09-2023.pdf#page=77"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 62/2023
 
 > Decreta LUTO OFICIAL e PONTO FACULTATIVO nas repartições públicas municipais pelo falecimento de Cecília Egidio Marchi, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3424, de 13/09/2023, págs. 77 a 78](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90462/3424---13-09-2023.pdf#page=77){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

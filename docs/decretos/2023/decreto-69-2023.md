@@ -5,6 +5,13 @@ ementa: "Da nova redação ao Decreto nº. 077/2015 de 27 de julho de 2015, que 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 069.2023-EQUIPE MORTALIDADE MATERNA-NOVA REDAÇÃO DECRETO 77.2015.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3451
+    data: 2023-10-24
+    paginas: "págs. 112 a 113"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=112"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 69/2023
 
 > Da nova redação ao Decreto nº. 077/2015 de 27 de julho de 2015, que instituiu o Comitê de Investigação e Prevenção de Mortalidade Materna, Infantil e Fetal do Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3451, de 24/10/2023, págs. 112 a 113](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=112){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

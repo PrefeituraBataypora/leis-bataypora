@@ -5,6 +5,13 @@ ementa: "Altera dispositivos do Decreto nº 46, de 24 de julho de 2019, e dá ou
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 063.2023-ALTERA DECRETO 46.2019-LICENÇA PREMIO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3441
+    data: 2023-10-06
+    paginas: "pág. 57"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91680/3441---06-10-2023.pdf#page=57"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 63/2023
 
 > Altera dispositivos do Decreto nº 46, de 24 de julho de 2019, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3441, de 06/10/2023, pág. 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91680/3441---06-10-2023.pdf#page=57){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

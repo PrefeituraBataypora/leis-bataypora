@@ -5,6 +5,13 @@ ementa: "Fixa o Valor de Referência Municipal – VR para o Exercício Financei
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 078.2023-VALOR DE REFERENCIA MUNICIPAL 2024.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3490
+    data: 2023-12-20
+    paginas: "pág. 60"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94984/3490---20-12-2023.pdf#page=60"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 78/2023
 
 > Fixa o Valor de Referência Municipal – VR para o Exercício Financeiro do ano de 2024, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3490, de 20/12/2023, pág. 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94984/3490---20-12-2023.pdf#page=60){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

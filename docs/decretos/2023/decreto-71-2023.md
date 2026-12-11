@@ -5,6 +5,13 @@ ementa: "Institui a Comissão Municipal de Acompanhamento de Regularização Fun
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 071.2023-INSTITUIÇÃO COMISSÃO COMARF-REVOGA DECRETO 41.2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3476
+    data: 2023-11-30
+    paginas: "págs. 65 a 66"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93993/3476---30-11-2023.pdf#page=65"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 71/2023
 
 > Institui a Comissão Municipal de Acompanhamento de Regularização Fundiária – COMARF, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3476, de 30/11/2023, págs. 65 a 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93993/3476---30-11-2023.pdf#page=65){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

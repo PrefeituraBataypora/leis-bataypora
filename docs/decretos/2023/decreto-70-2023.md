@@ -11,6 +11,7 @@ publicacao:
     data: 2023-11-13
     paginas: "págs. 52 a 53"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93000/3464---13-11-2023.pdf#page=52"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Declara de utilidade pública para fins de desapropriação amigável ou judicial, o imóvel na forma como menciona, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3464, de 13/11/2023, págs. 52 a 53.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3464, de 13/11/2023, págs. 52 a 53](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93000/3464---13-11-2023.pdf#page=52){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

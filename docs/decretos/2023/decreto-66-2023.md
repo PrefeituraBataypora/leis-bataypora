@@ -5,6 +5,13 @@ ementa: "Altera dispositivos do Decreto nº 54, de 28 de julho de 2023, e dá ou
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 066.2023-ALTERA DECRETO 54.2023- ALTERAÇÃO RELAÇÃO DE BENS MÓVEIS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3451
+    data: 2023-10-24
+    paginas: "págs. 110 a 111"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=110"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 66/2023
 
 > Altera dispositivos do Decreto nº 54, de 28 de julho de 2023, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3451, de 24/10/2023, págs. 110 a 111](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=110){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

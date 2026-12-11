@@ -5,6 +5,13 @@ ementa: "Dispõe sobre o marco temporal para a utilização das Leis nº. 8.666/
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 086.2023-LICITAÇÃO-MARCO TEMPORAL.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3491
+    data: 2023-12-21
+    paginas: "págs. 90 a 91"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=90"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 86/2023
 
 > Dispõe sobre o marco temporal para a utilização das Leis nº. 8.666/93 e nº. 10.520/02 e os procedimentos de transição para a Lei nº. 14.133/21, no âmbito dos órgãos da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã–MS.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 90 a 91](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=90){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

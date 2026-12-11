@@ -5,6 +5,13 @@ ementa: "Convoca a 1ª. CONFERÊNCIA MUNICIPAL DE CULTURA do Município de Batay
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 067.2023-1A. CONFERENCIA MUNICIPAL DE CULTURA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3450
+    data: 2023-10-23
+    paginas: "pág. 111"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92209/3450---23-10-2023.pdf#page=111"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 67/2023
 
 > Convoca a 1ª. CONFERÊNCIA MUNICIPAL DE CULTURA do Município de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3450, de 23/10/2023, pág. 111](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92209/3450---23-10-2023.pdf#page=111){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

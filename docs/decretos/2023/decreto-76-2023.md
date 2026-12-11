@@ -5,6 +5,13 @@ ementa: "Cancela empenhos não processados, que constam em restos a pagar, e dá
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 076.2022-CANCELAMENTO RESTOS A PAGAR-PREFEITURA-DAYANE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3487
+    data: 2023-12-15
+    paginas: "pág. 83"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94794/3487---15-12-2023.pdf#page=83"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 76/2023
 
 > Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3487, de 15/12/2023, pág. 83](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94794/3487---15-12-2023.pdf#page=83){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

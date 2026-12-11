@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a elaboração do Termo de Referência – TR, para a aqu
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 088.2023-LICITAÇÃO-TERMO DE REFERENCIA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3491
+    data: 2023-12-21
+    paginas: "págs. 94 a 96"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=94"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 88/2023
 
 > Dispõe sobre a elaboração do Termo de Referência – TR, para a aquisição de bens e a contratação de serviços, âmbito dos órgãos da Administração Direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã- MS.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 94 a 96](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=94){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

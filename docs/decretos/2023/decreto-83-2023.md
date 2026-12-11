@@ -5,6 +5,13 @@ ementa: "Regulamenta o disposto no § 3º do art. 8º da Lei Federal nº. 14.133
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 083.2023-LICITAÇÃO-AGENTE DE CONTRATAÇÃO-EQUIPE DE APOIO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3491
+    data: 2023-12-21
+    paginas: "págs. 82 a 87"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=82"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 83/2023
 
 > Regulamenta o disposto no § 3º do art. 8º da Lei Federal nº. 14.133, de 1º de abril de 2021, para dispor sobre regras para atuação do agente de contratação e da equipe de apoio, funcionamento da comissão de contratação e a atuação dos gestores e fiscais de contratos, no âmbito da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã – MS.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 82 a 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=82){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

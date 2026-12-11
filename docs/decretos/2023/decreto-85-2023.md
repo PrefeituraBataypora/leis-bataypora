@@ -5,6 +5,13 @@ ementa: "Regulamenta o enquadramento dos bens de consumo adquiridos no âmbito d
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 085.2023-LICITAÇÃO-BEM DE CONSUMO - COMUM E LUXO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3491
+    data: 2023-12-21
+    paginas: "págs. 89 a 90"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=89"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 85/2023
 
 > Regulamenta o enquadramento dos bens de consumo adquiridos no âmbito da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã-MS, nas categorias "comum" e "luxo", e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 89 a 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=89){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

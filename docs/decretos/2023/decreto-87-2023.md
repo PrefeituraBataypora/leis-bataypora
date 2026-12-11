@@ -5,6 +5,13 @@ ementa: "Dispõe sobre os procedimentos administrativos para a realização de p
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 087.2023-LICITAÇÃO-PESQUISA DE PREÇOS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3491
+    data: 2023-12-21
+    paginas: "págs. 91 a 94"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=91"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 87/2023
 
 > Dispõe sobre os procedimentos administrativos para a realização de pesquisa de preços para a aquisição de bens e a contratação de serviços no âmbito dos órgãos da administração direta, das autarquias e das fundações do Poder Executivo do Município de Batayporã–MS, nos termos da Lei Federal nº. 14.133, de 1º de abril de 2021, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 91 a 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=91){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

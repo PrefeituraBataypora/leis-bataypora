@@ -5,6 +5,13 @@ ementa: "Institui a Comissão Organizadora da 1ª. CONFERÊNCIA MUNICIPAL DE CUL
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 068.2023-COMISSÃO ORGANIZADORA 1A. CONFERENCIA MUNICIPAL DE CULTURA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3451
+    data: 2023-10-24
+    paginas: "págs. 111 a 112"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=111"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 68/2023
 
 > Institui a Comissão Organizadora da 1ª. CONFERÊNCIA MUNICIPAL DE CULTURA do Município de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3451, de 24/10/2023, págs. 111 a 112](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=111){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

@@ -5,6 +5,13 @@ ementa: "Nomeia membros do Conselho Municipal de Saúde-CMS, e dá outras provid
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 057.2023-NOMEAÇÃO CONSELHO MUNICIPAL DE SAÚDE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3402
+    data: 2023-08-11
+    paginas: "pág. 141"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89564/3402---11-08-2023.pdf#page=141"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 57/2023
 
 > Nomeia membros do Conselho Municipal de Saúde-CMS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3402, de 11/08/2023, pág. 141](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89564/3402---11-08-2023.pdf#page=141){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

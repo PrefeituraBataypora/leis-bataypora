@@ -11,6 +11,7 @@ publicacao:
     data: 2023-12-28
     paginas: "pág. 22"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95230/3495---28-12-2023.pdf#page=22"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Altera dispositivos do Decreto nº 65, de 10 de outubro de 2023, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3495, de 28/12/2023, pág. 22.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3495, de 28/12/2023, pág. 22](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95230/3495---28-12-2023.pdf#page=22){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
@@ -29,13 +30,13 @@ Baixar: [PDF](../../baixar/decretos/2023/decreto-93-2023.pdf){ .md-button downlo
 **Decreto nº 93, de 22 de dezembro de 2023.**
 { .centro }
 
-Altera dispositivos do Decreto nº 65, de 10 de outubro de 2023, e dá outras providências.
+Altera dispositivos do [Decreto nº 65, de 10 de outubro de 2023](decreto-65-2023.md), e dá outras providências.
 
 O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo das atribuições que lhe conferem a [Lei Orgânica Municipal](../../lei-organica/lei-organica.md); e
 
 **DECRETA:**
 
-**Art. 1º** - O art. 11 do Decreto nº 65, de 10 de outubro de 2023, passa a vigorar com a seguinte redação.
+**Art. 1º** - O art. 11 do [Decreto nº 65, de 10 de outubro de 2023](decreto-65-2023.md), passa a vigorar com a seguinte redação.
 { #art-1 }
 
 **Art. 11** - ..........

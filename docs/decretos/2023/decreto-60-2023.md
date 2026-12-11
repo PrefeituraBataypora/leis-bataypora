@@ -5,6 +5,13 @@ ementa: "Dispõe sobre adoção de medidas administrativas para contenção de g
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 060.2023-REDUÇÃO DE DESPESAS-ATÉ NOVEMBRO DE 2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3417
+    data: 2023-09-01
+    paginas: "págs. 31 a 32"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90232/3417---01-09-2023.pdf#page=31"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 60/2023
 
 > Dispõe sobre adoção de medidas administrativas para contenção de gastos do Município de Batayporã, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3417, de 01/09/2023, págs. 31 a 32](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90232/3417---01-09-2023.pdf#page=31){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

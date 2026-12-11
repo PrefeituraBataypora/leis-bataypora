@@ -5,6 +5,13 @@ ementa: "Adota a Instrução Normativa IN RFB nº 1.234/2012 para fins de Impost
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 056.2023-IRRF-INSTRUÇÃO NORMATIVA IN RFB Nº 1.234.2012.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3399
+    data: 2023-08-08
+    paginas: "págs. 49 a 51"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89400/3399---08-08-2023.pdf#page=49"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 56/2023
 
 > Adota a Instrução Normativa IN RFB nº 1.234/2012 para fins de Imposto de Renda Retido na Fonte nas contratações de bens e na prestação de serviços realizadas pelo Município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3399, de 08/08/2023, págs. 49 a 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89400/3399---08-08-2023.pdf#page=49){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

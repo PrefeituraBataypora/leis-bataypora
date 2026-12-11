@@ -5,6 +5,13 @@ ementa: "Dispõe sobre nomeação dos membros do Conselho Municipal de Meio Ambi
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 064.2023-NOMEAÇÃO CONSELHO MUNICIPAL DE MEIO AMBIENTE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3442
+    data: 2023-10-09
+    paginas: "págs. 57 a 58"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91778/3442---09-10-2023.pdf#page=57"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 64/2023
 
 > Dispõe sobre nomeação dos membros do Conselho Municipal de Meio Ambiente de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3442, de 09/10/2023, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91778/3442---09-10-2023.pdf#page=57){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

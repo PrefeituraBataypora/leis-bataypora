@@ -5,6 +5,13 @@ ementa: "Declara de utilidade pública para fins de instituição de servidão a
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 059.2023-DESAPROPRIAÇÃO DE BEM IMÓVEL-ALMIR E OUTROS-LAGOA DO SAPO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3414
+    data: 2023-08-29
+    paginas: "págs. 36 a 37"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=36"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 59/2023
 
 > Declara de utilidade pública para fins de instituição de servidão administrativa, amigável ou judicial, parte do imóvel na forma como menciona e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3414, de 29/08/2023, págs. 36 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=36){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.

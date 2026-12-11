@@ -11,6 +11,7 @@ publicacao:
     data: 2023-09-08
     paginas: "pág. 43"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90385/3421---08-09-2023.pdf#page=43"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Determina o levantamento do Quadro de Pessoal Efetivos e comissionados do Município de Batayporã, para fins de verificar a demanda, quantificação, regularização, atualização e adequação do quadro funcional de cada órgão municipal, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3421, de 08/09/2023, pág. 43.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3421, de 08/09/2023, pág. 43](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90385/3421---08-09-2023.pdf#page=43){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

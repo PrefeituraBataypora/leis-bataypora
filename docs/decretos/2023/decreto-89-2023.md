@@ -5,6 +5,13 @@ ementa: "Regulamenta os arts. 82 a 86 da Lei nº 14.133, de 1º de abril de 2021
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 089.2023-LICITAÇÃO-REGISTRO DE PREÇOS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3492
+    data: 2023-12-22
+    paginas: "págs. 55 a 64"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95119/3492---22-12-2023.pdf#page=55"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 89/2023
 
 > Regulamenta os arts. 82 a 86 da Lei nº 14.133, de 1º de abril de 2021, para dispor sobre o procedimento auxiliar do Sistema de Registro de Preços, para a contratação de bens e serviços, inclusive de obras e serviços de engenharia, no âmbito da administração pública municipal direta, autárquica e fundacional.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3492, de 22/12/2023, págs. 55 a 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95119/3492---22-12-2023.pdf#page=55){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

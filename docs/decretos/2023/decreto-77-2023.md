@@ -5,6 +5,13 @@ ementa: "Aprova a Planta Genérica de Valores dos imóveis de Batayporã/MS para
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 077.2023-IPTU-ITBI PARA 2024.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3489
+    data: 2023-12-19
+    paginas: "págs. 72 a 74"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94949/3489---19-12-2023.pdf#page=72"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 77/2023
 
 > Aprova a Planta Genérica de Valores dos imóveis de Batayporã/MS para fins de lançamento do IPTU e ITBI do Exercício de 2024, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3489, de 19/12/2023, págs. 72 a 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94949/3489---19-12-2023.pdf#page=72){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

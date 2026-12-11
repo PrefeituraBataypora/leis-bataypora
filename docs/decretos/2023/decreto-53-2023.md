@@ -10,8 +10,14 @@ publicacao:
     edicao: 3393
     data: 2023-07-31
     paginas: "págs. 111 a 113"
-    tipo: "publicação"
+    tipo: "publicação sem efeito"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=111"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3399
+    data: 2023-08-08
+    paginas: "págs. 45 a 46"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89400/3399---08-08-2023.pdf#page=45"
 hide:
   - toc
 ---
@@ -20,7 +26,8 @@ hide:
 
 > Declara inservíveis bens móveis que especifica, e dá outras providencias.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3393, de 31/07/2023, págs. 111 a 113](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=111){ target="_blank" rel="noopener" }.
+**Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3393, de 31/07/2023, págs. 111 a 113](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=111){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3399, de 08/08/2023, págs. 45 a 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89400/3399---08-08-2023.pdf#page=45){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.

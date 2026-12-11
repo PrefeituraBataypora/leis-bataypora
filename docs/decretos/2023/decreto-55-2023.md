@@ -5,6 +5,13 @@ ementa: "Delega competências ao servidor que especifica, e dá outras providên
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 055.2023-DELEGACAO DE COMPETENCIAS-RESPONSAVEL SETOR CONTÁBIL-GABRIEL BOFFO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3397
+    data: 2023-08-04
+    paginas: "pág. 25"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89314/3397---04-08-2023.pdf#page=25"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 55/2023
 
 > Delega competências ao servidor que especifica, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3397, de 04/08/2023, pág. 25](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89314/3397---04-08-2023.pdf#page=25){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.

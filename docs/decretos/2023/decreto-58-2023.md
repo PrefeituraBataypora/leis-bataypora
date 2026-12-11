@@ -5,6 +5,13 @@ ementa: "Declara de utilidade pública para fins de desapropriação amigável o
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 058.2023-DESAPROPRIAÇÃO DE BEM IMÓVEL-MARISCAL-LAGOA DO SAPO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3414
+    data: 2023-08-29
+    paginas: "págs. 37 a 38"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=37"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 58/2023
 
 > Declara de utilidade pública para fins de desapropriação amigável ou judicial, imóvel na forma como menciona e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3414, de 29/08/2023, págs. 37 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=37){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
