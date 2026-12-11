@@ -49,7 +49,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-82-2025.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs 148/2022, 128/2023, [216/2024](../../portarias/2024/portaria-216-2024.md), [225/2024](../../portarias/2024/portaria-225-2024.md), 36/2021, e [94/2024](../../portarias/2024/portaria-94-2024.md).
+**Art. 3º** Revogam-se as disposições em contrário, e em especial as Portarias de nºs 148/2022, [128/2023](../../portarias/2023/portaria-128-2023.md), [216/2024](../../portarias/2024/portaria-216-2024.md), [225/2024](../../portarias/2024/portaria-225-2024.md), 36/2021, e [94/2024](../../portarias/2024/portaria-94-2024.md).
 
 **Art. 4º** Esta portaria entra em vigor data de sua publicação e/ou afixação.
 

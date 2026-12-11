@@ -30,17 +30,17 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-135-2025.pdf){ .md-button dow
 **Portaria nº 135, de 16 de maio de 2025.**
 { .centro }
 
-Altera prazo para conclusão dos trabalhos da Comissão Especial designada por meio da Portaria nº 7, de 16 de janeiro de 2023.
+Altera prazo para conclusão dos trabalhos da Comissão Especial designada por meio da [Portaria nº 7, de 16 de janeiro de 2023](../../portarias/2023/portaria-7-2023.md).
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo das atribuições lhe conferidas pela [Lei Orgânica Municipal](../../lei-organica/lei-organica.md), e
 
 CONSIDERANDO o OFÍCIO/PMB/CEAIC/001/2025 datado de 8 de maio de 2025;
 
-CONSIDERANDO a necessidade de extensão do prazo hábil para conclusão dos trabalhos da Comissão Especial designada por meio da Portaria nº 7, de 16 de janeiro de 2023, haja vista a complexidade dos procedimentos pertinentes a apuração d os fatos e possíveis infrações às cláusulas do Contrato nº 24/2015;
+CONSIDERANDO a necessidade de extensão do prazo hábil para conclusão dos trabalhos da Comissão Especial designada por meio da [Portaria nº 7, de 16 de janeiro de 2023](../../portarias/2023/portaria-7-2023.md), haja vista a complexidade dos procedimentos pertinentes a apuração d os fatos e possíveis infrações às cláusulas do Contrato nº 24/2015;
 
 **RESOLVE:**
 
-**Art. 1º** Determinar que a Comissão Especial designada por meio da Portaria nº 7, de 16 de janeiro de 2023 tem o prazo de até 31 de julho de 2025 para a conclusão dos trabalhos e entrega do Relatório Conclusivo pertinentes à apuração dos fatos e possíveis infrações às cláusulas do Contrato nº 24/2015, firmado entre o Município de Batayporã-MS e a empresa Gregório & Mendes Ltda ME.
+**Art. 1º** Determinar que a Comissão Especial designada por meio da [Portaria nº 7, de 16 de janeiro de 2023](../../portarias/2023/portaria-7-2023.md) tem o prazo de até 31 de julho de 2025 para a conclusão dos trabalhos e entrega do Relatório Conclusivo pertinentes à apuração dos fatos e possíveis infrações às cláusulas do Contrato nº 24/2015, firmado entre o Município de Batayporã-MS e a empresa Gregório & Mendes Ltda ME.
 
 **Art. 2º** Revogam-se as disposições em contrário.
 

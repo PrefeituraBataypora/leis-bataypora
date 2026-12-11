@@ -53,7 +53,7 @@ RESOLVE,
 - Manter registro organizado de todas as suas atividades; e
 - Auxiliar o poder público municipal no cadastramento e engajamento dos empreendedores individuais.
 
-**Art. 4º** - Revogam-se as disposições em contrário, e em especial a Portaria nº 175/2023, de 28 de novembro de 2023.
+**Art. 4º** - Revogam-se as disposições em contrário, e em especial a [Portaria nº 175/2023](../../portarias/2023/portaria-175-2023.md), de 28 de novembro de 2023.
 
 **Art. 5º** - Esta Portaria entra em vigor na data de sua publicação e/ou afixação.
 

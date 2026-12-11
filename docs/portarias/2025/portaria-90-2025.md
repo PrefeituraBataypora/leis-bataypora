@@ -44,7 +44,7 @@ Paragrafo único. Com fundamento no art. 78 da [Lei Complementar nº 70, de 31 d
 
 **Art. 3º** Fica a cargo do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e admissão de pessoal.
 
-**Art. 4º** Revogam-se as disposições em contrário, e em especial a Portaria nº 170/2023.
+**Art. 4º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 170/2023](../../portarias/2023/portaria-170-2023.md).
 
 **Art. 5º** Esta portaria entra em vigor data de sua publicação e/ou afixação.
 

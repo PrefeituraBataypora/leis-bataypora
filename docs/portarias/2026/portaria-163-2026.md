@@ -30,7 +30,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-163-2026.pdf){ .md-button dow
 **Portaria nº. 163, de 17 de setembro de 2026.**
 { .centro }
 
-“Anulação da Portaria nº 96, de 08 de maio de 2023 e demais providencias. ”
+“Anulação da [Portaria nº 96, de 08 de maio de 2023](../../portarias/2023/portaria-96-2023.md) e demais providencias. ”
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais;
 
@@ -40,7 +40,7 @@ CONSIDERANDO o dever da Administração Pública de pautar seus atos pelo princ�
 
 **RESOLVE:**
 
-**Art. 1º** ANULAR, com efeitos retroativos (ex tunc), a Portaria nº 96, de 08 de maio de 2023, publicada no Diário Oficial da Associação dos Municípios de Mato grosso do Sul - Assomasul em 09 de maio de 2023, que instaurou o Processo Administrativo Disciplinar n° 005/2023.
+**Art. 1º** ANULAR, com efeitos retroativos (ex tunc), a [Portaria nº 96, de 08 de maio de 2023](../../portarias/2023/portaria-96-2023.md), publicada no Diário Oficial da Associação dos Municípios de Mato grosso do Sul - Assomasul em 09 de maio de 2023, que instaurou o Processo Administrativo Disciplinar n° 005/2023.
 
 **Art. 2º** DETERMINAR o arquivamento do presente Processo Administrativo Sancionador, sem prejuízo de nova instauração, desde que observados os prazos prescricionais e sanados os vícios que motivaram a nulidade judicial, se juridicamente cabível.
 

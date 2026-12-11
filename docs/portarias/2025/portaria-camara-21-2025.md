@@ -1,5 +1,6 @@
 ---
 title: "Portaria nº 21/2025 da Câmara Municipal"
+data: 2025-05-12
 ementa: "Dispõe sobre a antecipação da sessão ordinária da Câmara Municipal de Batayporã, em razão da realização da XXVI Marcha a Brasília em Defesa dos Municípios."
 orgao: "Câmara Municipal"
 extracao: "Diário Oficial dos Municípios (Assomasul)"

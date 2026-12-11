@@ -40,7 +40,7 @@ CONSIDERANDO a Resolução TCE/MS nº 225, de 18 de setembro de 2024, com altera
 
 **Art. 1º** Designar a servidora Lucimara Polatti Almeida, Matricula nº 005/2002, designada como responsável pela Controladoria Geral e Transparência Pública - CGTPM, para atuar como Procuradora Operacional e Procuradora Operacional Master do Município de Batayporã junto ao Cadastro do Jurisdicionado do TCE-MS - Sistema e-CJUR.
 
-**Art. 2º** Fica designado o servidor Elan Diego Oliveira do Nascimento, Portaria nº 170/2023, ocupante do cargo de Assessor Contábil, para, na ausência da servidora acima designada, atuar como Procurador Operacional e Procurador Operacional Master do Sistema e-CJUR junto ao Cadastro do Jurisdicionado do TCE-MS.
+**Art. 2º** Fica designado o servidor Elan Diego Oliveira do Nascimento, [Portaria nº 170/2023](../../portarias/2023/portaria-170-2023.md), ocupante do cargo de Assessor Contábil, para, na ausência da servidora acima designada, atuar como Procurador Operacional e Procurador Operacional Master do Sistema e-CJUR junto ao Cadastro do Jurisdicionado do TCE-MS.
 
 **Art. 3º** A atuação de Procurador (a) Operacional e Procurador (a) Operacional Master do Município de Batayporã do Sistema e-CJUR junto ao TCE/MS está subordinado às responsabilidades pertinentes à operação do Sistema e-SFINGE, em conformidade Resolução TCE/MS nº 225, de 18 de setembro de 2024, com alterações introduzidas por meio da Resolução nº 232, de 13 de novembro de 2024.
 

@@ -34,7 +34,12 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     linhas = [l for l in linhas if l and not LIXO.match(l)]
     tit = re.compile(rf"PORTARIA\s+(N\.?[º°o]?\.?\s*)?0*{numero}\b", re.I)  # "Portaria N.º 015/2024" (Câmara)
     for i, l in enumerate(linhas):
-        if tit.search(l) and not re.search(r"\b(da|na|pela|a) Portaria", l[:tit.search(l).start()], re.I):
+        antes = l[:tit.search(l).start()] if tit.search(l) else ""
+        # "revoga a Portaria nº 97...", "tornar sem efeito a publicação da PORTARIA Nº 135" e o título do aviso
+        # "AVISO DE ANULAÇÃO DE PUBLICAÇÃO – PORTARIA Nº 135/2023" não são a portaria; "REPUBLICAÇÃO DA PORTARIA Nº
+        # 008/2025" e "Republica-se por incorreção a Portaria nº. 53" são
+        if tit.search(l) and not (re.search(r"\b(da|na|pela|a)\s*$|ANULAÇÃO DE PUBLICAÇÃO\s*[-–]\s*$", antes, re.I)
+                                  and not re.search(r"republica", antes, re.I)):
             # fim: "Matéria enviada por" ou, com várias portarias da Câmara na mesma matéria (2024), o cabeçalho
             # "CÂMARA MUNICIPAL DE BATAYPORÃ" seguido do título da portaria seguinte
             j = next((k for k in range(i + 1, len(linhas)) if linhas[k].startswith("Matéria enviada por") or (

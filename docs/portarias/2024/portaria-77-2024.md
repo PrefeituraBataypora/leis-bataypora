@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-77-2024.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e/ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a Portaria nº 127/2023 de 07 de julho de 2023.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [Portaria nº 127/2023](../../portarias/2023/portaria-127-2023.md) de 07 de julho de 2023.
 
 **Art. 4º** Esta portaria entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de primeiro de abril de 2024.
 

@@ -30,13 +30,13 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-28-2024.pdf){ .md-button down
 **Portaria nº. 28, de 9 de fevereiro de 2024.**
 { .centro }
 
-“Revoga a Portaria nº 145, de 14 de agosto de 2023.”
+“Revoga a [Portaria nº 145, de 14 de agosto de 2023](../../portarias/2023/portaria-145-2023.md).”
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo das atribuições lhe conferidas pela Legislação em vigor;
 
 **RESOLVE:**
 
-**Art. 1º** Revogar em todos os seus termos a Portaria nº 145, de 14 de agosto de 2023.
+**Art. 1º** Revogar em todos os seus termos a [Portaria nº 145, de 14 de agosto de 2023](../../portarias/2023/portaria-145-2023.md).
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, com efeitos contados a partir de 12 de fevereiro de 2024.
 

@@ -31,7 +31,7 @@ SECAO = re.compile(r"(DA|DAS|DO|DOS) [A-ZÀ-ÚÇ ,]+")  # "DAS ATRIBUIÇÕES", "
 FUNCAO = re.compile(r"(Titular|Suplente|Enfermeir[oa]|Agente Comunitári[oa] de Saúde)\s*:")
 # com o mês da data: "Batayporã-MS, 01 de setembro de 2026." (não "Batayporã-MS, para o ano letivo de 2027.", linha
 # quebrada no meio de um artigo da Resolução SECEL 018/2026)
-FECHO = re.compile(r"^(Batayporã|Prefeitura Municipal de Batayporã|Gabinete d[ao])\b(?=.*(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)|.*\d{1,2}/\d{1,2}/\d{4}).*(\d{4}|mil e [a-zà-ú ]+)\.?$", re.I)
+FECHO = re.compile(r"^(?!Batayporã, atendendo)(Batayporã|Prefeitura Municipal de Batayporã|Gabinete d[ao])\b(?=.*(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)|.*\d{1,2}/\d{1,2}/\d{4}).*(\d{4}|mil e [a-zà-ú ]+)\.?$", re.I)
 
 
 MANUAL = Path.home() / "Documents/leis-bataypora-fontes/portarias"
@@ -268,7 +268,7 @@ def dia_extenso(t):
 
 
 def data_do_titulo(t, ano):
-    m = re.search(r"\b(\d{1,2})º? de (\w+) de (\d{4})", dia_extenso(t))
+    m = re.search(r"\b(\d{1,2})º? de (\w+),? (?:de )?(\d{4})", dia_extenso(t), re.I)  # "DE 16 DE FEVEREIRO DE 2023", "23 de outubro 2023"
     if m and m.group(2).lower() in MESES:
         return f"{m.group(3)}-{MESES.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}"
     return None
