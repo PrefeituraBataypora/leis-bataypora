@@ -40,7 +40,8 @@ MANUAL = Path.home() / "Documents/leis-bataypora-fontes/portarias"
 # links para os atos citados (mesmas regras de scripts/decretos/montar.py, mais as outras portarias do site)
 DATA = r"(?:\s*/\s*(\d{4}|\d{2})\b|,?\s*de\s*\d{1,2}º?\s*de\s*[a-zç]+\s*(?:de\s*)?(\d{4}))"
 NUM = r"\s*(?:n|N)?\.?[º°o]?\.?\s*[-–]?\s*"  # "nº", "nº.", "n.º"
-LEI = re.compile(r"(?<!\[)(Lei(?: Ordinária)?(?: Municipal)?" + NUM + r"(\d{1,2}\.?\d{3}|\d{1,4})" + DATA + ")", re.I)
+# "Lei de reestruturação n°. 1.360, de 12 de junho de 2024" (resoluções do CMS)
+LEI = re.compile(r"(?<!\[)(Lei(?: Ordinária)?(?: Municipal)?(?: de reestruturação)?" + NUM + r"(\d{1,2}\.?\d{3}|\d{1,4})" + DATA + ")", re.I)
 LC = re.compile(r"(?<!\[)(Lei Complementar(?: Municipal)?" + NUM + r"(\d{1,3})" + DATA + ")", re.I)
 EMENDA = re.compile(r"(?<!\[)(Emenda à Lei Orgânica(?: Municipal| do Município)?" + NUM + r"(\d{1,3})" + DATA + ")", re.I)
 ORGANICA = re.compile(r"(?<!\[)(?<!Emenda à )(Lei Orgânica(?: Municipal| do Município(?: de Batayporã(?:-MS)?)?)?)(?![^\[]*\])")

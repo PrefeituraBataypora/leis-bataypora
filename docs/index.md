@@ -32,5 +32,6 @@ automaticamente, alguns por OCR (reconhecimento de texto em documentos escaneado
 - [:material-bookshelf: Leis Complementares](leis-complementares/index.md)
 - [:material-file-document-multiple-outline: Resoluções da Educação (SECEL)](resolucoes-secel/index.md)
 - [:material-account-group-outline: Resoluções do CMAS](resolucoes-cmas/index.md)
+- [:material-account-group-outline: Resoluções do CMS](resolucoes-cms/index.md)
 
 </div>

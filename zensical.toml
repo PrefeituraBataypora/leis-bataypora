@@ -3296,6 +3296,26 @@ nav = [
         "resolucoes-cmas/2024/resolucao-cmas-001-2024.md",
       ] },
     ] },
+    { "Resoluções do CMS" = [
+      "resolucoes-cms/index.md",
+      { "2026" = [
+        "resolucoes-cms/2026/index.md",
+        "resolucoes-cms/2026/resolucao-cms-024-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-020-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-016-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-015-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-014-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-013-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-012-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-010-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-009-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-008-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-006-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-007-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-005-2026.md",
+        "resolucoes-cms/2026/resolucao-cms-002-2026.md",
+      ] },
+    ] },
   ] },
 ]
 # nav-fim
