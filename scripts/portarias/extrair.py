@@ -28,7 +28,8 @@ def paginas(texto):
 
 def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     """Linhas da portaria nº numero entre as páginas ini e fim+1, do título até "Matéria enviada por"."""
-    pgs = paginas((FONTES / re.search(r"-(\d{4})(-|$)", arquivo).group(1) / "texto" / f"{arquivo}.txt").read_text())
+    a = re.match(r"\d+-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)  # "2924-02-09-21": ano com 2 dígitos em 2021
+    pgs = paginas((FONTES / (a if len(a) == 4 else "20" + a) / "texto" / f"{arquivo}.txt").read_text())
     # sem marca solta na margem do PDF ("v" na Portaria 191/2025)
     linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, []) if not re.fullmatch(r"\s{40,}[a-z]\s*", l)]
     linhas = [l for l in linhas if l and not LIXO.match(l)]
@@ -57,7 +58,9 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
 
 
 def portarias(ano, mes):
-    for f in sorted((FONTES / ano / "atos").glob(f"*-{mes}-{ano}*.json")):
+    # "3394-07-11-2023.json"; as edições de 2021 têm o ano com 2 dígitos ("2924-02-09-21.json")
+    arqs = set((FONTES / ano / "atos").glob(f"*-{mes}-{ano}*.json")) | set((FONTES / ano / "atos").glob(f"*-{mes}-{ano[2:]}.json"))
+    for f in sorted(arqs):
         for a in json.loads(f.read_text())["atos"]:
             if a["tipo"].strip().lower() == "portaria" and str(a.get("numero") or "").isdigit():
                 yield f.stem, a

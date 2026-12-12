@@ -14,3 +14,4 @@ Portarias do Poder Executivo e da Câmara Municipal de Batayporã, separadas pel
 | [2025](2025/index.md) | 290 |
 | [2024](2024/index.md) | 311 |
 | [2023](2023/index.md) | 227 |
+| [2021](2021/index.md) | 282 |
