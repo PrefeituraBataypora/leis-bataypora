@@ -2,7 +2,8 @@
 
 "Lei nº-270/93" vira [Lei nº-270/93](../1993/lei-270-1993.md), e "artigo 4º, ítem II da Lei nº-270/93" vira
 [artigo 4º, ítem II da Lei nº-270/93](../1993/lei-270-1993.md#art-4) quando a página citada tem a âncora do artigo.
-"Leis nº-187/91 e 212/92" ganha um link para cada número. O texto citado fica como está; só ganha o link.
+"Leis nº-187/91 e 212/92" ganha um link para cada número. Aceita também "Lei n.º 1.094/2015" (ponto antes do º e
+ponto de milhar no número). O texto citado fica como está; só ganha o link.
 
 Só liga para páginas que existem em docs/leis-ordinarias/AAAA/lei-N-AAAA.md (leis federais, como a 4.320/64, e
 leis anteriores a 1983, que não estão no site, ficam sem link). Não mexe no cabeçalho da página, na ementa do topo,
@@ -19,9 +20,9 @@ ORD = DOCS / "leis-ordinarias"
 ARTIGO = (r"(?:[Aa]rt(?:igo|\.)\s*(?P<art>\d+)\s*(?:[º°]|o\.?)?"
           r"(?:,?\s*(?:§\s*\d+\s*[º°]?|[Pp]ar[áa]grafo\s+(?:\d+\s*[º°]?|[úu]nico)|[ií]tem\s+[IVXL]+|inciso\s+[IVXL]+"
           r"|al[íi]nea\s+\"?\w\"?)){0,2},?\s+d[ao]s?\s+)")
-LEI = r"(?P<lei>[Ll][Ee][Ii](?P<pl>[Ss])?(?:\s+[Mm]unicipal)?\s*(?:[Nn]\s*[º°o*]?\.?)?\s*[-–]?\s*(?P<num>\d{1,4})/(?P<ano>\d{2,4}))"
+LEI = r"(?P<lei>[Ll][Ee][Ii](?P<pl>[Ss])?(?:\s+[Mm]unicipal)?\s*(?:[Nn]\s*\.?\s*[º°o*]?\.?)?\s*[-–]?\s*(?P<num>\d{1,2}\.\d{3}|\d{1,4})/(?P<ano>\d{2,4})\b)"
 CITA = re.compile(ARTIGO + "?" + LEI)
-MAIS = re.compile(r"(?P<sep>\s*(?:,|\be\b)\s*)(?P<num>\d{1,4})/(?P<ano>\d{2,4})")
+MAIS = re.compile(r"(?P<sep>\s*(?:,|\be\b)\s*)(?P<num>\d{1,2}\.\d{3}|\d{1,4})/(?P<ano>\d{2,4})\b")
 LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")
 
 
@@ -32,10 +33,13 @@ def ano4(a: str) -> int:
 
 def alvo(num: str, ano: str, art: str | None, pagina: Path):
     a = ano4(ano)
-    dest = ORD / str(a) / f"lei-{int(num)}-{a}.md"
+    dest = ORD / str(a) / f"lei-{int(num.replace('.', ''))}-{a}.md"  # "1.094/2015"
     if not dest.exists() or dest.resolve() == pagina.resolve():
         return None
-    rel = Path("..") / str(a) / dest.name if a != int(pagina.parent.name) else Path(dest.name)
+    if not pagina.parent.name.isdigit():  # lei complementar ou Lei Orgânica (docs/plano-cargos/lc-035-2015.md)
+        rel = Path("..") / "leis-ordinarias" / str(a) / dest.name
+    else:
+        rel = Path("..") / str(a) / dest.name if a != int(pagina.parent.name) else Path(dest.name)
     url = rel.as_posix()
     if art and re.search(rf"\{{ #art-{int(art)}(?: [^}}]*)? \}}", dest.read_text()):
         url += f"#art-{int(art)}"
