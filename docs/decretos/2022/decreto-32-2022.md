@@ -5,6 +5,13 @@ ementa: "Determina Ponto Facultativo nas Repartições Públicas Municipais, e d
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 032.2021-PONTO FACULTATIVO SEMANA SANTA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3068
+    data: 2022-04-07
+    paginas: "págs. 16 a 17"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66098/3068---07-04-22.pdf#page=16"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 32/2022
 
 > Determina Ponto Facultativo nas Repartições Públicas Municipais, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3068, de 07/04/2022, págs. 16 a 17](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66098/3068---07-04-22.pdf#page=16){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-32-2022/decreto-32-2022.pdf), e **ainda em revisão**.

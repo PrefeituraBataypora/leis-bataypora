@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a adoção no âmbito do Município de Batayporã, de med
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 004.2022-MEDIDAS CORONAVIRUS OMICRON INFLUENZA 2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3021
+    data: 2022-01-28
+    paginas: "págs. 107 a 108"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60027/3021---28-01-22.pdf#page=107"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 4/2022
 
 > Dispõe sobre a adoção no âmbito do Município de Batayporã, de medidas de prevenção, voltadas à contenção da proliferação da Influenza H3N2 e disseminação do COVID-19, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3021, de 28/01/2022, págs. 107 a 108](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60027/3021---28-01-22.pdf#page=107){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-4-2022/decreto-4-2022.pdf), e **ainda em revisão**.

@@ -5,6 +5,13 @@ ementa: "Atualiza e fixa os valores das diárias ao Prefeito Municipal, Vice-Pre
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 034.2022-ATUALIZAÇÃO VALORES DIARIAS- LEI 1169.2017 E 1277.2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3074
+    data: 2022-04-19
+    paginas: "págs. 146 a 147"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66814/3074---19-04-22.pdf#page=146"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 34/2022
 
 > Atualiza e fixa os valores das diárias ao Prefeito Municipal, Vice-Prefeito, Secretários, Servidores Públicos e Agentes Públicos do Município de Batayporã, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3074, de 19/04/2022, págs. 146 a 147](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66814/3074---19-04-22.pdf#page=146){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-34-2022/decreto-34-2022.pdf), e **ainda em revisão**.

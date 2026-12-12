@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a Programação Financeira da Administração Municipal p
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 005.2022-EXECUÇÃO ORÇAMENTÁRIA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3022
+    data: 2022-01-31
+    paginas: "págs. 109 a 119"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60194/3022---31-01-22.pdf#page=109"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 5/2022
 
 > Dispõe sobre a Programação Financeira da Administração Municipal para o exercício de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3022, de 31/01/2022, págs. 109 a 119](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60194/3022---31-01-22.pdf#page=109){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

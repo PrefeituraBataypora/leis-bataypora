@@ -5,6 +5,13 @@ ementa: "Divulga os dias de feriados nacional, estadual e municipal, e estabelec
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 014.2022-DIVULGAÇÃO FERIADOS E PONTOS FACULTATIVOS PARA 2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3040
+    data: 2022-02-24
+    paginas: "pág. 65"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=65"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 14/2022
 
 > Divulga os dias de feriados nacional, estadual e municipal, e estabelece os dias de pontos facultativos no ano de 2022, para os órgão públicos da Administração Municipal de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3040, de 24/02/2022, pág. 65](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=65){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-14-2022/decreto-14-2022.pdf), e **ainda em revisão**.

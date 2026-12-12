@@ -5,6 +5,13 @@ ementa: "Nomeia a Comissão Multidisciplinar em relação ao Plano de Ação da 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 050.2022-COMISSÃO PLANO DE AÇÕES - SIAFIC.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3120
+    data: 2022-06-27
+    paginas: "págs. 64 a 65"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69501/3120---27-06-22.pdf#page=64"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 50/2022
 
 > Nomeia a Comissão Multidisciplinar em relação ao Plano de Ação da adoção do Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle - SIAFIC, nos termos do Decreto Federal n° 10.540, de 05 de novembro de 2020.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3120, de 27/06/2022, págs. 64 a 65](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69501/3120---27-06-22.pdf#page=64){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

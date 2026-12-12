@@ -5,6 +5,19 @@ ementa: "Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 043.2022-SERVIDORES CEDIDOS AO ESTADO MS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3107
+    data: 2022-06-06
+    paginas: "pág. 23"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3119
+    data: 2022-06-24
+    paginas: "pág. 33"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69475/3119---24-06-22.pdf#page=33"
 hide:
   - toc
 ---
@@ -12,6 +25,9 @@ hide:
 # Decreto nº 43/2022
 
 > Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá outras providencias.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3119, de 24/06/2022, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69475/3119---24-06-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

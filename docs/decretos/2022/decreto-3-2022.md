@@ -5,6 +5,13 @@ ementa: "Dispõe sobre o lançamento do IPTU - Imposto Predial e Territorial Urb
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 003.2022-LANÇAMENTO IPTU 2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3021
+    data: 2022-01-28
+    paginas: "págs. 108 a 109"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60027/3021---28-01-22.pdf#page=108"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 3/2022
 
 > Dispõe sobre o lançamento do IPTU - Imposto Predial e Territorial Urbano do Exercício de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3021, de 28/01/2022, págs. 108 a 109](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60027/3021---28-01-22.pdf#page=108){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

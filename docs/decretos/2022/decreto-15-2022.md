@@ -11,6 +11,7 @@ publicacao:
     data: 2022-03-02
     paginas: "pág. 90"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61636/3042---02-03-22.pdf#page=90"
 hide:
   - toc
 ---
@@ -19,10 +20,10 @@ hide:
 
 > Designa servidora para responder interinamente pela Secretaria Municipal de Saúde, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3042, de 02/03/2022, pág. 90.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3042, de 02/03/2022, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61636/3042---02-03-22.pdf#page=90){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 30/2022"
     O [Decreto nº 30/2022](decreto-30-2022.md) alterou o art. 2º.

@@ -11,6 +11,7 @@ publicacao:
     data: 2022-03-17
     paginas: "pág. 119"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62789/3053---17-03-22.pdf#page=119"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Dispõe sobre a instituição do Núcleo da Escola Federativa do Município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3053, de 17/03/2022, pág. 119.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3053, de 17/03/2022, pág. 119](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62789/3053---17-03-22.pdf#page=119){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-26-2022/decreto-26-2022.pdf), e **ainda em revisão**.

@@ -5,6 +5,13 @@ ementa: "Cancela saldo de empenho não processado, que consta em restos a pagar,
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 038.2022-CANCELAMENTO SALDO DE EMPENHO DE RESTOS A PAGAR-FMAS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3083
+    data: 2022-05-03
+    paginas: "págs. 70 a 71"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/67385/3083---03-05-22.pdf#page=70"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 38/2022
 
 > Cancela saldo de empenho não processado, que consta em restos a pagar, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3083, de 03/05/2022, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/67385/3083---03-05-22.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

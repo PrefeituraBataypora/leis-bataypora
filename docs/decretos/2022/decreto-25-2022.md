@@ -5,6 +5,13 @@ ementa: "Torna facultativo o uso de máscaras de proteção individual no territ
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 025.2022-MEDIDAS CORONAVIRUS-USO DE MASCARAS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3050
+    data: 2022-03-14
+    paginas: "págs. 85 a 86"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62428/3050---14-03-22.pdf#page=85"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 25/2022
 
 > Torna facultativo o uso de máscaras de proteção individual no território do município de Batayporã, Estado de Mato Grosso do Sul, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3050, de 14/03/2022, págs. 85 a 86](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62428/3050---14-03-22.pdf#page=85){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-25-2022/decreto-25-2022.pdf), e **ainda em revisão**.

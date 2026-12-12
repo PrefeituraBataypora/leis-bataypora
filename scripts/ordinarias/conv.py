@@ -20,7 +20,7 @@ MESES = {m: i + 1 for i, m in enumerate("janeiro fevereiro março abril maio jun
 
 ROT = re.compile(r"^(T[ÍI]TULO|CAP[ÍI]TULO|SE[ÇC][ÃA]O|SUBSE[ÇC][ÃA]O)\s+([IVXL]+|[ÚU]NIC[OA])\b\s*[-–—.:]?\s*(.*)$", re.I)
 ANEXO = re.compile(r"^ANEXO\s+([IVXL]+|\d+|[ÚU]NICO)\b\s*[-–—.:]?\s*(.*)$", re.I)
-ART = re.compile(r"^Art(?:igo)?\.?\s*(\d+)\s*(?:[º°ºo]|\.º)?\s*(-[A-Z]\b)?\s*[.\-–—:]*\s*", re.I)
+ART = re.compile(r"^Art(?:igo)?\.?\s*(\d+)\s*(?:[º°º]|(?-i:o)\b|\.º)?\s*(-[A-Z]\b)?\s*[.\-–—:]*\s*", re.I)
 PAR = re.compile(r"^§\s*(\d+)\s*[º°o]?\s*[.\-–—:]*\s*")
 UNICO = re.compile(r"^Par[áa]grafo\s+[úu]nico\s*[.\-–—:]*\s*", re.I)
 INC = re.compile(r"^([IVXL]+)\s*[-–—]+\s*(?=\S)")

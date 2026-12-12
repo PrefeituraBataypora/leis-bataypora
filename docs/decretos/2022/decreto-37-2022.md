@@ -5,6 +5,13 @@ ementa: "Nomeia membros do Conselho Municipal de Cultura de Batayporã-MS - CMCB
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 037.2022-ATUALIZAÇÃO NOMEAÇÃO CONSELHO MUNICIPAL DE CULTURA-REVOGA DECRETO 35.2021.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3096
+    data: 2022-05-20
+    paginas: "págs. 83 a 84"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68114/3096---20-05-22.pdf#page=83"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 37/2022
 
 > Nomeia membros do Conselho Municipal de Cultura de Batayporã-MS - CMCB, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3096, de 20/05/2022, págs. 83 a 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68114/3096---20-05-22.pdf#page=83){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

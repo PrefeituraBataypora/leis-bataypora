@@ -11,6 +11,7 @@ publicacao:
     data: 2022-02-07
     paginas: "pág. 34"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60626/3027---07-02-22.pdf#page=34"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Dispõe sobre a nomeação e composição dos membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS, do Município de Batayporã, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3027, de 07/02/2022, pág. 34.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3027, de 07/02/2022, pág. 34](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60626/3027---07-02-22.pdf#page=34){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-8-2022/decreto-8-2022.pdf), e **ainda em revisão**.

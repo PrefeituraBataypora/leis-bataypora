@@ -5,6 +5,13 @@ ementa: "Altera dispositivos do Decreto nº 4, de 27 de janeiro de 2022, que ado
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 023.2022-MEDIDAS CORONAVIRUS-EVENTOS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3047
+    data: 2022-03-09
+    paginas: "pág. 106"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62030/3047---09-03-22.pdf#page=106"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 23/2022
 
 > Altera dispositivos do Decreto nº 4, de 27 de janeiro de 2022, que adotou, no âmbito do Município de Batayporã, medidas de prevenção, voltadas à contenção da proliferação da Influenza H3N2 e disseminação do COVID-19, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3047, de 09/03/2022, pág. 106](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62030/3047---09-03-22.pdf#page=106){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-23-2022/decreto-23-2022.pdf), e **ainda em revisão**.

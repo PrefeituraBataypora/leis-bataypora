@@ -5,6 +5,19 @@ ementa: "Substitui membros do Conselho Municipal dos Direitos da Criança e do A
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 024.2022-SUBSTITUIÇÃO MEMBRO CONSELHO CMDCA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3049
+    data: 2022-03-11
+    paginas: "págs. 121 a 122"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62366/3049---11-03-22.pdf#page=121"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3050
+    data: 2022-03-14
+    paginas: "pág. 85"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62428/3050---14-03-22.pdf#page=85"
 hide:
   - toc
 ---
@@ -12,6 +25,9 @@ hide:
 # Decreto nº 24/2022
 
 > Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3049, de 11/03/2022, págs. 121 a 122](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62366/3049---11-03-22.pdf#page=121){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3050, de 14/03/2022, pág. 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62428/3050---14-03-22.pdf#page=85){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

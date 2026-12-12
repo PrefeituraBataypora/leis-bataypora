@@ -5,6 +5,13 @@ ementa: "Dispõe sobre retorno das aulas da rede Municipal de Ensino, e dá outr
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 011.2022-RETORNO DAS AULAS-ANO LETIVO 2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3031
+    data: 2022-02-11
+    paginas: "pág. 54"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60908/3031---11-02-22.pdf#page=54"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 11/2022
 
 > Dispõe sobre retorno das aulas da rede Municipal de Ensino, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3031, de 11/02/2022, pág. 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60908/3031---11-02-22.pdf#page=54){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-11-2022/decreto-11-2022.pdf), e **ainda em revisão**.

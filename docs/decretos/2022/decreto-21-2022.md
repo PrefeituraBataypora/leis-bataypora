@@ -5,6 +5,13 @@ ementa: "Institui o Comitê de Aplicação responsável pelo Modelo de Excelênc
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 021.2022-INSITUIÇÃO COMITE MEG-TR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3045
+    data: 2022-03-07
+    paginas: "págs. 106 a 108"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61801/3045---07-03-22.pdf#page=106"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 21/2022
 
 > Institui o Comitê de Aplicação responsável pelo Modelo de Excelência em Gestão das Transferências da União – MEG-Tr, no âmbito da Prefeitura Municipal de Batayporã MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3045, de 07/03/2022, págs. 106 a 108](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61801/3045---07-03-22.pdf#page=106){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

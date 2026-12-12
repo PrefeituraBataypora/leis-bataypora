@@ -5,6 +5,13 @@ ementa: "Determina Ponto Facultativo nas Repartições Públicas Municipais, e d
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 044.2022-PONTO FACULTATIVO CORPUS CHRISTI.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3107
+    data: 2022-06-06
+    paginas: "pág. 23"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 44/2022
 
 > Determina Ponto Facultativo nas Repartições Públicas Municipais, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-44-2022/decreto-44-2022.pdf), e **ainda em revisão**.

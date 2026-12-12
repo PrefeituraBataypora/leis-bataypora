@@ -5,6 +5,13 @@ ementa: "Dispõe sobre Luto Oficial, e dá outras providências."
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 012.2022-LUTO OFICIAL EUNICE MUSTAFA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3040
+    data: 2022-02-24
+    paginas: "págs. 66 a 67"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=66"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 12/2022
 
 > Dispõe sobre Luto Oficial, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3040, de 24/02/2022, págs. 66 a 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=66){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

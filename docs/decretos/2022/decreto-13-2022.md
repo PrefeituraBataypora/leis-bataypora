@@ -5,6 +5,13 @@ ementa: "Dispõe sobre o horário de expediente no âmbito da administração p�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 013.2022-HORARIO DE EXPEDIENTE.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3040
+    data: 2022-02-24
+    paginas: "págs. 65 a 66"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=65"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 13/2022
 
 > Dispõe sobre o horário de expediente no âmbito da administração pública do Poder Executivo do Município de Batayporã, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3040, de 24/02/2022, págs. 65 a 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61511/3040---24-02-22.pdf#page=65){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-13-2022/decreto-13-2022.pdf), e **ainda em revisão**.

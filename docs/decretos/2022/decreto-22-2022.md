@@ -5,6 +5,19 @@ ementa: "Dispõe sobre a nomeação dos membros do Comitê de Aplicação (CA-ME
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 022.2022-NOMEAÇÃO-COMPOSIÇÃO COMITE DE APLICAÇÃO MEG-TR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3045
+    data: 2022-03-07
+    paginas: "pág. 106"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61801/3045---07-03-22.pdf#page=106"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3047
+    data: 2022-03-09
+    paginas: "págs. 106 a 107"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62030/3047---09-03-22.pdf#page=106"
 hide:
   - toc
 ---
@@ -12,6 +25,9 @@ hide:
 # Decreto nº 22/2022
 
 > Dispõe sobre a nomeação dos membros do Comitê de Aplicação (CA-MEG-Tr), responsável pelo Modelo de Excelência em Gestão das Transferências da União – MEG-Tr, no âmbito da Prefeitura Municipal de Batayporã MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3045, de 07/03/2022, pág. 106](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61801/3045---07-03-22.pdf#page=106){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3047, de 09/03/2022, págs. 106 a 107](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62030/3047---09-03-22.pdf#page=106){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

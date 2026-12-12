@@ -5,6 +5,13 @@ ementa: "Integra na zona urbana do município de Batayporã a área que especifi
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 007.2021-URBANIZAÇÃO DE AREA URBANA-VILA ATILIO-REVOGA DECRETO 121.2017.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3026
+    data: 2022-02-04
+    paginas: "pág. 133"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60512/3026---04-02-22.pdf#page=133"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 7/2022
 
 > Integra na zona urbana do município de Batayporã a área que especifica, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3026, de 04/02/2022, pág. 133](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60512/3026---04-02-22.pdf#page=133){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

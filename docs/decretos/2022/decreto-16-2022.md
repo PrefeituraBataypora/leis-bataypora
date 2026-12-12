@@ -5,6 +5,13 @@ ementa: "Extingue cargos efetivos vagos estabelecidos na Lei Complementar n. 018
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 016.2022-EXTINÇÃO DE CARGOS-MAGISTERIO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3042
+    data: 2022-03-02
+    paginas: "págs. 89 a 90"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61636/3042---02-03-22.pdf#page=89"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 16/2022
 
 > Extingue cargos efetivos vagos estabelecidos na Lei Complementar n. 018/2011 (Estatuto dos Profissionais da Educação Básica do Município de Batayporã–MS), do quadro de pessoal da administração pública Municipal, e veda a abertura de concurso público e provimento de vagas adicionais para os cargos que especifica.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3042, de 02/03/2022, págs. 89 a 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61636/3042---02-03-22.pdf#page=89){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-16-2022/decreto-16-2022.pdf), e **ainda em revisão**.

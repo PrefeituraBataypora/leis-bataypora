@@ -5,6 +5,13 @@ ementa: "Regulamenta a modalidade de licitação pregão eletrônico, para aquis
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 006.2022-REGULAMENTA PREGÃO ELETRONICO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3025
+    data: 2022-02-03
+    paginas: "págs. 40 a 44"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60458/3025---03-02-22.pdf#page=40"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 6/2022
 
 > Regulamenta a modalidade de licitação pregão eletrônico, para aquisição de bens e contratação de serviços comuns, inclusive os serviços comuns de engenharia, no âmbito do Município de Batayporã, Estado do Mato Grosso do Sul, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3025, de 03/02/2022, págs. 40 a 44](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60458/3025---03-02-22.pdf#page=40){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

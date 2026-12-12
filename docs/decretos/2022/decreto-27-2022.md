@@ -5,6 +5,13 @@ ementa: "Nomeia a Comissão Organizadora da 41ª. Festa do Sereno do município 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 027.2022-NOMEIA COMISSÃO 41A. FESTA DO SERENO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3054
+    data: 2022-03-18
+    paginas: "pág. 127"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62943/3054---18-03-22.pdf#page=127"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 27/2022
 
 > Nomeia a Comissão Organizadora da 41ª. Festa do Sereno do município de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3054, de 18/03/2022, pág. 127](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62943/3054---18-03-22.pdf#page=127){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

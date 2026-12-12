@@ -5,6 +5,13 @@ ementa: "Altera dispositivos do Decreto nº 15, de 24 de fevereiro de 2022, e d�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 030.2022-VIVIANE RESPONDENDO INTERINAMENTE SEC. SAUDE-ALTERA DECRETO 15.2022.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3063
+    data: 2022-03-31
+    paginas: "pág. 171"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/65505/3063---31-03-22.pdf#page=171"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 30/2022
 
 > Altera dispositivos do Decreto nº 15, de 24 de fevereiro de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3063, de 31/03/2022, pág. 171](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/65505/3063---31-03-22.pdf#page=171){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

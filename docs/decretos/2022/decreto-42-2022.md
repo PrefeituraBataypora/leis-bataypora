@@ -11,6 +11,7 @@ publicacao:
     data: 2022-05-30
     paginas: "págs. 70 a 71"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68484/3102---30-05-22.pdf#page=70"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Nomeia membros do Conselho Municipal de Desenvolvimento Rural do município de Batayporã, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3102, de 30/05/2022, págs. 70 a 71.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3102, de 30/05/2022, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68484/3102---30-05-22.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-42-2022/decreto-42-2022.pdf), e **ainda em revisão**.

@@ -5,6 +5,13 @@ ementa: "Revoga o art. 4º do Decreto nº 4, de 27 de janeiro de 2022, e dá out
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 031.2022-GESTANTES-MEDIDAS CORONAVIRUS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3063
+    data: 2022-03-31
+    paginas: "págs. 171 a 172"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/65505/3063---31-03-22.pdf#page=171"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 31/2022
 
 > Revoga o art. 4º do Decreto nº 4, de 27 de janeiro de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3063, de 31/03/2022, págs. 171 a 172](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/65505/3063---31-03-22.pdf#page=171){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

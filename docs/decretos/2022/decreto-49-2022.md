@@ -5,6 +5,13 @@ ementa: "Atualiza e estabelece o novo Plano de Ações do Município de Bataypor
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 049.2022-NOVO PLANO DE AÇÃO-SIAFIC-SISTEMA EXECUÇÃO ORÇAMENTÁRIA (1).doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3120
+    data: 2022-06-27
+    paginas: "págs. 60 a 64"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69501/3120---27-06-22.pdf#page=60"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 49/2022
 
 > Atualiza e estabelece o novo Plano de Ações do Município de Batayporã, Estado de Mato Grosso do Sul, para adequação ao Decreto Federal nº 10.540, de 5 de novembro de 2020, que dispõe sobre a implantação Sistema Único e Integrado de Execução Orçamentária, Administração Financeira e Controle (SIAFIC) e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3120, de 27/06/2022, págs. 60 a 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69501/3120---27-06-22.pdf#page=60){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

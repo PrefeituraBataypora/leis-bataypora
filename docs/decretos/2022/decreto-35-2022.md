@@ -5,6 +5,13 @@ ementa: "Designa os membros da Comissão Permanente de Avaliação de Bens Imóv
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 035.2022-NOMEAÇÃO DESIGNAÇÃO COMISSÃO PERMANENTE DE AVALIAÇÃO BENS IMÓVEIS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3076
+    data: 2022-04-22
+    paginas: "págs. 37 a 38"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66920/3076---22-04-22.pdf#page=37"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 35/2022
 
 > Designa os membros da Comissão Permanente de Avaliação de Bens Imóveis, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3076, de 22/04/2022, págs. 37 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66920/3076---22-04-22.pdf#page=37){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-35-2022/decreto-35-2022.pdf), e **ainda em revisão**.

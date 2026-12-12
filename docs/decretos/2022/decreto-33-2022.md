@@ -11,6 +11,7 @@ publicacao:
     data: 2022-04-07
     paginas: "pág. 16"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66098/3068---07-04-22.pdf#page=16"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Declara “Situação de Emergência” no Município de Batayporã, afetadas por desastre, classificado e codificado como CHUVAS INTENSAS – 1.3.2.1.4, conforme IN/MI 036/2020, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3068, de 07/04/2022, pág. 16.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3068, de 07/04/2022, pág. 16](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/66098/3068---07-04-22.pdf#page=16){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-33-2022/decreto-33-2022.pdf), e **ainda em revisão**.

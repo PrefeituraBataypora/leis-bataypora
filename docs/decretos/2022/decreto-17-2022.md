@@ -11,6 +11,7 @@ publicacao:
     data: 2022-03-17
     paginas: "pág. 117"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62789/3053---17-03-22.pdf#page=117"
   - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 3297
     data: 2023-03-13
@@ -25,7 +26,7 @@ hide:
 
 > Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3053, de 17/03/2022, pág. 117.  
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3053, de 17/03/2022, pág. 117](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62789/3053---17-03-22.pdf#page=117){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3297, de 13/03/2023, pág. 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80827/3297---13-03-2023.pdf#page=58){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"

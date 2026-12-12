@@ -5,6 +5,13 @@ ementa: "Faculta o uso de máscara de proteção individual no âmbito do Munic�
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 039.2022-LIBERA USO DE MÁSCARAS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3083
+    data: 2022-05-03
+    paginas: "pág. 70"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/67385/3083---03-05-22.pdf#page=70"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 39/2022
 
 > Faculta o uso de máscara de proteção individual no âmbito do Município de Batayporã, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3083, de 03/05/2022, pág. 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/67385/3083---03-05-22.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-39-2022/decreto-39-2022.pdf), e **ainda em revisão**.

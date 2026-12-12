@@ -5,6 +5,13 @@ ementa: "Declara inservível o bem móvel que especifica, inscrito no Patrimôni
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 002.2022-DECLARA INSERVIVEIS - BENS MOVEIS - VEÍCULO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3015
+    data: 2022-01-20
+    paginas: "pág. 43"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59313/3015---20-01-22.pdf#page=43"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 2/2022
 
 > Declara inservível o bem móvel que especifica, inscrito no Patrimônio Público do Município de Batayporã-MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3015, de 20/01/2022, pág. 43](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59313/3015---20-01-22.pdf#page=43){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

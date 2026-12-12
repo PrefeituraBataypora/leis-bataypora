@@ -5,6 +5,13 @@ ementa: "Institui a Comissão Municipal de Acompanhamento de Regularização Fun
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 041.2022-INSTITUIÇÃO COMISSÃO COMARF-REVOGA DECRETO 116.2021.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3102
+    data: 2022-05-30
+    paginas: "págs. 71 a 72"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68484/3102---30-05-22.pdf#page=71"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 41/2022
 
 > Institui a Comissão Municipal de Acompanhamento de Regularização Fundiária – COMARF, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3102, de 30/05/2022, págs. 71 a 72](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68484/3102---30-05-22.pdf#page=71){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

@@ -5,6 +5,13 @@ ementa: "Institui a Comissão Permanente de Processo Administrativo Disciplinar 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 001.2022-COMISSÃO DE SINDICANCIA E PROCESSO DISCIPLINAR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3009
+    data: 2022-01-12
+    paginas: "pág. 18"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59105/3009---12-01-22.pdf#page=18"
 hide:
   - toc
 ---
@@ -13,8 +20,10 @@ hide:
 
 > Institui a Comissão Permanente de Processo Administrativo Disciplinar e Sindicância no âmbito do Poder Executivo Municipal, designa membros para sua composição, e dá outras providências.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3009, de 12/01/2022, pág. 18](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59105/3009---12-01-22.pdf#page=18){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 36/2022"
     O [Decreto nº 36/2022](decreto-36-2022.md) alterou substitui membro suplente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância (Leticia Giovanni Silva por Douglas Leite Pereira).
