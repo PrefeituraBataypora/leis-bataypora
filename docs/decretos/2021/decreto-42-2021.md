@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 2832, de 23/04/2021, pág. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47960/2832---23-04-21.pdf#page=42){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (22/04/2021)"
     Retificou a publicação de 24/03/2021 no Diário Oficial da ASSOMASUL (Edição nº 2812, pág. 66): onde se lia "Decreto nº 42, de 22 de março de 2020.", leia-se "Decreto nº 42, de 22 de março de 2021.".

@@ -30,7 +30,7 @@ hide:
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 2858, de 31/05/2021, pág. 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/49367/2858---31-05-21.pdf#page=60){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-69-2021/decreto-69-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (28/05/2021)"
     Retificou o art. 1º, inciso VI, na publicação do Diário Oficial da ASSOMASUL nº 2847, de 14/05/2021 (págs. 39 e 40): onde se lia "Daiane Alves dos Santos", leia-se "Dayane Alves dos Santos".

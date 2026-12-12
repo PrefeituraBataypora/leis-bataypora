@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2797, de 03/03/2021, págs. 50 a 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43582/2797---03-03-21.pdf#page=50){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2021/decreto-36-2021.pdf){ .md-button download="decreto-36-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-36-2021.docx){ .md-button download="decreto-36-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-36-2021.txt){ .md-button download="decreto-36-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-36-2021.md.txt){ .md-button download="decreto-36-2021.md" }
 

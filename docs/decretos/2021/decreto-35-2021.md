@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2805, de 15/03/2021, págs. 184 a 185](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/44364/2805---15-03-21.pdf#page=184){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
     Republicou o Decreto nº 35, de 1º de março de 2021, constando Fábio Vinicius Santana de Mello como suplente da Secretaria Municipal de Administração Finanças e Planejamento no lugar de Aberilza Correa da Silva (que constava no extrato original). Data da republicação não informada no arquivo extra-republicação.md.

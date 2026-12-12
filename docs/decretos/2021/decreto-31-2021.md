@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2791, de 23/02/2021, pág. 118](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43164/2791---23-02-21.pdf#page=118){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
     Republicação integral do decreto (sem data informada no arquivo extra-republicação.md), corrigindo na tabela do art. 2º a suplente de Reinaldo Antonio Mariscal (segmento Usuário) de Adriana Alves Peargentile Costa (constante no extrato original) para Giseli Aparecida Bernardes Bassi, conforme substituição já prevista no art. 1º.

@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2786, de 12/02/2021, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42800/2786---12-02-21.pdf#page=92){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação (12/02/2021)"
     Republicação por incorreção no Diário Oficial nº 2786 de 12/02/2021, corrigindo o art. 1º (de "dias 15 e 17 de fevereiro de 2021" para "dias 15 a 17 de fevereiro de 2021") e o art. 2º (retirando a menção à Secretaria Municipal de Saúde).

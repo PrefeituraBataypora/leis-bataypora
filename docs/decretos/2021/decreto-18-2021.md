@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2772, de 25/01/2021, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41406/2772---25-01-21.pdf#page=59){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 1/2022](../2022/decreto-1-2022.md).

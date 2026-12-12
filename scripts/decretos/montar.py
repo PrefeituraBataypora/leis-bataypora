@@ -23,7 +23,7 @@ DOCS = RAIZ / "docs"
 DEC = DOCS / "decretos"
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ANO
 TRAB = FONTES / "trabalho"
-ANOS_AVISO_DIARIO = {"2023", "2024", "2025", "2026"}  # anos em que todo decreto leva o aviso curto, mesmo os transcritos do arquivo da prefeitura
+ANOS_AVISO_DIARIO = {"2021", "2023", "2024", "2025", "2026"}  # anos em que todo decreto leva o aviso curto, mesmo os transcritos do arquivo da prefeitura
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
 
@@ -172,9 +172,6 @@ def pagina(n, r):
     aviso = f'!!! warning "Texto em revisão"\n    ' + (
         "Este texto não substitui o publicado no Diário Oficial da Assomasul." if r.get("_diario") or ANO in ANOS_AVISO_DIARIO
         else f"{fonte} e **ainda em revisão**.")
-    if "[omitido]" in r["corpo"]:
-        aviso += (" Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é "
-                  "publicada.")
     def titulo(a):
         tipo = a["tipo"][:1].upper() + a["tipo"][1:]
         return f"{tipo} ({br(a['data'])})" if re.match(r"\d{4}-\d\d-\d\d$", a["data"]) else tipo

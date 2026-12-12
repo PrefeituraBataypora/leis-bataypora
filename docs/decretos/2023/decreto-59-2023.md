@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3414, de 29/08/2023, págs. 36 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=36){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Este texto não substitui o publicado no Diário Oficial da Assomasul. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2023/decreto-59-2023.pdf){ .md-button download="decreto-59-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-59-2023.docx){ .md-button download="decreto-59-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-59-2023.txt){ .md-button download="decreto-59-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-59-2023.md.txt){ .md-button download="decreto-59-2023.md" }
 

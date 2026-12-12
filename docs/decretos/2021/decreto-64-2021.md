@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2832, de 23/04/2021, págs. 43 a 44](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47960/2832---23-04-21.pdf#page=43){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-64-2021/decreto-64-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (10/05/2021)"
     Retificou a Portaria nº 840, de 04 de maio de 2021, da Secretaria Nacional de Proteção e Defesa Civil (DOU de 06/05/2021, seção 1, pág. 11), referente ao município de Batayporã/MS: nas colunas "Decreto" e "Data" da tabela, onde se lia "10" e "06/01/2021", leia-se "64" e "22/04/2021" (Processo 59051.011462/2021-32).

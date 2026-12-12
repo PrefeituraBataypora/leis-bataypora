@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2859, de 01/06/2021, pág. 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/49427/2859---01-06-21.pdf#page=31){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação por incorreção"
     Republicou por incorreção o decreto, corrigindo o período do mandato dos membros do CMDCA no segundo considerando e no art. 1º de 11/05/2021 a 15/04/2021 (como constava no extrato original) para 11/05/2021 a 15/04/2023.

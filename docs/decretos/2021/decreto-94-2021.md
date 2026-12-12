@@ -30,7 +30,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, págs. 28 a 29](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=28){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 98/2021"
     O [Decreto nº 98/2021](decreto-98-2021.md) alterou o art. 1º.

@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2777, de 01/02/2021, págs. 35 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42163/2777---01-02-21.pdf#page=35){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-21-2021/decreto-21-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 38/2021"
     O [Decreto nº 38/2021](decreto-38-2021.md) alterou o horário do toque de recolher, pelo período de 14 dias (art. 1º).

@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2858, de 31/05/2021, pág. 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/49367/2858---31-05-21.pdf#page=52){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 96/2021"
     O [Decreto nº 96/2021](decreto-96-2021.md) alterou membros do Conselho Municipal de Saúde.

@@ -30,7 +30,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2814, de 26/03/2021, pág. 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46418/2814---26-03-21.pdf#page=49){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-46-2021/decreto-46-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
     Republicação do Decreto nº 46, de 24 de março de 2021 (sem data própria de publicação informada no arquivo), restabelecendo no art. 1º a redação original ("a partir de 26 de março de 2021" e "com atendimento ao público será das 07h00 às 11h00"), em substituição ao extrato anterior que trazia "a partir de 29 de março de 2021" e omitia o horário de atendimento ao público.

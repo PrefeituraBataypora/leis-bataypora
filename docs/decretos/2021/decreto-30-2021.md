@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2789, de 19/02/2021, pág. 196](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43088/2789---19-02-21.pdf#page=196){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-30-2021/decreto-30-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2021/decreto-30-2021.pdf){ .md-button download="decreto-30-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-30-2021.docx){ .md-button download="decreto-30-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-30-2021.txt){ .md-button download="decreto-30-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-30-2021.md.txt){ .md-button download="decreto-30-2021.md" }
 

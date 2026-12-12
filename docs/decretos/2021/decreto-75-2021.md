@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2858, de 31/05/2021, pág. 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/49367/2858---31-05-21.pdf#page=52){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2021/decreto-75-2021.pdf){ .md-button download="decreto-75-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-75-2021.docx){ .md-button download="decreto-75-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-75-2021.txt){ .md-button download="decreto-75-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-75-2021.md.txt){ .md-button download="decreto-75-2021.md" }
 

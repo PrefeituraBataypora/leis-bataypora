@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2772, de 25/01/2021, pág. 56](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41406/2772---25-01-21.pdf#page=56){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 43/2021"
     O [Decreto nº 43/2021](decreto-43-2021.md) alterou a composição da COMPDEC (substitui membro Coordenador).

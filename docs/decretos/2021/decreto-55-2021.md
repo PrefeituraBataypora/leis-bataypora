@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2820, de 06/04/2021, pág. 80](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47219/2820---06-04-21.pdf#page=80){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-55-2021/decreto-55-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 77/2021"
     O [Decreto nº 77/2021](decreto-77-2021.md) alterou temporariamente o horário do toque de recolher (de 29/05/2021 a 06/06/2021).

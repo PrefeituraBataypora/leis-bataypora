@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2895, de 23/07/2021, págs. 45 a 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51523/2895---23-07-21.pdf#page=45){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 Baixar: [PDF](../../baixar/decretos/2021/decreto-95-2021.pdf){ .md-button download="decreto-95-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-95-2021.docx){ .md-button download="decreto-95-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-95-2021.txt){ .md-button download="decreto-95-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-95-2021.md.txt){ .md-button download="decreto-95-2021.md" }
 

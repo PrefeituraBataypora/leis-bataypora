@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2828, de 16/04/2021, pág. 27](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47758/2828---16-04-21.pdf#page=27){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 65/2021](decreto-65-2021.md).

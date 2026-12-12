@@ -23,7 +23,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2805, de 15/03/2021, págs. 182 a 183](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/44364/2805---15-03-21.pdf#page=182){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
-    Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-38-2021/decreto-38-2021.pdf), e **ainda em revisão**.
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 40/2021"
     O [Decreto nº 40/2021](decreto-40-2021.md) alterou o art. 2º.
