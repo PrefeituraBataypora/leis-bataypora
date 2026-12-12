@@ -70,8 +70,8 @@ def ancoras(corpo):
 
 
 DATA = r"(?:\s*/\s*(\d{4}|\d{2})\b|,?\s*de\s*\d{1,2}º?\s*de\s*[a-zç]+\s*de\s*(\d{4}))"
-LEI = re.compile(r"(?<!\[)(Lei(?: Ordinária)?(?: Municipal)?\s*n?[º°o]?\.?\s*(\d{1,2}\.?\d{3}|\d{1,4})" + DATA + ")", re.I)
-LC = re.compile(r"(?<!\[)(Lei Complementar(?: Municipal)?\s*n?[º°o]?\.?\s*(\d{1,3})" + DATA + ")", re.I)
+LEI = re.compile(r"(?<!\[)(Lei(?: Ordinária)?(?: Municipal)?\s*n?\.?[º°o]?\.?\s*(\d{1,2}\.?\d{3}|\d{1,4})" + DATA + ")", re.I)
+LC = re.compile(r"(?<!\[)(Lei Complementar(?: Municipal)?\s*n?\.?[º°o]?\.?\s*(\d{1,3})" + DATA + ")", re.I)
 ORGANICA = re.compile(r"(?<!\[)(Lei Orgânica(?: Municipal| do Município(?: de Batayporã(?:-MS)?)?)?)(?![^\[]*\])")
 # leis complementares: as páginas ficam em várias seções (codigo-tributario/lc-001-1991.md, estatuto-servidores/...)
 LCS = {(int(p.stem.split("-")[1]), int(p.stem.split("-")[2])): p.relative_to(DOCS).as_posix()
@@ -81,7 +81,7 @@ LCS = {(int(p.stem.split("-")[1]), int(p.stem.split("-")[2])): p.relative_to(DOC
 def ano4(a):
     a = int(a)
     return a if a > 999 else (1900 + a if a >= 50 else 2000 + a)
-DECRETO = re.compile(r"(?<!\[)(Decreto(?: Municipal)?\s*n[º°o]?\.?\s*(\d{1,3})"
+DECRETO = re.compile(r"(?<!\[)(Decreto(?: Municipal)?\s*n\.?[º°o]?\.?\s*(\d{1,3})"
                      r"(?:\s*[/.]\s*(\d{4})|,?\s*de\s*\d{1,2}º?\s*de\s*[a-zç]+\s*de\s*(\d{4})))", re.I)
 
 

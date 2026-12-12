@@ -5,6 +5,13 @@ ementa: "Substitui membros da Junta Administrativa de Recursos de Infrações -J
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 099.2021-SUBSTITUIÇÃO MEMBROS JARI.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2907
+    data: 2021-08-10
+    paginas: "pág. 29"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52496/2907---10-08-21.pdf#page=29"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 99/2021
 
 > Substitui membros da Junta Administrativa de Recursos de Infrações -JARI e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2907, de 10/08/2021, pág. 29](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52496/2907---10-08-21.pdf#page=29){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**. Os números de documentos pessoais (CPF e RG) foram omitidos; por isso a cópia assinada não é publicada.

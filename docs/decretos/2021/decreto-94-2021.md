@@ -12,6 +12,12 @@ publicacao:
     paginas: "págs. 43 a 45"
     tipo: "publicação"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51523/2895---23-07-21.pdf#page=43"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2902
+    data: 2021-08-03
+    paginas: "págs. 28 a 29"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=28"
 hide:
   - toc
 ---
@@ -20,7 +26,8 @@ hide:
 
 > Dispõe sobre medidas restritivas voltadas ao enfrentamento e prevenção para evitar a proliferação do Coronavírus (SARS-CoV-2), e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2895, de 23/07/2021, págs. 43 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51523/2895---23-07-21.pdf#page=43){ target="_blank" rel="noopener" }.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2895, de 23/07/2021, págs. 43 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51523/2895---23-07-21.pdf#page=43){ target="_blank" rel="noopener" }.  
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, págs. 28 a 29](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=28){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

@@ -31,7 +31,8 @@ CAMPOS = [("ENTIDADE", r"ENTIDADE"), ("Credor", r"Credor:|CREDOR"), ("Contrato",
 
 def ano_ed(edicao):
     """Ano da edição pelo nome ("3759-16-01-2025" -> "2025"): um decreto de 2024 pode sair numa edição de 2025."""
-    return re.search(r"\d\d-\d\d-(\d{4})", edicao).group(1)
+    a = re.match(r"\d+-\d\d-\d\d-(\d{4}|\d\d)\b", edicao).group(1)  # "2956-22-10-21": as edições de 2021 têm ano com 2 dígitos
+    return a if len(a) == 4 else "20" + a
 
 
 

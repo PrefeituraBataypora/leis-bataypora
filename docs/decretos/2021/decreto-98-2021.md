@@ -5,6 +5,13 @@ ementa: "Altera dispositivos do Decreto nº 94, de 20 de julho de 2021, e dá ou
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 098.2021-MEDIDAS CORONAVIRUS - A PARTIR DE 30.07.2021.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2902
+    data: 2021-08-03
+    paginas: "págs. 27 a 28"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=27"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 98/2021
 
 > Altera dispositivos do Decreto nº 94, de 20 de julho de 2021, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, págs. 27 a 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=27){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-98-2021/decreto-98-2021.pdf), e **ainda em revisão**.

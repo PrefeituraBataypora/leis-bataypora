@@ -11,6 +11,7 @@ publicacao:
     data: 2021-08-03
     paginas: "pág. 27"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=27"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Integra na zona urbana do município de Batayporã a área que especifica, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 2902, de 03/08/2021, pág. 27.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, pág. 27](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=27){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-97-2021/decreto-97-2021.pdf), e **ainda em revisão**.
