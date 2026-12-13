@@ -85,7 +85,7 @@ Batayporã – MS, 19 de janeiro de 2024.
 
 Maynara Martins Wruck  
 Secretária Municipal de Assistência Social  
-Portaria n° 164, de 11 de junho de 2021.
+[Portaria n° 164, de 11 de junho de 2021](../../portarias/2021/portaria-164-2021.md).
 { .centro }
 
 **ANEXO II**
@@ -106,5 +106,5 @@ Batayporã – MS, 19 de janeiro de 2024.
 
 Maynara Martins Wruck  
 Secretária Municipal de Assistência Social  
-Portaria nº 164, de 11 de junho de 2021.
+[Portaria nº 164, de 11 de junho de 2021](../../portarias/2021/portaria-164-2021.md).
 { .centro }

@@ -141,6 +141,7 @@ def linhas_md(pubs):
     for x in pubs:
         tipo = x["tipo"].strip().lower()
         rot = "Publicação" if tipo in ("publicação", "comprovante", "") else tipo[:1].upper() + tipo[1:]
+        rot = re.sub(r"\banexo ([ivx]+)\b", lambda m: "Anexo " + m[1].upper(), rot)
         pg = paginas(x)
         if x["edicao"] > 0:
             texto = f"nº {x['edicao']}, de {br(x['data'])}" + (f", {pg}" if pg else "")

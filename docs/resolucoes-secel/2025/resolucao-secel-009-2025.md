@@ -634,7 +634,7 @@ III - diminuir o índice de evasão e repetência.
 
 **Art. 103.** A apuração do rendimento escolar, no ensino fundamental, é calculada por meio da média aritmética dos resultados bimestrais, de acordo com a seguinte fórmula:
 
-I - MA 1° MB + 2° MB + 3° MB + 4° MB ≥ 6,0  
+I - MA (1° MB + 2° MB + 3° MB + 4° MB) ÷ 4 ≥ 6,0  
 II - MA = Média Anual por componente curricular.  
 III - MB = Média Bimestral por componente curricular.
 
@@ -668,7 +668,7 @@ III - decimais 0,8 e 0,9 - arredondar para o número inteiro imediatamente super
 
 **Art. 111.** O cálculo da média após exame final é efetuado de acordo com a seguinte fórmula:
 
-I - MF = MA x 3 + EF x 2 ≥5,0  
+I - MF = (MA x 3 + EF x 2) ÷ 5 ≥5,0  
 II - MF Média Final,  
 III - MA=Média Anual por componente curricular  
 IV - EF= Nota do Exame Final por componente curricular.

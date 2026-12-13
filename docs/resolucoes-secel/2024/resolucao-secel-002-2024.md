@@ -634,7 +634,7 @@ III- diminuir o índice de evasão e repetência.
 
 **Art. 103.** A apuração do rendimento escolar, no ensino fundamental, é calculada por meio da média aritmética dos resultados bimestrais, de acordo com a seguinte fórmula:
 
-I – MA 1° MB + 2° MB + 3° MB + 4° MB ≥ 6,0  
+I – MA (1° MB + 2° MB + 3° MB + 4° MB) ÷ 4 ≥ 6,0  
 II – MA = Média Anual por componente curricular.  
 III – MB = Média Bimestral por componente curricular.
 
@@ -668,7 +668,7 @@ III - decimais 0,8 e 0,9 – arredondar para o número inteiro imediatamente sup
 
 **Art. 111.** O cálculo da média após exame final é efetuado de acordo com a seguinte fórmula:
 
-I - MF = MA x 3 + EF x 2 ≥5,0  
+I - MF = (MA x 3 + EF x 2) ÷ 5 ≥5,0  
 II - MF Média Final,  
 III - MA=Média Anual por componente curricular  
 IV - EF= Nota do Exame Final por componente curricular.
@@ -781,7 +781,7 @@ III- disponibilizar ambientes colaborativos de aprendizagem.
 
 **Art. 134.** Os casos omissos serão resolvidos pela Secretária Municipal de Educação, Cultura, Esporte e Lazer.
 
-**Art. 135.** Esta Resolução entra em vigor a partir do dia 01 de fevereiro de 2024, revogando a Resolução/SECEL nº 009/2022 de 09 de junho de 2022.
+**Art. 135.** Esta Resolução entra em vigor a partir do dia 01 de fevereiro de 2024, revogando a [Resolução/SECEL nº 009/2022](../2022/resolucao-secel-009-2022.md) de 09 de junho de 2022.
 
 Batayporã-MS, 02 de fevereiro de 2024.
 
@@ -789,7 +789,7 @@ Fernanda Scarlat Martins
 Secretária Municipal de Educação, Cultura, Esporte e Lazer
 { .centro }
 
-Portaria nº.2 de 04 de janeiro de 2021.
+[Portaria nº.2 de 04 de janeiro de 2021](../../portarias/2021/portaria-2-2021.md).
 { .centro }
 
 **MATRIZ CURRICULAR – ENSINO FUNDAMENTAL**  
@@ -823,5 +823,5 @@ Aprovada pela Resolução/SECEL nº 002 de 02 fevereiro de 2024
 
 Fernanda Scarlat Martins  
 Secretaria Municipal de Educação, Cultura, Esporte e Lazer.  
-Portaria nº.2 de 04 de janeiro de 2021
+[Portaria nº.2 de 04 de janeiro de 2021](../../portarias/2021/portaria-2-2021.md)
 { .centro }

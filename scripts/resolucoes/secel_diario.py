@@ -30,6 +30,28 @@ SEC = DOCS / SECAO["dir"]
 TEXTO = Path.home() / "Documents/leis-bataypora-fontes/diario"
 AVISO = "Este texto não substitui o publicado no Diário Oficial da Assomasul."
 
+# médias dos arts. 103 e 111 do regime escolar (003/2022, 009/2022, 002/2024 e 009/2025): no Diário são frações, e a
+# extração perde a linha do divisor
+FORMULAS = [("1° MB + 2° MB + 3° MB + 4° MB ≥ 6,0", "(1° MB + 2° MB + 3° MB + 4° MB) ÷ 4 ≥ 6,0"),
+            ("MF = MA x 3 + EF x 2 ≥5,0", "MF = (MA x 3 + EF x 2) ÷ 5 ≥5,0")]
+# capítulos da Educação Especial (006/2022 e 011/2025): o título em duas linhas
+CAPITULOS_AEE = [
+    ("CAPÍTULO III DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE RECURSO MULTIFUNCIONAL**",
+     "**CAPÍTULO III**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA DE RECURSO "
+     "MULTIFUNCIONAL**"),
+    ("CAPÍTULO IV DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE APOIO PEDAGÓGICO "
+     "INTERDISCIPLINAR**", "**CAPÍTULO IV**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA "
+     "DE APOIO PEDAGÓGICO INTERDISCIPLINAR**"),
+    ("CAPÍTULO V DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM\n",
+     "**CAPÍTULO V**  \n**DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM**\n"
+     "{ .centro }\n"),
+    ("Assistente Social.  \nDISPOSIÇÕES GERAIS\n",
+     "Assistente Social.\n\n**DISPOSIÇÕES GERAIS**\n{ .centro }\n")]
+# listas com letras que a extração junta numa linha só, nas resoluções 003/2022 e 009/2022
+REGIME_2022 = FORMULAS + [("natureza: a. Ciências", "natureza:  \na. Ciências"),
+                          ("Ensino Fundamental a. 1°", "Ensino Fundamental  \na. 1°")] + [
+    (f" {a}. {n} (", f"  \n{a}. {n} (") for a, n in (("b", "2°"), ("c", "3°"), ("d", "4°"), ("e", "5º"))]
+
 # número: [(edição, começo da linha do título, tipo da publicação)], da mais antiga para a mais nova; o texto é o da
 # última. "nota": aviso sobre a publicação.
 RES = {
@@ -63,6 +85,113 @@ RES = {
     ("016", "2026"): {"pubs": [("4200-16-10-2026", "Resolução SECEL nº. 016-2026", "publicação")]},
     ("017", "2026"): {"pubs": [("4217-11-11-2026", "Resolução/SECEL Nº 017", "publicação")]},
     ("018", "2026"): {"pubs": [("4222-18-11-2026", "RESOLUÇÃO SECEL Nº 018/2026", "publicação")]},
+    # 2021 (não foram encontradas as de nº 003 e 012)
+    ("001", "2021"): {"pubs": [("2766-15-01-21", "Resolução SECEL nº. 001-2021", "publicação")]},
+    ("002", "2021"): {"pubs": [("2769-20-01-21", "Resolução/SECEL n° 002/2021", "publicação")],
+                      "fim_manual": "resolucoes-secel/2021/resolucao-secel-002-2021-anexo.md",
+                      "nota": "A matriz curricular saiu primeiro sozinha, no Diário nº 2768, de 19/01/2021, pág. 47, e de "
+                              "novo com a resolução, na pág. 46 do Diário nº 2769; nas duas ela cita a data de 11 de "
+                              "janeiro de 2021. No art. 120, o "
+                              "Diário traz “30 (trinta e dois)” nas letras b, c e d, e o texto pula do art. 129 para o art. "
+                              "131. Revogada pela [Resolução SECEL "
+                              "nº 003/2022](../2022/resolucao-secel-003-2022.md).",
+                      "trocas": FORMULAS + [("natureza: a. Ciências", "natureza:  \na. Ciências")]},
+    ("004", "2021"): {"pubs": [("2773-26-01-21", "Resolução SECEL nº. 004/2021", "publicação")],
+                      "ementa": "Dispõe sobre: alterações nas lotações das servidoras públicas municipais efetivas, ocupantes de "
+                                "cargos de: Secretárias de Escola, na Rede Municipal de Ensino.",
+                      "nota": "Revogada pela [Resolução SECEL nº 006/2021](resolucao-secel-006-2021.md)."},
+    ("005", "2021"): {"pubs": [("2773-26-01-21", "Resolução Secel nº. 005-2021", "publicação")],
+                      "nota": "Revogada pela [Resolução SECEL nº 006/2021](resolucao-secel-006-2021.md)."},
+    ("006", "2021"): {"pubs": [("2774-27-01-21", "Resolução SECEL nº. 006-2021", "publicação")],
+                      "ementa": "Dispõe sobre a revogação das resoluções nºs. 004/2021, de 22 de janeiro de 2021 e 005/2021, "
+                                "de 25 de janeiro de 2021.",
+                      "trocas": [("as resoluções de nºs: 004/2021, de 22 de janeiro de 2021 e 05/2021, de 25 de janeiro de 2021",
+                                  "as resoluções de nºs: [004/2021, de 22 de janeiro de 2021](resolucao-secel-004-2021.md) e "
+                                  "[05/2021, de 25 de janeiro de 2021](resolucao-secel-005-2021.md)")]},
+    ("007", "2021"): {"pubs": [("2796-02-03-21", "Resolução SECEL nº. 007/2021", "publicação")],
+                      "ementa": "Dispõe sobre: alterações nas lotações das servidoras públicas municipais efetivas, ocupantes de "
+                                "cargos de: Secretárias de Escola, na Rede Municipal de Ensino."},
+    ("008", "2021"): {"pubs": [("2796-02-03-21", "Resolução Secel nº. 008-2021", "publicação")]},
+    ("009", "2021"): {"pubs": [("2814-26-03-21", "Resolução SECEL nº. 009/2021", "publicação")],
+                      "trocas": [("publicação, Batayporã-MS", "publicação,\n\nBatayporã-MS")]},
+    ("010", "2021"): {"pubs": [("2816-30-03-21", "Resolução SECEL nº. 010/2021", "publicação")]},
+    ("011", "2021"): {"pubs": [("2894-22-07-21", "Resolução SECEL nº. 011/2021", "publicação")]},
+    ("013", "2021"): {"pubs": [("2947-07-10-21", "Resolução SECEL nº. 013/2021", "publicação")]},
+    # 2022
+    ("001", "2022"): {"pubs": [("3008-11-01-22", "Resolução SECEL nº 001 /2022", "publicação")],
+                      "ementa": "Dispõe sobre o Calendário Escolar nas escolas da Rede Municipal de Ensino, para o ano de "
+                                "2022, e dá outras providências.",
+                      "nota": "O calendário citado no texto não saiu com esta publicação: está na [Resolução SECEL nº "
+                              "004/2022](resolucao-secel-004-2022.md) (ensino regular) e na [Resolução SECEL nº 005/2022]"
+                              "(resolucao-secel-005-2022.md) (EJA).",
+                      "trocas": [("2022. Dispõe sobre o Calendário Escolar nas escolas da.**\n{ .centro }\n\nRede",
+                                  "2022.**\n{ .centro }\n\nDispõe sobre o Calendário Escolar nas escolas da Rede")]},
+    ("002", "2022"): {"pubs": [("3013-18-01-22", "Resolução SECEL nº 002/2022", "publicação")],
+                      "trocas": [("Batayporã: Vanderley", "Batayporã:  \nVanderley")]},
+    ("003", "2022"): {"pubs": [("3024-02-02-22", "Resolução/SECEL n° 003/2022", "publicação")],
+                      "trocas": REGIME_2022 + [("SECEL n° 002/2021, 15 de janeiro de 2021",
+                          "[SECEL n° 002/2021, 15 de janeiro de 2021](../2021/resolucao-secel-002-2021.md)")],
+                      "nota": "A matriz curricular (Anexo I) citada no texto não saiu com esta publicação, e o Diário pula do "
+                              "art. 129 para o art. 131."},
+    # o calendário vem no meio do texto, antes do último artigo
+    ("004", "2022"): {"manual": "resolucoes-secel/2022/resolucao-secel-004-2022.md", "arq": "3031-11-02-22",
+                      "paginas": (56, 58), "data": "2022-02-10", "titulo": "Resolução SECEL nº 004/2022",
+                      "ementa": "Dispõe sobre a republicação do Calendário Escolar nas escolas da Rede Municipal de "
+                                "Ensino, para o ano de 2022, com as suas alterações e dá outras providências."},
+    ("005", "2022"): {"pubs": [("3035-17-02-22", "Resolução SECEL nº 005/2022", "publicação")],
+                      "anexos_graficos": "O Anexo I (Calendário Escolar E.J.A. 2022) é um quadro de calendário e não foi "
+                                         "transcrito."},
+    ("006", "2022"): {"pubs": [("3055-21-03-22", "Resolução/SECEL n° 006/2022", "publicação"),
+                               ("3057-23-03-22", "Resolução/SECEL n° 006/2022", "nova publicação")],
+                      "nota": "O texto é o da nova publicação no Diário nº 3057, de 23/03/2022, que incluiu o parágrafo "
+                              "único do art. 18 (professor de apoio em tempo integral) e o do art. 22 (designação do "
+                              "profissional da sala de apoio) e tirou do art. 22 a exigência de um ano de experiência em "
+                              "Educação Especial.",
+                      "trocas": CAPITULOS_AEE},
+    ("007", "2022"): {"pubs": [("3078-26-04-22", "Resolução SECEL nº 007/2022", "publicação")]},
+    ("008", "2022"): {"pubs": [("3094-18-05-22", "Resolução SECEL nº. 008/2022", "publicação")]},
+    ("009", "2022"): {"pubs": [("3111-10-06-22", "Resolução/SECEL n° 009/2022", "publicação")],
+                      "anexo_manual": ("MATRIZ CURRICULAR – ENSINO FUNDAMENTAL",
+                                       "resolucoes-secel/2022/resolucao-secel-009-2022-anexo.md"),
+                      "trocas": REGIME_2022, "nota": "O Diário pula do art. 129 para o art. 131."},
+    ("010", "2022"): {"pubs": [("3139-22-07-22", "Resolução SECEL n° 010/2022", "publicação")]},
+    ("011", "2022"): {"manual": "resolucoes-secel/2022/resolucao-secel-011-2022.md", "arq": "3152-10-08-22",
+                      "paginas": (74, 79), "data": "2022-08-05", "titulo": "Resolução SECEL nº 011/2022",
+                      "ementa": "Institui e aprova o Regimento Interno da Câmara de Vereadores Mirim.",
+                      "nota": "Republicada por incorreção, com mudanças no regimento, pela [Resolução SECEL nº 003/2023]"
+                              "(../2023/resolucao-secel-003-2023.md). O Diário pula do art. 9º para o art. 13."},
+    ("012", "2022"): {"pubs": [("3152-10-08-22", "Resolução SECEL nº 012/2022", "publicação")],
+                      "trocas": [("DURANTE A EXECUÇAO**\n{ .centro }\n\n**DO", "DURANTE A EXECUÇAO DO"),
+                                 ("ao Art.\n\n14 da", "ao Art. 14 da")]},
+    ("013", "2022"): {"pubs": [("3175-13-09-22", "Resolução SECEL nº 013/2022", "publicação")],
+                      "trocas": [("Batayporã: Maurício", "Batayporã:  \nMaurício")]},
+    ("001", "2023"): {"pubs": [("3271-01-02-2023", "Resolução SECEL nº 001/2023, 01 de fevereiro", "publicação"),
+                               ("3273-03-02-2023", "REPUBLICAÇAO DO ANEXO II DA RESOLUÇÃO SECEL Nº 001/2023",
+                                "republicação do Anexo II"),
+                               ("3282-16-02-2023", "Resolução SECEL nº 001/2023, 01 de fevereiro", "nova publicação"),
+                               ("3293-07-03-2023", "ANEXO II DA RESOLUÇÃO SECEL Nº 001/2023",
+                                "nova publicação do Anexo II"),
+                               ("3293-07-03-2023", "ANEXO I DA RESOLUÇÃO SECEL Nº 001/2023",
+                                "nova publicação do Anexo I")],
+                      "texto": 2, "fim_manual": "resolucoes-secel/2023/resolucao-secel-001-2023-anexos.md",
+                      "nota": "O texto é o da nova publicação no Diário nº 3282, de 16/02/2023, que mudou dois artigos: "
+                              "o art. 6º passou a contar como dia letivo também a atividade pedagógica complementar, e "
+                              "a entrada em vigor (art. 21) passou de 1º de fevereiro para 15 de janeiro de 2023.",
+                      "trocas": [("Resolução/SECEL nº 001/2022", "[Resolução/SECEL nº 001/2022]"
+                                  "(../2022/resolucao-secel-001-2022.md)")]},
+    ("002", "2023"): {"pubs": [("3327-26-04-2023", "Resolução SECEL nº 002/2023", "publicação")]},
+    # regimento transcrito à mão: no Diário, os incisos saíram com números fora de ordem
+    ("003", "2023"): {"manual": "resolucoes-secel/2023/resolucao-secel-003-2023.md", "arq": "3385-19-07-2023",
+                      "paginas": (54, 58), "data": "2023-07-17", "tipo": "republicação",
+                      "titulo": "Resolução SECEL nº 003/2023",
+                      "ementa": "Republica por incorreção a Resolução nº 011/2022, de 05 de agosto de 2022, que instituiu "
+                                "e aprovou o Regimento Interno da Câmara de Vereadores Mirim de Batayporã/MS.",
+                      "nota": "Republica a [Resolução SECEL nº 011/2022](../2022/resolucao-secel-011-2022.md). "
+                              "No Diário Oficial, vários incisos e alíneas saíram com números fora de ordem (“1.”, “9.”, "
+                              "“1.”) no lugar dos algarismos romanos e das letras, e o texto passa do art. 9º para o "
+                              "art. 11 e do art. 31 para o art. 33. A transcrição mantém a numeração publicada."},
+    ("004", "2023"): {"pubs": [("3434-27-09-2023", "Resolução Secel nº. 004-2023", "publicação")],
+                      "trocas": [("em contrário.  \nBatayporã", "em contrário.\n\nBatayporã")]},
     ("001", "2024"): {"pubs": [("3502-09-01-2024", "Resolução SECEL nº 001/2024", "publicação"),
                                ("3522-06-02-2024", "Republica por incorreção a Resolução SECEL nº 001/2024", "republicação"),
                                ("3530-19-02-2024", "Republica por incorreção a Resolução SECEL nº 001/2024", "republicação")],
@@ -85,7 +214,9 @@ RES = {
     ("002", "2024"): {"pubs": [("3546-13-03-2024", "Resolução/SECEL n° 002/2022", "publicação")],
                       "anexo_manual": ("MATRIZ CURRICULAR – ENSINO FUNDAMENTAL",
                                        "resolucoes-secel/2024/resolucao-secel-002-2024-anexo.md"),
-                      "nota": "No Diário Oficial, o número saiu como 002/2022, com a data de 02 de fevereiro de 2024."},
+                      "nota": "No Diário Oficial, o número saiu como 002/2022, com a data de 02 de fevereiro de 2024.",
+                      "trocas": FORMULAS + [("Resolução/SECEL nº 009/2022", "[Resolução/SECEL nº 009/2022]"
+                                             "(../2022/resolucao-secel-009-2022.md)")]},
     ("003", "2024"): {"pubs": [("3577-26-04-2024", "Resolução SECEL nº 003/2024", "publicação")]},
     # a nova redação do art. 3º da 001/2024 vai em citação, como nas leis que alteram outras
     ("004", "2024"): {"pubs": [("3589-15-05-2024", "Resolução SECEL nº 004/2024", "publicação")],
@@ -137,22 +268,12 @@ RES = {
                       "data": "2025-11-07"},  # "07 novembro de 2025", sem o "de"
     ("009", "2025"): {"pubs": [("3994-19-12-2025", "Resolução/SECEL n° 009/2025", "publicação")],
                       # as matrizes do Anexo I, montadas à mão a partir do texto do Diário
-                      "anexo_manual": ("Anexo I", "resolucoes-secel/2025/resolucao-secel-009-2025-anexo.md")},
+                      "anexo_manual": ("Anexo I", "resolucoes-secel/2025/resolucao-secel-009-2025-anexo.md"),
+                      "trocas": FORMULAS},
     ("010", "2025"): {"pubs": [("3995-22-12-2025", "Resolução/SECEL n° 010/2025", "publicação")], "titulos_numerados": True},
     ("011", "2025"): {"pubs": [("3995-22-12-2025", "Resolução/SECEL n° 011/2022", "publicação")],
                       "nota": "No Diário Oficial, o número saiu como 011/2022, com a data de 22 de dezembro de 2025.",
-                      "trocas": [
-                          ("CAPÍTULO III DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE RECURSO MULTIFUNCIONAL**",
-                           "**CAPÍTULO III**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA DE RECURSO "
-                           "MULTIFUNCIONAL**"),
-                          ("CAPÍTULO IV DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO -\n\n**DA SALA DE APOIO PEDAGÓGICO "
-                           "INTERDISCIPLINAR**", "**CAPÍTULO IV**  \n**DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO – DA SALA "
-                           "DE APOIO PEDAGÓGICO INTERDISCIPLINAR**"),
-                          ("CAPÍTULO V DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM\n",
-                           "**CAPÍTULO V**  \n**DO NÚCLEO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO MUNICIPAL-NAEEM**\n"
-                           "{ .centro }\n"),
-                          ("Assistente Social.  \nDISPOSIÇÕES GERAIS\n",
-                           "Assistente Social.\n\n**DISPOSIÇÕES GERAIS**\n{ .centro }\n")]},
+                      "trocas": CAPITULOS_AEE},
 }
 # começo do corpo, depois da ementa: "A SECRETÁRIA MUNICIPAL...", "A Secretaria Municipal...", "A professora Fernanda..."
 CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA|Conselho|CONSELHO)")
@@ -160,7 +281,7 @@ CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA|Co
 
 def recorte(arq, inicio):
     """Linhas do título até "Matéria enviada por", sem cabeçalho e rodapé do Diário; e a página de cada linha."""
-    ano = re.search(r"-(\d{4})$", arq).group(1)
+    ano = "20" + re.search(r"(\d\d)$", arq).group(1)  # "3517-30-01-2024" ou, até 2022, "3015-20-01-22"
     linhas, pg, pags, dentro = [], None, [], False
     for l in (TEXTO / ano / "texto" / f"{arq}.txt").read_text().split("\n"):
         m = re.match(r"===== página (\d+) do Diário", l)
@@ -308,8 +429,13 @@ def pagina_manual(s, ano, cfg):
     arq = cfg["arq"]
     data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
     ini, fim = cfg["paginas"]
-    pubs = [{"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": "publicação",
+    pubs = [{"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": cfg.get("tipo", "publicação"),
              "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq}]
+    if cfg.get("republicada"):  # a mesma resolução noutra edição: (arquivo, página inicial, página final, tipo)
+        arq, ini, fim, tipo = cfg["republicada"]
+        data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+        pubs.append({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": tipo,
+                     "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq})
     md = (Path.home() / "Documents/leis-bataypora-fontes" / cfg["manual"]).read_text()
     md = montar.links(md, ano, s)
     return gravar(s, ano, cfg["titulo"], cfg["data"], cfg["ementa"], pubs, md, cfg)

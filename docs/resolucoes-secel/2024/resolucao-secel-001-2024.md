@@ -150,7 +150,7 @@ Fernanda Scarlat Martins
 Secretária Municipal de Educação, Cultura, Esporte e Lazer
 { .centro }
 
-Portaria nº.2 de 04 de janeiro de 2021.  
+[Portaria nº.2 de 04 de janeiro de 2021](../../portarias/2021/portaria-2-2021.md).  
 CALENDÁRIO ESCOLAR –2024
 { .centro }
 

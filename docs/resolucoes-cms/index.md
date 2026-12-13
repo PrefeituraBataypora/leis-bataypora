@@ -11,3 +11,4 @@ Resoluções do Conselho Municipal de Saúde (CMS) de Batayporã, separadas pelo
 | Ano | Resoluções |
 |---|---:|
 | [2026](2026/index.md) | 14 |
+| [2023](2023/index.md) | 4 |
