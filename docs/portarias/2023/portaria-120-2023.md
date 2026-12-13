@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-120-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 01 (um) ano e 07 (sete) meses, o afastamento concedido pela portaria 186, de 27 de julho de 2021, para o servidor Danilo Souza Enz, matricula nº 025/2011, a partir do dia 01/06/2023, atendendo ao requerimento do interessado, protocolado sob nº 40674, de 21/06/2023.
+**Art. 1º** Prorrogar por mais 01 (um) ano e 07 (sete) meses, o afastamento concedido pela [portaria 186, de 27 de julho de 2021](../../portarias/2021/portaria-186-2021.md), para o servidor Danilo Souza Enz, matricula nº 025/2011, a partir do dia 01/06/2023, atendendo ao requerimento do interessado, protocolado sob nº 40674, de 21/06/2023.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

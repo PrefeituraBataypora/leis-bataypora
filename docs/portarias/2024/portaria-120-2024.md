@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-120-2024.pdf){ .md-button dow
 
 **Art. 1º** Designar a Servidora VITÓRIA BRAMBILA, portadora do CPF nº [omitido] e RG nº [omitido] SEJUSP/MS , para, cumulativamente às suas funções, responder pelo Setor de Patrimônio, sem a ocorrência de acúmulo de subsídios, a partir de 8 de maio de 2024.
 
-**Art. 2º** Revogam-se as disposições em contrário, e em especial a Portaria nº. 163, de 7 de junho de 2021.
+**Art. 2º** Revogam-se as disposições em contrário, e em especial a [Portaria nº. 163, de 7 de junho de 2021](../../portarias/2021/portaria-163-2021.md).
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação e/ou afixação.
 
@@ -51,5 +51,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

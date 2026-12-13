@@ -51,8 +51,8 @@ CONSIDERANDO o disposto no art. 27, § 1º, da Lei Federal n. 13.019/2014 c/c o 
 
 SECRETARIA MUN. DE ADMINISTRAÇÃO FINANÇAS E PLANEJAMENTO  
 Titular: Anderson José Borges Claro, Matrícula n. 021/2014  
-Suplente: Gilmar Cezar Júnior, Portaria 92/2021  
-Titular: Fabio Vinicius Santana de Mello, Portaria nº 11/2021  
+Suplente: Gilmar Cezar Júnior, [Portaria 92/2021](../../portarias/2021/portaria-92-2021.md)  
+Titular: Fabio Vinicius Santana de Mello, [Portaria nº 11/2021](../../portarias/2021/portaria-11-2021.md)  
 Suplente: Maria Roseli Pontes, Matrícula nº 810  
 SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL  
 Titular: Leticia Giovanni Silva, Matrícula nº 054/2007  
@@ -85,5 +85,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

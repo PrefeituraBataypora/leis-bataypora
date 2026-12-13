@@ -30,14 +30,16 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-98-2021.pdf){ .md-button down
 **PORTARIA Nº. 98, DE 22 DE FEVEREIRO DE 2021.**
 { .centro }
 
-“Nomeia Comissão Especial” O PR EFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo das atribuições legais lhe conferidas por Lei;
+“Nomeia Comissão Especial”
+
+**O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo das atribuições legais lhe conferidas por Lei;
 
 **RESOLVE:**
 
 **Art. 1º** - Instituir Comissão Especial com a finalidade de elaboração das peças orçamentárias do Plano Plurianual - PPA, para o exercício financeiro de 2022 a 2025, e para confecção dos Projetos de Lei de Diretrizes Orçamentárias - LDO e Lei Orçamentária Anual - LOA, para o exercício financeiro de 2022, bem como das possíveis alterações da legislação orçamentária em vigência, observando-se os prazos contidos na [Lei Orgânica Municipal](../../lei-organica/lei-organica.md), atendendo a estratégia de planejamento da administração, de modo eficiente e ordenado, composta pelos seguintes membros:
 
 Presidente:  
-Gabriel Boffo da Rocha Secretário Municipal de Administração e Finanças e Planejamento;  
+Gabriel Boffo da Rocha Secretário Municipal de Administração Finanças e Planejamento;  
 Secretário Dayane Alves dos Santos Representante do Setor de Contabilidade;  
 Membros:
 
@@ -57,7 +59,7 @@ Membros:
 
 **Art. 3º** Por constituir-se em serviço público relevante, o exercício das atividades descritas no artigo anterior, não dará direito à referida Comissão, da percepção de qualquer remuneração.
 
-**Art. 4º** Os trabalhos da Comissão Especial, serão coordenados pelo Secretário Municipal de Administração e Finanças e Planejamento, contando com o apoio da Comissão Especial.
+**Art. 4º** Os trabalhos da Comissão Especial, serão coordenados pelo Secretário Municipal de Administração Finanças e Planejamento, contando com o apoio da Comissão Especial.
 
 **Parágrafo único.** O Coordenador poderá solicitar dos membros da Comissão Especial:
 
@@ -78,5 +80,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

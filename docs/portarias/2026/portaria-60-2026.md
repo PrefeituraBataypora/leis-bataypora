@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-60-2026.pdf){ .md-button down
 
 **Art. 1º** – Designar a Servidora Maria Antônia Alves Portela Souza, Matrícula nº 003/2016, para, cumulativamente às suas funções, responder como Secretária Executiva do Conselho Municipal de Assistência Social – CMAS.
 
-**Art. 2º** Revogam-se as disposições em contrário, e em especial a Portaria nº. 211, de 5 de outubro de 2021.
+**Art. 2º** Revogam-se as disposições em contrário, e em especial a [Portaria nº. 211, de 5 de outubro de 2021](../../portarias/2021/portaria-211-2021.md).
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação ou afixação.
 

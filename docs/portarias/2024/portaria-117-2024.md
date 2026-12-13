@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-117-2024.pdf){ .md-button dow
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
-**Art. 3º** - Revogam-se as disposições em contrário, em especial a Portaria nº 93 de 12 de abril de 2022.
+**Art. 3º** - Revogam-se as disposições em contrário, em especial a [Portaria nº 93 de 12 de abril de 2022](../../portarias/2022/portaria-93-2022.md).
 
 **Art. 4º** - Esta portaria entrará em vigor nesta data.
 

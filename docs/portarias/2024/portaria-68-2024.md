@@ -36,7 +36,7 @@ Revoga Designação de servidor que especifica
 
 **RESOLVE:**
 
-**Art. 1º** Revogar o Art. 3º da Portaria nº 156/2022 de 24 de agosto de 2022, que designou a servidora DENISE DA SILVA PESQUEIRA PASSIANOTO, matrícula nº 014/2010, para responder pela Coordenação do Centro de Referência de Assistência Social -CRAS.
+**Art. 1º** Revogar o Art. 3º da [Portaria nº 156/2022](../../portarias/2022/portaria-156-2022.md) de 24 de agosto de 2022, que designou a servidora DENISE DA SILVA PESQUEIRA PASSIANOTO, matrícula nº 014/2010, para responder pela Coordenação do Centro de Referência de Assistência Social -CRAS.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

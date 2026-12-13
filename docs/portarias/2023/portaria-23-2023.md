@@ -49,7 +49,7 @@ CONSIDERANDO o disposto nos arts. 58 e ss, da Lei Federal n. 13.019/2014, c/c o 
 
 **Art. 1º** Nomear, sem ônus para o município, os servidores abaixo relacionados, para integrarem a COMISSÃO DE MONITORAMENTO E AVALIAÇÃO DE PARCERIAS do Município de Batayporã com as Organizações da Sociedade Civil, pelo período de 02 (dois) anos.
 
-- Marinez de Paula Morel Alvez, Portaria nº 91/2022;  
+- Marinez de Paula Morel Alvez, [Portaria nº 91/2022](../../portarias/2022/portaria-91-2022.md);  
 - Sonia Cristina Rodrigues Amaral, Matricula nº 066 - Evelim do Prado Bom, Matrícula nº 055/2011
 
 § 1º. Para presidir a Comissão de Seleção de Parcerias fica nomeada neste ato a servidora Marines de Paula Morel Alves, e para secretariar os serviços da Comissão fica nomeada a servidora Sonia Cristina Rodrigues Amaral.
@@ -69,5 +69,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

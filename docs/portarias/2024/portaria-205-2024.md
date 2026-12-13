@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-205-2024.pdf){ .md-button dow
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá as anotações devidas, obedecendo as normas legais.
 
-**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo efeitos a partir de 02 de setembro de 2024, revogando-se as disposições em contrário e em especial a portaria 186 de 27 de julho de 2021.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo efeitos a partir de 02 de setembro de 2024, revogando-se as disposições em contrário e em especial a [portaria 186 de 27 de julho de 2021](../../portarias/2021/portaria-186-2021.md).
 
 Prefeitura Municipal de Batayporã-MS., aos trinta dias do mês de agosto de 2024.
 

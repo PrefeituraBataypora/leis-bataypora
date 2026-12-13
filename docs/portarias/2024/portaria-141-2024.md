@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-141-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 08 (oito) meses, o afastamento concedido pela Portaria nº 125/2022, para o servidor Marcelo Ribeiro, matricula nº 031/2002, a partir do dia 09/06 /2024, atendendo ao requerimento do interessado.
+**Art. 1º** Prorrogar por mais 08 (oito) meses, o afastamento concedido pela [Portaria nº 125/2022](../../portarias/2022/portaria-125-2022.md), para o servidor Marcelo Ribeiro, matricula nº 031/2002, a partir do dia 09/06 /2024, atendendo ao requerimento do interessado.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

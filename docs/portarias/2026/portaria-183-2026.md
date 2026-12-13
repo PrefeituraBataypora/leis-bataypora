@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-183-2026.pdf){ .md-button dow
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso da competência que lhe confere a [Lei Orgânica do Município](../../lei-organica/lei-organica.md); e
 
-CONSIDERANDO que o art. 52, § 1º, da [Lei Orgânica do Município](../../lei-organica/lei-organica.md), com a redação dada pela Emenda à Lei Orgânica nº 002, de 30 de setembro de 2026, estabelece que a Procuradoria-Geral do Município tem por chefe o Procurador-Geral do Município, nomeado pelo Prefeito dentre os Procuradores efetivos da carreira e estáveis;
+CONSIDERANDO que o art. 52, § 1º, da [Lei Orgânica do Município](../../lei-organica/lei-organica.md), com a redação dada pela [Emenda à Lei Orgânica nº 002, de 30 de setembro de 2026](../../lei-organica/lei-organica.md#emenda-002-2026), estabelece que a Procuradoria-Geral do Município tem por chefe o Procurador-Geral do Município, nomeado pelo Prefeito dentre os Procuradores efetivos da carreira e estáveis;
 
 CONSIDERANDO que o art. 9º da [Lei Complementar Municipal nº 81, de 7 de outubro de 2026](../../estrutura-administrativa/lc-081-2026.md), dispõe que a Procuradoria-Geral do Município será dirigida pelo Procurador-Geral do Município, nomeado e empossado pelo Prefeito Municipal dentre os integrantes da carreira de Procurador do Município, efetivos e estáveis;
 

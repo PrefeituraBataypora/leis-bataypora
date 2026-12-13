@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-27-2023.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Designar a servidora Ana Carla Barbosa Santi, Portaria nº 148/2022, para atuar na qualidade de Fiscal de Contratos Municipais decorrentes de transferência de recursos federais ou estaduais, e/ou de ações desenvolvidas por meio de recursos próprios, ficando, a partir da sua formalização, responsável pela fiscalização dos contratos firmados em favor do Município de Batayporã e/ou Fundos Municipais instituídos, subordinada às atribuições e determinações constantes da [Portaria nº 6, de 16 de janeiro de 2023](../../portarias/2023/portaria-6-2023.md).
+**Art. 1º** Designar a servidora Ana Carla Barbosa Santi, [Portaria nº 148/2022](../../portarias/2022/portaria-148-2022.md), para atuar na qualidade de Fiscal de Contratos Municipais decorrentes de transferência de recursos federais ou estaduais, e/ou de ações desenvolvidas por meio de recursos próprios, ficando, a partir da sua formalização, responsável pela fiscalização dos contratos firmados em favor do Município de Batayporã e/ou Fundos Municipais instituídos, subordinada às atribuições e determinações constantes da [Portaria nº 6, de 16 de janeiro de 2023](../../portarias/2023/portaria-6-2023.md).
 
 **Art. 2º** Revogam-se as disposições em contrário.
 
@@ -51,5 +51,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

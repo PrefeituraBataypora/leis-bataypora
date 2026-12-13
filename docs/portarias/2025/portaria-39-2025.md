@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-39-2025.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e/ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário e em especial as portarias nº 109/2022 e 110/2022.
+**Art. 3º** Revogam-se as disposições em contrário e em especial as portarias nº [109/2022](../../portarias/2022/portaria-109-2022.md) e [110/2022](../../portarias/2022/portaria-110-2022.md).
 
 **Art. 4º** Esta portaria entrará em vigor na data de sua publicação e/ou afixação, surtindo seus efeitos a partir de 14 de fevereiro de 2025.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

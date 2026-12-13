@@ -193,5 +193,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretario Municipal de Administração e Finanças
+Secretario Municipal de Administração Finanças
 { .centro }

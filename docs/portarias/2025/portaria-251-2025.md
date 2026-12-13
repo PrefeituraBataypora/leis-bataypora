@@ -44,7 +44,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-251-2025.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 38, de 11 de fevereiro de 2022, para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2026 a 08 de fevereiro de 2028 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 1821/2025 de 17/12/2025.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 38, de 11 de fevereiro de 2022](../../portarias/2022/portaria-38-2022.md), para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2026 a 08 de fevereiro de 2028 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 1821/2025 de 17/12/2025.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
@@ -72,7 +72,7 @@ Secretário Municipal de Administração e Finanças
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 38, de 11 de fevereiro de 2022, para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2026 a 08 de fevereiro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 1821/2025 de 17/12/2025.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 38, de 11 de fevereiro de 2022](../../portarias/2022/portaria-38-2022.md), para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2026 a 08 de fevereiro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 1821/2025 de 17/12/2025.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

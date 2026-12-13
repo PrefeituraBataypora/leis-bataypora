@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-150-2024.pdf){ .md-button dow
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e/ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a Portaria nº 175 de 07 de julho de 2021.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [Portaria nº 175 de 07 de julho de 2021](../../portarias/2021/portaria-175-2021.md).
 
 **Art. 4º** E sta portaria entrará em vigor na data de sua publicação e/ou afixação, surtindo seus efeitos a partir de 02 de julho de 2024.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

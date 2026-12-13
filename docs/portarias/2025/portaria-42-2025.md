@@ -48,9 +48,6 @@ Prefeito Municipal
 
 Publicado e afixado na forma da Lei.
 
-​​​​​​​​​​​​​​  
-Gabriel Boffo da Rocha
-{ .centro }
-
+Gabriel Boffo da Rocha  
 Secretário Municipal de Administração, Finanças e Planejamento
 { .centro }

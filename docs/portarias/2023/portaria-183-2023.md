@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-183-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela portaria 38, de 11 de fevereiro de 2022, para a servidora Ivani de Souza, matricula nº 008/2008, a partir do dia 11/01/2024, atendendo ao requerimento da interessada , protocolado sob nº 42639, de 30/11/2023.
+**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela [portaria 38, de 11 de fevereiro de 2022](../../portarias/2022/portaria-38-2022.md), para a servidora Ivani de Souza, matricula nº 008/2008, a partir do dia 11/01/2024, atendendo ao requerimento da interessada , protocolado sob nº 42639, de 30/11/2023.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

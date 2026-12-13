@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-139-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela portaria 183, de 26 de julho de 2021, para a servidora Vanusa Ferreira da Silva, matricula nº 013/2016, a partir do dia 26/07/2023, atendendo ao requerimento da interessada, protocolado sob nº BA-ADM-2023/00474, de 11/07/2023.
+**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela [portaria 183, de 26 de julho de 2021](../../portarias/2021/portaria-183-2021.md), para a servidora Vanusa Ferreira da Silva, matricula nº 013/2016, a partir do dia 26/07/2023, atendendo ao requerimento da interessada, protocolado sob nº BA-ADM-2023/00474, de 11/07/2023.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

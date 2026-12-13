@@ -6,7 +6,8 @@ Câmara têm numeração própria: docs/portarias/AAAA/portaria-N-AAAA.md e port
 publicada mais de uma vez (republicação) mostra a última versão e, abaixo, as anteriores; outro ato com o mesmo
 número (texto bem diferente do da primeira publicação) fica de fora, com AVISO, até o Diário corrigir. Depois refaz docs/portarias/AAAA/index.md, docs/portarias/index.md e o bloco "Portarias" do menu.
 
-Uso: python3 scripts/portarias/montar.py 2026 01 [02 ...]   (os meses a incluir; os já montados continuam)
+Uso: python3 scripts/portarias/montar.py 2026 01 [02 ...]   (os meses a incluir; os já montados continuam; com 12,
+entram também as do ano publicadas no ano seguinte)
 """
 import difflib
 import json
@@ -18,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "diario"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import indice  # noqa: E402
 import baixar  # noqa: E402  (scripts/diario/baixar.py: omitir() mascara CPF/RG)
-from extrair import portarias, recorte  # noqa: E402
+from extrair import do_ano_seguinte, portarias, recorte, sem_titulo  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 DOCS = RAIZ / "docs"
@@ -135,8 +136,12 @@ def yaml(s):
 
 
 def limpa(l):
-    l = re.sub(r"(Administra[çc][ãa]o)\s*e?\s*(Finan[çc]as)", r"\1 e \2", l)  # "AdministraçãoeFinanças" (pdftotext)
+    l = re.sub(r"(Administra[çc][ãa]o)(?:\s*e\s*|(?=Finan))(Finan[çc]as)", lambda m: m[1] + (" e " if len(m[0]) > len(m[1] + m[2]) else " ") + m[2], l)  # "AdministraçãoeFinanças" (pdftotext)
     l = re.sub(r"\bPrefeitoMunicipal\b", "Prefeito Municipal", l)
+    l = l.replace("\u200b", "")  # espaços invisíveis antes da assinatura (Portarias 131 e 165/2022)
+    l = re.sub(r"^ESOLVE:", "RESOLVE:", l)  # Portaria 183/2022
+    l = re.sub(r"^\d+\.\s+(Art\.? \dº)", r"\1", l)  # a lista numerada seguiu pelos artigos (Portaria 100/2022)
+    l = re.sub(r"\bO PR EFEITO\b", "O PREFEITO", l)  # Portaria 4/2022
     return re.sub(r"\bde(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b",
                   r"de \1", l)  # "mês demarço" (Portaria 75/2026)
 
@@ -146,6 +151,10 @@ def paragrafos(linhas):
     ps = []
     linhas = list(linhas)
     for i, l in enumerate(linhas):
+        # "15.     ELISANGELA ..., ocupando o cargo de Fisioterapeuta   II" (Portaria 121/2022): item de lista com o
+        # texto justificado, não tabela
+        if re.match(r"\d+\.\s{3,}[A-ZÀ-Ú]", l.strip()):
+            l = re.sub(r"\s{2,}", " ", l)
         l = limpa(re.sub(r"\s{2,}", " ", l)) if len(re.split(r"\s{3,}", l)) < 3 else l
         seguinte = linhas[i + 1].strip() if i + 1 < len(linhas) else ""
         # "...serão distribuídos:" / "Presidente, 1° e 2° membro, respectivamente." (uma linha só depois dos dois-pontos)
@@ -222,7 +231,7 @@ def markdown(linhas):
         if re.search(r"mil e( [a-zà-ú ]+)?$", resto[i].strip()) and resto[i + 1].strip()[:1].islower():
             resto[i] = resto[i].rstrip() + " " + resto[i + 1].strip()
             resto[i + 1] = ""
-    resto = [l for l in resto if l.strip()]
+    resto = [l for l in resto if l.replace("\u200b", "").strip()]
     k = next((i for i, l in enumerate(resto) if FECHO.match(re.sub(r"\s+", " ", l.strip()))), len(resto))
     corpo, fim = [limpa(l) for l in resto[:k + 1]], resto[k + 1:]
     out = [f"**{tit}.**", "{ .centro }", ""]
@@ -268,7 +277,7 @@ def dia_extenso(t):
 
 
 def data_do_titulo(t, ano):
-    m = re.search(r"\b(\d{1,2})º? de (\w+),? (?:de )?(\d{4})", dia_extenso(t), re.I)  # "DE 16 DE FEVEREIRO DE 2023", "23 de outubro 2023"
+    m = re.search(r"\b(\d{1,2})º? (?:de )?([a-zç]+),? (?:de )?(\d{4})", dia_extenso(t), re.I)  # "DE 16 DE FEVEREIRO DE 2023", "23 de outubro 2023", "03 outubro de 2022"
     if m and m.group(2).lower() in MESES:
         return f"{m.group(3)}-{MESES.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}"
     return None
@@ -327,7 +336,7 @@ def pagina(ano, n, orgao, versoes):
         ("Markdown (.md)", ".md.txt", ".md"))), "", md]
     if len(versoes) > 1 and len({tuple(markdown(v[2]).split("\n")[2:]) for v in versoes}) > 1:
         for arq0, a0, l0 in reversed(versoes[:-1]):
-            d0 = json.loads((indice.FONTES / ano / "atos" / f"{arq0}.json").read_text())["data"]
+            d0 = json.loads(next(indice.FONTES.glob(f"*/atos/{arq0}.json")).read_text())["data"]
             rev0 = MANUAL / ano / f"{s}@{arq0[:4]}.md"
             cab += ["", f"## Versão publicada em {br(d0)} (edição nº {arq0[:4]})", "",
                     links(rev0.read_text() if rev0.exists() else markdown(l0), ano, s)]
@@ -390,11 +399,15 @@ def menu():
 def main():
     ano, meses = sys.argv[1], sys.argv[2:]
     grupos = {}
-    for mes in meses:
-        for arq, a in portarias(ano, mes):
+    # com dezembro entram também as portarias do ano que só saíram no Diário do ano seguinte
+    for lista in [portarias(ano, mes) for mes in meses] + ([do_ano_seguinte(ano)] if "12" in meses else []):
+        for arq, a in lista:
             orgao = a.get("orgao") or "Prefeitura"
             n = int(a["numero"])
             linhas = recorte(arq, n, a["pagina_inicial"], a["pagina_final"] or a["pagina_inicial"])
+            antes = grupos.get((n, orgao[:1].upper()))
+            if not linhas and a.get("republicacao") and antes:
+                linhas = sem_titulo(arq, a["pagina_inicial"], a["pagina_final"] or a["pagina_inicial"], antes[0][2][0])
             if not linhas:
                 print(f"AVISO: Portaria {n}/{ano} ({orgao}) não achada em {arq}, pág. {a['pagina_inicial']}")
                 continue

@@ -40,7 +40,7 @@ Exonera servidor que especifica
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 3º** Esta Portaria entra em vigor nesta data, revogando as disposições em contrário, em especial a portaria 18/2022 Prefeitura Municipal de Batayporã-MS, aos trinta e um dias do mês de julho de 2026.
+**Art. 3º** Esta Portaria entra em vigor nesta data, revogando as disposições em contrário, em especial a [portaria 18/2022](../../portarias/2022/portaria-18-2022.md) Prefeitura Municipal de Batayporã-MS, aos trinta e um dias do mês de julho de 2026.
 
 Germino da Roz Silva  
 Prefeito Municipal

@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-107-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 03(três) anos, o afastamento concedido pela portaria 81/2022, para o servidor Elson Teles dos Santos, matricula nº 695, a partir do dia 31/03/2024, atendendo ao requerimento do interessado, conforme processo SIGA Nº BA-ADM-2024/1936 de 29 de abril de 2024.
+**Art. 1º** Prorrogar por mais 03(três) anos, o afastamento concedido pela [portaria 81/2022](../../portarias/2022/portaria-81-2022.md), para o servidor Elson Teles dos Santos, matricula nº 695, a partir do dia 31/03/2024, atendendo ao requerimento do interessado, conforme processo SIGA Nº BA-ADM-2024/1936 de 29 de abril de 2024.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

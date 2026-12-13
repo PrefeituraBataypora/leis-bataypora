@@ -36,11 +36,11 @@ Substitui membros da Comissão Permanente de Licitação da Prefeitura Municipal
 
 **RESOLVE:**
 
-**Art. 1º** Nomear o servidor FABIO VINICIUS SANTANA DE MELLO, Portaria nº 55/2022, em substituição a João Felipe Barbosa Perlin, como membro titular e Presidente da Comissão Permanente de Licitação CPL da Prefeitura Municipal de Batayporã composta por meio da [Portaria nº 1, de 9 de janeiro de 2023](../../portarias/2023/portaria-1-2023.md).
+**Art. 1º** Nomear o servidor FABIO VINICIUS SANTANA DE MELLO, [Portaria nº 55/2022](../../portarias/2022/portaria-55-2022.md), em substituição a João Felipe Barbosa Perlin, como membro titular e Presidente da Comissão Permanente de Licitação CPL da Prefeitura Municipal de Batayporã composta por meio da [Portaria nº 1, de 9 de janeiro de 2023](../../portarias/2023/portaria-1-2023.md).
 
 **Art. 2º** Em virtude das disposições constantes do artigo 1º desta Portaria, a Comissão Permanente de Licitação- CPL da Prefeitura Municipal de Batayporã, passa a ser definida da seguinte forma:
 
-I. Fabio Vinicius Santana de Mello, Portaria nº 55/2022, membro titular e Presidente da Comissão;  
+I. Fabio Vinicius Santana de Mello, [Portaria nº 55/2022](../../portarias/2022/portaria-55-2022.md), membro titular e Presidente da Comissão;  
 II. Deiziane Bernardes Da Silva, Matrícula nº 011/2016, membro titular e Secretária da Comissão;  
 III. Gabriel Jorge dos Santos Barbosa, Matrícula n° 049/2014, membro titular;  
 IV. Samira Peres Ibrahim, Matrícula n° 064/2011, membro suplente;  
@@ -60,5 +60,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

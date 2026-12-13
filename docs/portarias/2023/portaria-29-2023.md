@@ -39,10 +39,10 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-29-2023.pdf){ .md-button down
 **Art. 1º** Nomear COMISSÃO DE AVALIAÇÃO para analise e avaliação da prova de conceito do SOFTWARE DE GESTÃO DA SAÚDE, por ocasião do Pregão Presencial n° 089/2022, que tem por objeto a contratação de empresa especializada para licenciamento de software de gestão da saúde e suporte técnico especializado na plataforma E-SUS, PEC do Ministério da Saúde, Processo Administrativo n° 258/2022, conforme especificado nos estudos técnicos preliminares e termo de referência, que assim se constituirá:
 
 1. Setor de Informática:  
-- Helder Gabriel da Silva Pereira, Assessor Técnico II, Portaria n° 164/2022;  
+- Helder Gabriel da Silva Pereira, Assessor Técnico II, [Portaria n° 164/2022](../../portarias/2022/portaria-164-2022.md);  
 II- Secretaria de Saúde:  
 - Viviane Pereira Teixeira, Matrícula n° 056/2014;  
-- Emilly Eduarda Wruck de Andrade, Portaria n° 118/2022.
+- Emilly Eduarda Wruck de Andrade, [Portaria n° 118/2022](../../portarias/2022/portaria-118-2022.md).
 
 **Art. 2º** A Comissão de Avaliação ora nomeada deverá apresentar LAUDO DE AVALIAÇÃO da prova de conceito apresentado no prazo estipulado pelo processo licitatório.
 
@@ -57,5 +57,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

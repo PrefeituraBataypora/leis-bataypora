@@ -36,10 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-77-2021.pdf){ .md-button down
 
 **Art. 1º** - Conceder férias regulamentares aos Servidores Públicos Municipais abaixo discriminados:
 
-| 1. | WILSON DE ASSIS FERNANDES | , ocupando o cargo de Vigia, Matrícula nº 001/2010, relativo ao |
-|---|---|---|
-
-período aquisitivo de 0120/01/2020 a 19/01/2021 , a partir 01/02/2021 a 02/03/2021;
+1. WILSON DE ASSIS FERNANDES , ocupando o cargo de Vigia, Matrícula nº 001/2010, relativo ao período aquisitivo de 0120/01/2020 a 19/01/2021 , a partir 01/02/2021 a 02/03/2021;
 
 2. MAYRA JAMILA MOURÃO MICHELINI, ocupando o cargo de Farmacêutica, Matrícula nº 001/2010, relativo ao período aquisitivo de 06/05/2019 a 05/05/2021, a partir 14/01/2021 a 28/01/2021;
 
@@ -82,5 +79,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

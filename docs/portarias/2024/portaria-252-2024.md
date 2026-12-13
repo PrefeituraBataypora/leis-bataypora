@@ -40,7 +40,7 @@ Exonera servidor que especifica
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº 164 de 12 de dezembro de 2022.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 164 de 12 de dezembro de 2022](../../portarias/2022/portaria-164-2022.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, surtindo seus efeitos a partir de 01 de janeiro de 2025.
 

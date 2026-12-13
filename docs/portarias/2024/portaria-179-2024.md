@@ -36,7 +36,7 @@ CONSIDERANDO o oficio nº 109/2024 da Secretaria Municipal de Assistência Socia
 
 **RESOLVE:**
 
-Artigo 1º Revogar a portaria 61 de 04 de março de 2022 que concedeu redução de jornada de trabalho da servidora ADRIANA ALVES PEARGENTILE, matricula nº 054/2011, ocupante do cargo de Atendente de Creche, lotada na Secretaria Municipal de Educação e Cultura.
+Artigo 1º Revogar a [portaria 61 de 04 de março de 2022](../../portarias/2022/portaria-61-2022.md) que concedeu redução de jornada de trabalho da servidora ADRIANA ALVES PEARGENTILE, matricula nº 054/2011, ocupante do cargo de Atendente de Creche, lotada na Secretaria Municipal de Educação e Cultura.
 
 Artigo 2º Esta portaria entra em vigor nesta data, revogando-se as disposições em contrário.  
 Prefeitura Municipal de Batayporã-MS, aos onze dias do mês de julho de 2024.

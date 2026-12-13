@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-180-2025.pdf){ .md-button dow
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá as anotações devidas, obedecendo as normas legais.
 
-**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 05 de agosto de 2025, revogando-se as disposições em contrário, em especial a Portaria nº 124 de 25 de março de 2021.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 05 de agosto de 2025, revogando-se as disposições em contrário, em especial a [Portaria nº 124 de 25 de março de 2021](../../portarias/2021/portaria-124-2021.md).
 
 Prefeitura Municipal de Batayporã-MS, aos quatro dias do mês de agosto de 2025.
 

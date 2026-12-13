@@ -43,7 +43,7 @@ Designa servidores para integrarem a Equipe de Apoio do Pregão da Prefeitura Mu
 
 **RESOLVE:**
 
-**Art. 1º** Designar para atuar como PREGOEIRA, a servidora MARINEZ DE PAULA MOREL ALVES, Portaria nº 91/2022, ocupante de cargo em comissão do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
+**Art. 1º** Designar para atuar como PREGOEIRA, a servidora MARINEZ DE PAULA MOREL ALVES, [Portaria nº 91/2022](../../portarias/2022/portaria-91-2022.md), ocupante de cargo em comissão do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
 
 **Art. 2º** Designar para atuar como PREGOEIRA SUBSTITUTA, a servidora SABRINA AMORIM ARAUJO, Matricula nº 011/2011, ocupante de cargo efetivo do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
 
@@ -54,13 +54,13 @@ Designa servidores para integrarem a Equipe de Apoio do Pregão da Prefeitura Mu
 - Douglas Leite Pereira, Matricula nº 023/2014;  
 - Samira Peres Ibrahim, Matricula nº 064/2011;  
 - Larissa Rodrigues Sanches, Matricula nº 017/2009 e 024/2014;  
-- Emilly Eduarda Wruck de Andrade, Portaria nº 118/2022;  
+- Emilly Eduarda Wruck de Andrade, [Portaria nº 118/2022](../../portarias/2022/portaria-118-2022.md);  
 - Franciele de Souza Figueiredo Cantadori, Contrato nº 139/2021;  
 - Deysielle Alves da Rocha, Matricula nº 053/2011;  
 - Michel Gomes do Carmo, Matricula nº 049/2011;  
 - Maria de Lourdes Pereira Azuma, Matricula nº 712;  
 - Karine Leal Rodrigues dos Santos, Matricula nº 013/2011;  
-- Carlos Daniel Machado, Portaria nº 150/2022.
+- Carlos Daniel Machado, [Portaria nº 150/2022](../../portarias/2022/portaria-150-2022.md).
 
 **Parágrafo único.** - A equipe de apoio atuará nos pregões conforme disposto no Decreto nº. 016/2008, de 1º de março de 2008.
 
@@ -77,5 +77,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

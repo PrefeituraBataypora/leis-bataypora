@@ -40,7 +40,7 @@ CONSIDERANDO o disposto no art. 51 da Lei Federal n. 8.666/93 de 21 de junho de 
 
 **Art. 1º** Nomear, sem ônus para o município, os servidores abaixo relacionados, para integrarem a Comissão Permanente de Licitação- CPL da Prefeitura Municipal de Batayporã.
 
-I. João Felipe Barbosa Perlin, Portaria nº 54/2022, membro titular e Presidente da Comissão;  
+I. João Felipe Barbosa Perlin, [Portaria nº 54/2022](../../portarias/2022/portaria-54-2022.md), membro titular e Presidente da Comissão;  
 II. Deiziane Bernardes Da Silva, Matrícula nº 011/2016, membro titular e Secretária da Comissão;  
 III. Gabriel Jorge dos Santos Barbosa, Matrícula n° 049/2014, membro titular;  
 IV. Samira Peres Ibrahim, Matrícula n° 064/2011, membro suplente;  
@@ -64,5 +64,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

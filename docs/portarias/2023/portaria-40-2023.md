@@ -53,7 +53,7 @@ CONSIDERANDO o [Decreto Municipal nº 64/2022](../../decretos/2022/decreto-64-20
 25. Anderson José Borges Claro - Setor de Recursos Humanos;  
 26. Thais Nogueira da Silva - Secretaria Municipal de Educação, Cultura Esportes e Lazer;  
 27. Tatiane Henrique Rodrigues - Secretaria Municipal de Assistência Social;  
-28. Gabriel Augusto Borges da Silva - Secretaria Municipal de Administração e Finanças e Planejamento;  
+28. Gabriel Augusto Borges da Silva - Secretaria Municipal de Administração Finanças e Planejamento;  
 29. Carlos Daniel Machado - Secretaria de Governo;
 
 30. Gabriel Jorge dos Santos Barbosa - Secretaria Municipal de Obras, Desenvolvimento Econômico, Turismo e Meio Ambiente;
@@ -78,7 +78,7 @@ CONSIDERANDO o [Decreto Municipal nº 64/2022](../../decretos/2022/decreto-64-20
 
 **Parágrafo único.** Cabe aos órgãos e setores da Prefeitura de Batayporã deverão evidenciar esforços e atender as solicitações da Comissão de Implantação do SIGA.
 
-**Art. 3º** - A Comissão de Implantação do SIGA, no âmbito das atividades de implantação do SIGA poderá solicitar apoio junto à Secretaria Municipal de Administração e Finanças e Planejamento, por meio do Setor de Informática .
+**Art. 3º** - A Comissão de Implantação do SIGA, no âmbito das atividades de implantação do SIGA poderá solicitar apoio junto à Secretaria Municipal de Administração Finanças e Planejamento, por meio do Setor de Informática .
 
 **Art. 4º** - Esta portaria entra em vigor na data de sua publicação e ou afixação.
 
@@ -91,5 +91,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

@@ -55,4 +55,4 @@ CONSIDERANDO o Decreto n° 100, de 18 de novembro de 2020, que dispõe sobre o e
 Batayporã-MS, 30 de março de 2023 .  
 Publicado e afixado na forma da Lei.
 
-Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração e Finanças e Planejamento
+Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração Finanças e Planejamento

@@ -46,4 +46,4 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-224-2021.pdf){ .md-button dow
 
 Batayporã-MS., 3 de novembro d e 2021.  
 Germino da Roz Silva Prefeito Municipal Publicado e afixado na forma da Lei.  
-Gabriel Boffo da Rocha Secretário Municipal de Administração e Finanças e Planejamento
+Gabriel Boffo da Rocha Secretário Municipal de Administração Finanças e Planejamento

@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-127-2023.pdf){ .md-button dow
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº. 214, de 6 de outubro de 2021.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº. 214, de 6 de outubro de 2021](../../portarias/2021/portaria-214-2021.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, retroagindo seus efeitos a 1º de julho de 2023.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

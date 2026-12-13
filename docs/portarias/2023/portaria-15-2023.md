@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-15-2023.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Suspender as férias da servidora Otacília Maria Fernandes Caldeira dos Santos, matricula nº 537, lotada no cargo de Auxiliar de Serviços Gerais, na Secretaria Municipal de Administração, Finanças e Planejamento, conforme Portaria nº 198 de 20 de dezembro de 2022.
+**Art. 1º** Suspender as férias da servidora Otacília Maria Fernandes Caldeira dos Santos, matricula nº 537, lotada no cargo de Auxiliar de Serviços Gerais, na Secretaria Municipal de Administração, Finanças e Planejamento, conforme [Portaria nº 198 de 20 de dezembro de 2022](../../portarias/2022/portaria-198-2022.md).
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
 

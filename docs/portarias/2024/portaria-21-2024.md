@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-21-2024.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 18, de 13 de janeiro de 2022, para a servidora ZEFINHA BENEDITA DA SILVA SÁ, matricula nº 011/2017, lotada na Secretaria Municipal de Assistência Social, a partir do dia 12 de janeiro de 2024 a 11 de janeiro de 2027 sem ônus para o Município, atendendo ao requerimento da interessada conforme processo SIGA nº BA-ADM-2024/00050 de 11 de janeiro de 2024.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 18, de 13 de janeiro de 2022](../../portarias/2022/portaria-18-2022.md), para a servidora ZEFINHA BENEDITA DA SILVA SÁ, matricula nº 011/2017, lotada na Secretaria Municipal de Assistência Social, a partir do dia 12 de janeiro de 2024 a 11 de janeiro de 2027 sem ônus para o Município, atendendo ao requerimento da interessada conforme processo SIGA nº BA-ADM-2024/00050 de 11 de janeiro de 2024.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
@@ -49,5 +49,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

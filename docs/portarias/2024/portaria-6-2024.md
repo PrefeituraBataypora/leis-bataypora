@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-6-2024.pdf){ .md-button downl
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº 92, de 12 de abril de 2022.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 92, de 12 de abril de 2022](../../portarias/2022/portaria-92-2022.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, retroagindo seus efeitos a 1º de janeiro de 2024.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

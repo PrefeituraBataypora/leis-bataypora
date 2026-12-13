@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-51-2023.pdf){ .md-button down
 
 **RESOLVE:**
 
-Artigo 1º Prorrogar por mais 12 (doze) meses a redução de jornada de trabalho da servidora ADRIANA ALVES PEARGENTILE, matricula nº 054/2011, ocupante do cargo de Atendente de Creche, lotada na Secretaria Municipal de Educação e Cultura, concedida pela portaria 61 de 04 de março de 2022, atendendo ao requerimento protocolado sob o nº 38262 de 06/03/2023.
+Artigo 1º Prorrogar por mais 12 (doze) meses a redução de jornada de trabalho da servidora ADRIANA ALVES PEARGENTILE, matricula nº 054/2011, ocupante do cargo de Atendente de Creche, lotada na Secretaria Municipal de Educação e Cultura, concedida pela [portaria 61 de 04 de março de 2022](../../portarias/2022/portaria-61-2022.md), atendendo ao requerimento protocolado sob o nº 38262 de 06/03/2023.
 
 Artigo 2º A servidora deverá comprovar semestralmente a necessidade do tratamento, conforme disposto no parágrafo 2º do artigo 59 da [Lei Complementar nº 003/2001](../../estatuto-servidores/lc-003-2001.md) Estatuto dos Servidores Públicos Municipais de Batayporã-MS.
 

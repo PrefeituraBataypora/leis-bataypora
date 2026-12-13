@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-251-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 38, de 11 de fevereiro de 2022, para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2025 a 10 de janeiro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 44783 de 03/12/2024.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 38, de 11 de fevereiro de 2022](../../portarias/2022/portaria-38-2022.md), para a servidora IVANI DE SOUZA, matricula nº 008/2008, lotada na Secretaria Municipal de Educação, Cultura, Esporte e Lazer, a partir do dia 11 de janeiro de 2025 a 10 de janeiro de 2026 sem ônus para o Município, atendendo ao requerimento da interessada conforme protocolo nº 44783 de 03/12/2024.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
@@ -49,5 +49,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

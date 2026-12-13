@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-187-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela portaria 131, de 30 de junho de 2022, para a Servidora Rosenilda Correa da Costa, matricula nº 003/2017, a partir do dia 07/01/2024, atendendo ao requerimento da interessada , conforme processo SIGA nº BA-ADM-2023/02862 de 13 de dezembro de 2023.
+**Art. 1º** Prorrogar por mais 01 (um) ano, o afastamento concedido pela [portaria 131, de 30 de junho de 2022](../../portarias/2022/portaria-131-2022.md), para a Servidora Rosenilda Correa da Costa, matricula nº 003/2017, a partir do dia 07/01/2024, atendendo ao requerimento da interessada , conforme processo SIGA nº BA-ADM-2023/02862 de 13 de dezembro de 2023.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

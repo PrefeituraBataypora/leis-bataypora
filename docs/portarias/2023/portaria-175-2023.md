@@ -53,7 +53,7 @@ RESOLVE,
 - Manter registro organizado de todas as suas atividades; e
 - Auxiliar o poder público municipal no cadastramento e engajamento dos empreendedores individuais.
 
-**Art. 4º** - Revogam-se as disposições em contrário, e em especial a Portaria nº 139/2022, de 7 de julho de 2022.
+**Art. 4º** - Revogam-se as disposições em contrário, e em especial a [Portaria nº 139/2022](../../portarias/2022/portaria-139-2022.md), de 7 de julho de 2022.
 
 **Art. 5º** - Esta Portaria entra em vigor na data de sua publicação.
 
@@ -66,5 +66,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

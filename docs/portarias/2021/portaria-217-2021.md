@@ -88,9 +88,9 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-217-2021.pdf){ .md-button dow
 
 26. LARISSA FERNANDA DE LIMA RUIZ, ocupando o cargo de Enfermeira, Matricula n° 001/2009, relativo ao período aquisitivo de 22/01/2019 a 21/01/2020, a partir 16/11/2021 a 15/12/2021;
 
-27. Art. 2º A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
+**Art. 2º** A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
-28. Art. 3º Esta portaria entrará em vigor na data da sua publicação e/ou afixação, retroagindo seus efeitos a partir de 27 de setembro de 2021, revogando-se as disposições em contrário.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, retroagindo seus efeitos a partir de 27 de setembro de 2021, revogando-se as disposições em contrário.
 
 Prefeitura Municipal de Batayporã-MS, aos vinte e sete dias do mês de outubro do ano de dois mil e vinte e um.
 
@@ -101,5 +101,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

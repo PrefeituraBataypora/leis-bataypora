@@ -30,13 +30,13 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-118-2025.pdf){ .md-button dow
 **Portaria nº. 118, de 23 de abril de 2025.**
 { .centro }
 
-“Revoga a Portaria nº 46/2021.”
+“Revoga a [Portaria nº 46/2021](../../portarias/2021/portaria-46-2021.md).”
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo das atribuições lhe conferidas pela Legislação em vigor;
 
 **RESOLVE:**
 
-**Art. 1º** Revoga em todos os seus termos a Portaria nº. 46, de 18 de janeiro de 2021.
+**Art. 1º** Revoga em todos os seus termos a [Portaria nº. 46, de 18 de janeiro de 2021](../../portarias/2021/portaria-46-2021.md).
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -70,9 +70,9 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-169-2021.pdf){ .md-button dow
 
 17. MARIA CLARICE RIBEIRO MONTEIRO, ocupando o cargo de Agente Comunitário de Saúde, Matricula n° 032/2008 relativo ao período aquisitivo de 04/07/2020 a 03/07/2021, a partir 01/07/2021 a 30/07/2021;
 
-18. Art. 2º A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
+**Art. 2º** A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 
-19. Art. 3º Esta portaria entrará em vigor na data da sua publicação e/ou afixação, retroagindo seus efeitos a partir de 31 de maio de 2021, revogando-se as disposições em contrário.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, retroagindo seus efeitos a partir de 31 de maio de 2021, revogando-se as disposições em contrário.
 
 Prefeitura Municipal de Batayporã-MS., aos vinte e oito dias do mês de junho do ano de dois mil e vinte e um.
 
@@ -83,5 +83,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

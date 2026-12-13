@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-95-2024.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 02 (dois) anos, o afastamento concedido pela Portaria 89 de 06 de abril de 2022, para a servidora VANIA APARECIDA CAETANO, matricula nº 054/2014, a partir do dia 10/04/2024, atendendo ao requerimento da interessada, conforme protocolo nº 43394 de 08 de abril de 2024.
+**Art. 1º** Prorrogar por mais 02 (dois) anos, o afastamento concedido pela [Portaria 89 de 06 de abril de 2022](../../portarias/2022/portaria-89-2022.md), para a servidora VANIA APARECIDA CAETANO, matricula nº 054/2014, a partir do dia 10/04/2024, atendendo ao requerimento da interessada, conforme protocolo nº 43394 de 08 de abril de 2024.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

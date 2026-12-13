@@ -56,5 +56,5 @@ Luciane Caldeira de Oliveira
 Secretária Interina
 { .centro }
 
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

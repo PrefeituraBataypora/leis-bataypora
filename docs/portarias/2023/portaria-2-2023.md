@@ -38,22 +38,22 @@ Designa servidores para integrarem a Equipe de Apoio do Pregão da Prefeitura Mu
 
 **Art. 1º** Designar para atuar como PREGOEIRA, a servidora DEIZIANE BERNARDES DA SILVA, Matrícula nº 011/2016, ocupante de cargo efetivo do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
 
-**Art. 2º** Designar para atuar como PREGOEIRO SUBSTITUTO, o servidor JOÃO FELIPE BARBOSA PERLIN, Portaria nº 54/2022, ocupante do cargo em comissão do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
+**Art. 2º** Designar para atuar como PREGOEIRO SUBSTITUTO, o servidor JOÃO FELIPE BARBOSA PERLIN, [Portaria nº 54/2022](../../portarias/2022/portaria-54-2022.md), ocupante do cargo em comissão do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
 
 **Art. 3º** Designar, para atuarem como membros da equipe de apoio, os servidores abaixo descritos, pertencentes do quadro de pessoal da Prefeitura Municipal de Batayporã-MS.
 
 - Maria Anacleto Bueno da Silva, Matricula nº 019/2007;  
-- Gabriela Teles Sanches, Portaria nº 210/2021 - Fabiane Cristine Belasco, Matricula nº 044/2007;  
+- Gabriela Teles Sanches, [Portaria nº 210/2021](../../portarias/2021/portaria-210-2021.md) - Fabiane Cristine Belasco, Matricula nº 044/2007;  
 - Douglas Leite Pereira, Matricula nº 023/2014;  
 - Samira Peres Ibrahim, Matricula nº 064/2011;  
 - Larissa Rodrigues Sanches, Matricula nº 017/2009 e 024/2014;  
-- Emilly Eduarda Wruck De Andrade, Portaria nº 118/2022;  
+- Emilly Eduarda Wruck De Andrade, [Portaria nº 118/2022](../../portarias/2022/portaria-118-2022.md);  
 - Franciele de Souza Figueiredo Cantadori, Contrato nº 139/2021;  
 - Deysielle Alves da Rocha, Matricula nº 053/2011;  
 - Michel Gomes do Carmo, Matricula nº 049/2011;  
 - Maria de Lourdes Pereira Azuma, Matricula nº 712;  
 - Karine Leal Rodrigues dos Santos, Matricula nº 013/2011;  
-- Fabio Vinicius Santana de Mello, Portaria nº 55/2022.
+- Fabio Vinicius Santana de Mello, [Portaria nº 55/2022](../../portarias/2022/portaria-55-2022.md).
 
 **Parágrafo único.** - A equipe de apoio atuará nos pregões conforme disposto no Decreto nº. 016/2008, de 1º de março de 2008.
 
@@ -70,5 +70,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

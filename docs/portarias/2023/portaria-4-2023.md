@@ -57,4 +57,4 @@ VII. Gilmar Cesar Junior, membro titular.
 Batayporã-MS, 16 de janeiro de 2023 .  
 Publicado e afixado na forma da Lei.
 
-Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração e Finanças e Planejamento
+Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração Finanças e Planejamento

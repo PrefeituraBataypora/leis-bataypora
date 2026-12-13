@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-74-2023.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, em especial a portaria 210 de 05 de outubro de 2021.
+**Art. 3º** Revogam-se as disposições em contrário, em especial a [portaria 210 de 05 de outubro de 2021](../../portarias/2021/portaria-210-2021.md).
 
 **Art. 4º** Esta portaria entra em vigor a partir da data de sua publicação e/ou afixação, retroagindo seus efeitos a partir de 1º de abril de 2023.
 

@@ -32,7 +32,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-13-2023.pdf){ .md-button down
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais, expede a presente portaria;
 
-ESOLVE:
+**RESOLVE:**
 
 **Art. 1º** - Conceder férias regulamentares aos Servidores Públicos Municipais abaixo discriminados:
 
@@ -145,5 +145,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

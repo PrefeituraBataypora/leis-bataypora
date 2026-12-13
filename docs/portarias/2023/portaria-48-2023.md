@@ -58,4 +58,4 @@ CONSIDERANDO a [Lei Complementar nº. 55, de 21 de setembro de 2021](../../estat
 Batayporã-MS, 03 de março de 2023 .  
 Publicado e afixado na forma da Lei.
 
-Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração e Finanças e Planejamento
+Germino da Roz Silva Prefeito Municipal Gabriel Boffo da Rocha Secretário Municipal de Administração Finanças e Planejamento

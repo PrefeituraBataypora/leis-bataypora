@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-97-2023.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Nomear WESLEY WILLIAN DE ALMEIDA, inscrito no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº [omitido]/SSP/MS , para exercer o Cargo em Comissão de Assessor Técnico II, na Secretaria Municipal de Administração e Finanças e Planejamento, Símbolo CC4-01, a partir de 8 de maio de 2023.
+**Art. 1º** Nomear WESLEY WILLIAN DE ALMEIDA, inscrito no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº [omitido]/SSP/MS , para exercer o Cargo em Comissão de Assessor Técnico II, na Secretaria Municipal de Administração Finanças e Planejamento, Símbolo CC4-01, a partir de 8 de maio de 2023.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

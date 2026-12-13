@@ -40,7 +40,7 @@ Exonera servidora que especifica
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação, exoneração e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário e em especial a Portaria nº 192, de 22 de dezembro de 2023.
+**Art. 3º** Revogam-se as disposições em contrário e em especial a [Portaria nº 192, de 22 de dezembro de 2023](../../portarias/2023/portaria-192-2023.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação.
 

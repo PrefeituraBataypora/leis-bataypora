@@ -40,7 +40,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-17-2024.pdf){ .md-button down
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº 16/2022, de 12 de janeiro de 2022.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 16/2022](../../portarias/2022/portaria-16-2022.md), de 12 de janeiro de 2022.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação, com efeitos contados a partir de 1º de fevereiro de 2024.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

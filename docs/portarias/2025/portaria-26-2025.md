@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2025/portaria-26-2025.pdf){ .md-button down
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá as anotações devidas, obedecendo as normas legais.
 
-**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 03 de fevereiro de 2025, revogando-se as disposições em contrário, em especial a Portaria nº 153 de 10 de agosto de 2022.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 03 de fevereiro de 2025, revogando-se as disposições em contrário, em especial a [Portaria nº 153 de 10 de agosto de 2022](../../portarias/2022/portaria-153-2022.md).
 
 Prefeitura Municipal de Batayporã-MS, aos trinta dias do mês de janeiro de 2025.
 

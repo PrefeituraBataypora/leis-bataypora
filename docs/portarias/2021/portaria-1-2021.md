@@ -30,13 +30,13 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-1-2021.pdf){ .md-button downl
 **PORTARIA Nº. 1, DE 4 DE JANEIRO DE 2021.**
 { .centro }
 
-“Nomeia Secretário Municipal de Administração e Finanças e Planejamento que especifica.”
+“Nomeia Secretário Municipal de Administração Finanças e Planejamento que especifica.”
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo das atribuições lhe conferidas pela Legislação em vigor;
 
 **RESOLVE:**
 
-**Art. 1º** Nomear GABRIEL BOFFO DA ROCHA, inscrito no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº [omitido] SEJUSP/MS, para exercer o Cargo em Comissão de Secretário Municipal, na Secretaria Municipal de Administração e Finanças e Planejamento, com vencimentos previstos em Lei, a partir de primeiro de janeiro de 2021.
+**Art. 1º** Nomear GABRIEL BOFFO DA ROCHA, inscrito no CPF (MF) sob o nº [omitido], Cédula de Identidade RG nº [omitido] SEJUSP/MS, para exercer o Cargo em Comissão de Secretário Municipal, na Secretaria Municipal de Administração Finanças e Planejamento, com vencimentos previstos em Lei, a partir de primeiro de janeiro de 2021.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 

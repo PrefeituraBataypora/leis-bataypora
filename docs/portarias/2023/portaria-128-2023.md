@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-128-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Nomear FELIPE ALVES RODRIGUES, portador do CPF nº [omitido] e RG nº [omitido]/SSP/MS, para exercer o Cargo em Comissão de Assessor Técnico I na Secretaria Municipal de Administração e Finanças e Planejamento, Símbolo CC3-01, com vencimentos previstos em Lei, a partir de 1º de julho de 2023.
+**Art. 1º** Nomear FELIPE ALVES RODRIGUES, portador do CPF nº [omitido] e RG nº [omitido]/SSP/MS, para exercer o Cargo em Comissão de Assessor Técnico I na Secretaria Municipal de Administração Finanças e Planejamento, Símbolo CC3-01, com vencimentos previstos em Lei, a partir de 1º de julho de 2023.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

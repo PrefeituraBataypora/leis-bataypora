@@ -46,4 +46,4 @@ Germino da Roz Silva
 Prefeito Municipal
 { .centro }
 
-Publicado e afixado na forma da Lei. ​​​​​​​ ​​​​​​​ Gabriel Boffo da Rocha Secretário de Administração, Finanças e Planejamento
+Publicado e afixado na forma da Lei.  Gabriel Boffo da Rocha Secretário de Administração, Finanças e Planejamento

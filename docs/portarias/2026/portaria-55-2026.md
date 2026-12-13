@@ -38,7 +38,7 @@ Baixar: [PDF](../../baixar/portarias/2026/portaria-55-2026.pdf){ .md-button down
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá as anotações devidas, obedecendo as normas legais.
 
-**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 04 de março de 2026, revogando-se as disposições em contrário, em especial a Portaria nº 38 de 11 de fevereiro de 2022.
+**Art. 3º** Esta portaria entrará em vigor na data da sua publicação e/ou afixação, surtindo seus efeitos a partir de 04 de março de 2026, revogando-se as disposições em contrário, em especial a [Portaria nº 38 de 11 de fevereiro de 2022](../../portarias/2022/portaria-38-2022.md).
 
 Batayporã-MS., 02 de março de 2026.
 

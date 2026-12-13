@@ -65,5 +65,5 @@ Prefeito Municipal
 { .centro }
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

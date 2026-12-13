@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-82-2023.pdf){ .md-button down
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais;
 
-CONSIDERANDO a instauração do Processo de Sindicância, instaurado pela Portaria nº 219 de 28 de outubro de 2021;
+CONSIDERANDO a instauração do Processo de Sindicância, instaurado pela [Portaria nº 219 de 28 de outubro de 2021](../../portarias/2021/portaria-219-2021.md);
 
 CONSIDERANDO relatório final da CPPADS, na qual recomenda a instauração de Processo Administrativo;
 

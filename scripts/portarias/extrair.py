@@ -57,6 +57,28 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     return None
 
 
+def sem_titulo(arquivo, ini, fim, titulo):
+    """Republicação que saiu só com "REPUBLICADO POR INCORREÇÃO", sem o título da portaria (Câmara, edição 3079): o
+    texto dali até "Matéria enviada por", com o título da primeira publicação."""
+    a = re.match(r"\d+-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)
+    pgs = paginas((FONTES / (a if len(a) == 4 else "20" + a) / "texto" / f"{arquivo}.txt").read_text())
+    linhas = [l.strip() for p in range(ini, fim + 1) for l in pgs.get(p, [])]
+    linhas = [l for l in linhas if l and not LIXO.match(l)]
+    i = next((k for k, l in enumerate(linhas) if re.fullmatch(r"REPUBLICAD[AO] POR INCORREÇÃO\.?", l)), None)
+    if i is None:
+        return None
+    j = next((k for k in range(i, len(linhas)) if linhas[k].startswith("Matéria enviada por")), len(linhas))
+    return [titulo] + linhas[i + 1:j]
+
+
+def do_ano_seguinte(ano):
+    """Portarias do ano publicadas no ano seguinte (de 20/12/2022, publicadas em 17/01/2023)."""
+    for f in sorted((FONTES / str(int(ano) + 1) / "atos").glob("*.json")):
+        for a in json.loads(f.read_text())["atos"]:
+            if a["tipo"].strip().lower() == "portaria" and str(a.get("numero") or "").isdigit() and str(a.get("ano")) == ano:
+                yield f.stem, a
+
+
 def portarias(ano, mes):
     # "3394-07-11-2023.json"; as edições de 2021 têm o ano com 2 dígitos ("2924-02-09-21.json")
     arqs = set((FONTES / ano / "atos").glob(f"*-{mes}-{ano}*.json")) | set((FONTES / ano / "atos").glob(f"*-{mes}-{ano[2:]}.json"))

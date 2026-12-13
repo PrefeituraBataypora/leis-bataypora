@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-264-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 191, de 20 de dezembro de 2022, para o servidor JOÃO MARTINS DOS SANTOS, matricula nº 014/2002, lotado na Secretaria de Governo, a partir do dia 04 de janeiro de 2025 a 03 de janeiro de 2027 sem ônus para o Município, atendendo ao requerimento do interessado conforme protocolo nº 44867 de 18/12/2024.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 191, de 20 de dezembro de 2022](../../portarias/2022/portaria-191-2022.md), para o servidor JOÃO MARTINS DOS SANTOS, matricula nº 014/2002, lotado na Secretaria de Governo, a partir do dia 04 de janeiro de 2025 a 03 de janeiro de 2027 sem ônus para o Município, atendendo ao requerimento do interessado conforme protocolo nº 44867 de 18/12/2024.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

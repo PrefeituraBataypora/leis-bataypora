@@ -36,7 +36,7 @@ Exonera servidor que especifica
 
 **RESOLVE:**
 
-**Art. 1º** Exonerar FÁBIO VINICIUS SANTANA DE MELLO, inscrito no CPF nº [omitido], Cédula de Identidade RG nº [omitido]/SEJUSP/MS, do cargo em comissão de Assessor de Gestão em Compras, do Quadro da Secretaria Municipal de Administração e Finanças e Planejamento, a partir de 22 de março de 2024.
+**Art. 1º** Exonerar FÁBIO VINICIUS SANTANA DE MELLO, inscrito no CPF nº [omitido], Cédula de Identidade RG nº [omitido]/SEJUSP/MS, do cargo em comissão de Assessor de Gestão em Compras, do Quadro da Secretaria Municipal de Administração Finanças e Planejamento, a partir de 22 de março de 2024.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

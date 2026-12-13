@@ -54,5 +54,5 @@ João Nogueira Góz
 Secretário Interino
 { .centro }
 
-Secretaria Municipal de Administração e Finanças e Planejamento
+Secretaria Municipal de Administração Finanças e Planejamento
 { .centro }

@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-186-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 03 (três) anos, o afastamento concedido pela Portaria 245, de 17 de dezembro de 2021, para a servidora ROBERTA MARTINS DA SILVA CAIRES, matrícula nº 018/2011, a partir do dia 05/01/2024, atendendo ao requerimento da interessada , protocolado sob nº 42743, de 11/12/2023.
+**Art. 1º** Prorrogar por mais 03 (três) anos, o afastamento concedido pela [Portaria 245, de 17 de dezembro de 2021](../../portarias/2021/portaria-245-2021.md), para a servidora ROBERTA MARTINS DA SILVA CAIRES, matrícula nº 018/2011, a partir do dia 05/01/2024, atendendo ao requerimento da interessada , protocolado sob nº 42743, de 11/12/2023.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 

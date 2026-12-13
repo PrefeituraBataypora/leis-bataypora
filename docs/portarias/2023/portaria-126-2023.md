@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-126-2023.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Nomear a servidora MARIA DE LOURDES PEREIRA AZUMA, Matricula nº 712, para exercer o Cargo em Comissão de Diretora do Departamento de Tributos Municipais na Secretaria Municipal de Administração e Finanças e Planejamento, Símbolo CC2-01, com vencimentos previstos em Lei, a partir de 10 de julho de 2023.
+**Art. 1º** Nomear a servidora MARIA DE LOURDES PEREIRA AZUMA, Matricula nº 712, para exercer o Cargo em Comissão de Diretora do Departamento de Tributos Municipais na Secretaria Municipal de Administração Finanças e Planejamento, Símbolo CC2-01, com vencimentos previstos em Lei, a partir de 10 de julho de 2023.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

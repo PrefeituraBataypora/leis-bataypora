@@ -36,7 +36,7 @@ Baixar: [PDF](../../baixar/portarias/2023/portaria-33-2023.pdf){ .md-button down
 
 **Art. 1º** Exonerar a servidora SAMIRA PERES IBRAHIM, do cargo em Comissão de Assessor Especial III, na Secretaria Municipal de Obras, Desenvolvimento Econômico, Turismo e Meio Ambiente, a partir do dia 1º de fevereiro de 2023.
 
-**Art. 2º** Revogam-se as disposições em contrário, em especial a portaria 154 de 14 de maio de 2021.
+**Art. 2º** Revogam-se as disposições em contrário, em especial a [portaria 154 de 14 de maio de 2021](../../portarias/2021/portaria-154-2021.md).
 
 **Art. 3º** Esta portaria entra em vigor a partir da data de sua publicação e/ou afixação, retroagindo seus efeitos a partir de 1º de fevereiro de 2023.
 

@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-265-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Conceder a prorrogação do afastamento concedido pela Portaria 131, de 30 de junho de 2022, para o(a) servidor(a) ROSENILDA CORREA DA COSTA, matricula nº 003/2017, lotado(a) na Secretaria de Governo, a partir do dia 07 de janeiro de 2025 a 06 de janeiro de 2026 sem ônus para o Município, atendendo ao requerimento do(a) interessado(a) conforme protocolo nº 44868 de 18/12/2024.
+**Art. 1º** Conceder a prorrogação do afastamento concedido pela [Portaria 131, de 30 de junho de 2022](../../portarias/2022/portaria-131-2022.md), para o(a) servidor(a) ROSENILDA CORREA DA COSTA, matricula nº 003/2017, lotado(a) na Secretaria de Governo, a partir do dia 07 de janeiro de 2025 a 06 de janeiro de 2026 sem ônus para o Município, atendendo ao requerimento do(a) interessado(a) conforme protocolo nº 44868 de 18/12/2024.
 
 **Art. 2º** - A Diretoria do Departamento de Recursos Humanos, procederá às anotações devidas, obedecendo às normas legais.
 

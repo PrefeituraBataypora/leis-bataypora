@@ -43,7 +43,7 @@ Substitui membros da Equipe de Apoio do Pregão Eletrônico da Prefeitura Munici
 
 **RESOLVE:**
 
-**Art. 1º** Designar os servidores Leandro Henrique Pereira, Portaria nº 36/2022, e Letícia Maria Breguedo de Luna, Portaria nº 32/2021, ocupantes do quadro de cargos comissionados desta Prefeitura, para atuar como membros da Equipe de Apoio do Pregão Eletrônico da Prefeitura Municipal de Batayporã designada por meio da [Portaria nº. 41, de 16 de fevereiro de 2023](../../portarias/2023/portaria-41-2023.md), em substituição aos servidores Deysiele Alves da Rocha e Michel Gomes do Carmo.
+**Art. 1º** Designar os servidores Leandro Henrique Pereira, [Portaria nº 36/2022](../../portarias/2022/portaria-36-2022.md), e Letícia Maria Breguedo de Luna, [Portaria nº 32/2021](../../portarias/2021/portaria-32-2021.md), ocupantes do quadro de cargos comissionados desta Prefeitura, para atuar como membros da Equipe de Apoio do Pregão Eletrônico da Prefeitura Municipal de Batayporã designada por meio da [Portaria nº. 41, de 16 de fevereiro de 2023](../../portarias/2023/portaria-41-2023.md), em substituição aos servidores Deysiele Alves da Rocha e Michel Gomes do Carmo.
 
 **Art. 2º** Revogam-se as disposições em contrário.
 
@@ -58,5 +58,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

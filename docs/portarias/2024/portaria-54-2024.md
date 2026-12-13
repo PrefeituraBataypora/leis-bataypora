@@ -36,11 +36,11 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-54-2024.pdf){ .md-button down
 
 **RESOLVE:**
 
-**Art. 1º** Nomear FÁBIO VINICIUS SANTANA DE MELLO, inscrito no CPF nº [omitido], Cédula de Identidade RG nº [omitido]/SEJUSP/MS, para exercer o Cargo em Comissão de Assessor Especial de Apoio Técnico na Secretaria Municipal de Administração e Finanças e Planejamento, Símbolo CAE-02, com vencimentos previstos em Lei, a partir de 22 de março de 2024.
+**Art. 1º** Nomear FÁBIO VINICIUS SANTANA DE MELLO, inscrito no CPF nº [omitido], Cédula de Identidade RG nº [omitido]/SEJUSP/MS, para exercer o Cargo em Comissão de Assessor Especial de Apoio Técnico na Secretaria Municipal de Administração Finanças e Planejamento, Símbolo CAE-02, com vencimentos previstos em Lei, a partir de 22 de março de 2024.
 
 **Art. 2º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais inerentes a lotação e ou admissão de pessoal.
 
-**Art. 3º** Revogam-se as disposições em contrário, e em especial a Portaria nº 55, de 3 de março de 2022.
+**Art. 3º** Revogam-se as disposições em contrário, e em especial a [Portaria nº 55, de 3 de março de 2022](../../portarias/2022/portaria-55-2022.md).
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação e/ou afixação.
 
@@ -53,5 +53,5 @@ Prefeito Municipal
 Publicado e afixado na forma da Lei.
 
 Gabriel Boffo da Rocha  
-Secretário Municipal de Administração e Finanças e Planejamento
+Secretário Municipal de Administração Finanças e Planejamento
 { .centro }

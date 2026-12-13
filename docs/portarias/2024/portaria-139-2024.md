@@ -34,7 +34,7 @@ Baixar: [PDF](../../baixar/portarias/2024/portaria-139-2024.pdf){ .md-button dow
 
 **RESOLVE:**
 
-**Art. 1º** Prorrogar por mais 03(três) anos, o afastamento concedido pela portaria 165/2021, para a servidora Marli Valentim dos Santos Moura, matricula nº 008/2014, a partir do dia 14/06 /2024, atendendo ao requerimento da interessada, conforme protocolo nº 43804 de 06 de junho de 2024.
+**Art. 1º** Prorrogar por mais 03(três) anos, o afastamento concedido pela [portaria 165/2021](../../portarias/2021/portaria-165-2021.md), para a servidora Marli Valentim dos Santos Moura, matricula nº 008/2014, a partir do dia 14/06 /2024, atendendo ao requerimento da interessada, conforme protocolo nº 43804 de 06 de junho de 2024.
 
 **Art. 2º** A Diretoria do Departamento de Recursos Humanos procederá às anotações devidas, obedecendo às normas legais.
 
