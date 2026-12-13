@@ -73,7 +73,7 @@ Baixar: [PDF](../baixar/lei-organica/lei-organica.pdf){ .md-button download="lei
     | &emsp;&emsp;Seção II | DOS SERVIDORES PÚBLICOS MUNICIPAIS | [167](#art-167) a [174](#art-174) |
     | &emsp;&emsp;Seção III | DAS INFORMAÇÕES, DO DIREITO DE PETIÇÃO E DAS CERTIDÕES | [175](#art-175) |
     | TÍTULO II | DAS DISPOSIÇÕES ORGANIZACIONAIS TRANSITÓRIAS | [1](#adct-art-1) a [17](#adct-art-17) |
-    | **[Emendas](#emenda-001-1990)** | **Emendas à Lei Orgânica** (as de 1990 a 2002 publicadas no PDF; a [nº 001/2025](#emenda-001-2025), no Diário Oficial) | |
+    | **[Emendas](#emenda-001-1990)** | **Emendas à Lei Orgânica** (as de 1990 a 2002 publicadas no PDF; as nºs [001/2022](#emenda-001-2022), [001/2023](#emenda-001-2023), [001/2025](#emenda-001-2025), [002/2026](#emenda-002-2026) e [001/2026](#emenda-001-2026), no Diário Oficial) | |
 
 **LEI ORGÂNICA DO MUNICÍPIO DE BATAYPORÃ**
 { .centro }
@@ -439,6 +439,10 @@ I - elaborar seu Regimento Interno:
 II - dispor sobre sua organização, funcionamento, política, e criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
 III - resolver definitivamente sobre convênios, consórcios ou acordos que acarretem encargos ou compromissos gravosos ao patrimônio municipal;
+{ .revogado }
+
+!!! danger "Inciso revogado"
+    Revogado pela [Emenda nº 002/2026, art. 3º](#emenda-002-2026).
 
 IV - autorizar o Prefeito e o Vice-Prefeito a se ausentarem do Município, quando a ausência exceder a quinze dias;
 
@@ -582,10 +586,12 @@ II - para tratar de interesses particulares, desde que o período de licença n�
 
 ### SEÇÃO IV — DAS REUNIÕES { .centro }
 
-**Art. 19.** A Câmara Municipal reunir-se-á, ordinariamente, em sessão legislativa anual, de quinze de fevereiro a trinta de junho e de primeiro de agosto a quinze de dezembro.
+**Art. 19.** A Câmara Municipal reunir-se-á, ordinariamente, em sessão legislativa anual, de primeiro de fevereiro a quinze de julho e de primeiro de agosto a vinte de dezembro.
 { #art-19 }
 
 !!! info "Redação dada por emenda"
+    Caput com redação dada pela [Emenda nº 001/2022, art. 1º](#emenda-001-2022), com efeitos a partir de janeiro de 2023. A redação anterior era: "Art. 19. A Câmara Municipal reunir-se-á, ordinariamente, em sessão legislativa anual, de quinze de fevereiro a trinta de junho e de primeiro de agosto a quinze de dezembro."
+
     § 4º com redação dada pela [Emenda nº 007/2002, art. 6º](#emenda-007-2002).
 
 § 1º - As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subseqüente quando recaírem aos sábados, domingos e feriados.
@@ -1109,25 +1115,58 @@ Parágrafo único - Os secretários ou diretores são solidariamente responsáve
 
 ### SEÇÃO V — DA PROCURADORIA GERAL DO MUNICÍPIO { .centro }
 
-**Art. 52.** A Procuradoria Geral do Município é a instituição que representa, como advocacia geral, o Município judicial e extrajudicialmente, cabendo-lhe, nos temos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+**Art. 52.** A Procuradoria Geral do Município é instituição essencial à Administração Pública Municipal, que representa, o Munícipio de Batayporã judicialmente e extrajudicial, cabendo-lhe para tanto a defesa dos direitos e interesses do Município de Batayporã, na área judicial e administrativa, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
 { #art-52 }
 
-§ 1º - A Procuradoria Geral do Município tem por chefe o Procurador Geral do Município, nomeado pelo Prefeito dentre integrantes da carreira de Procurador Municipal, maiores de trinta e cinco anos, após aprovação de seu nome pela maioria absoluta dos membros da Câmara Municipal, para mandato de dois anos, permitida a recondução.
+!!! info "Redação dada pela Emenda nº 002/2026"
+    Redação dada pela [Emenda nº 002/2026, art. 1º](#emenda-002-2026). A redação anterior era:
 
-§ 2º - A destituição do Procurador Geral do Município pelo Prefeito deverá ser precedida de autorização da maioria absoluta da Câmara Municipal.
+    "Art. 52. A Procuradoria Geral do Município é a instituição que representa, como advocacia geral, o Município judicial e extrajudicialmente, cabendo-lhe, nos temos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
 
-§ 3º - O Procurador Geral do Município poderá ser destituído pela maioria absoluta da Câmara Municipal, na forma da lei complementar respectiva.
+    § 1º - A Procuradoria Geral do Município tem por chefe o Procurador Geral do Município, nomeado pelo Prefeito dentre integrantes da carreira de Procurador Municipal, maiores de trinta e cinco anos, após aprovação de seu nome pela maioria absoluta dos membros da Câmara Municipal, para mandato de dois anos, permitida a recondução.
 
-**Art. 53.** O ingresso na carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos, assegurada a participação da subseção de Nova Andradina, da ordem dos advogados do Brasil em sua realização e observada, nas nomeações, a ordem de classificação.
+    § 2º - A destituição do Procurador Geral do Município pelo Prefeito deverá ser precedida de autorização da maioria absoluta da Câmara Municipal.
+
+    § 3º - O Procurador Geral do Município poderá ser destituído pela maioria absoluta da Câmara Municipal, na forma da lei complementar respectiva."
+
+§ 1º. A Procuradoria Geral do Município tem por chefe o Procurador Geral do Município (PGM), nomeado pelo Prefeito, dentre os Procuradores efetivos da carreira e estáveis.
+
+§ 2º. Incumbe ao Procurador Geral do Município, dentre suas atribuições, que serão fixadas por Lei Complementar, assessorar o Chefe do Poder Executivo Municipal em assuntos de natureza jurídica, elaborando pareceres, estudos ou propondo normas, medidas e diretrizes;
+
+§ 3º. O Município é citado e intimado nas causas em que seja interessado, na condição de autor, réu, assistente, oponente, recorrente ou recorrido, somente na pessoa do Prefeito ou do Procurador Geral do Município;
+
+§ 4º. Os Procuradores Municipais efetivos não carecerão de instrumento de mandato ad judicia (procuração), para a representação do Município de Batayporã, tanto judicial como extrajudicialmente.
+
+**Art. 53.** Lei complementar disporá sobre a organização, as atribuições e o funcionamento da Procuradoria-Geral do Município e sobre o Estatuto dos Procuradores do Município, com observância do seguinte:
 { #art-53 }
 
-**Art. 54.** Incumbe o Município à Procuradoria a manutenção do serviço público de assistência jurídica plena, que deverá ser prestada gratuitamente às pessoas e entidades sem recursos para prover, por seus próprios meios, a defesa de seus direitos.
+!!! info "Redação dada pela Emenda nº 002/2026"
+    Redação dada pela [Emenda nº 002/2026, art. 1º](#emenda-002-2026). A redação anterior era:
+
+    "Art. 53. O ingresso na carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos, assegurada a participação da subseção de Nova Andradina, da ordem dos advogados do Brasil em sua realização e observada, nas nomeações, a ordem de classificação."
+
+I - ingresso nos cargos iniciais da carreira de Procurador do Município, por concurso público de provas ou de provas e títulos, realizado perante comissão composta por servidores municipais, sob a Presidência do Procurador Geral, caso não haja impedimento deste, assegurada a participação da Ordem dos Advogados do Brasil na sua realização e observada à ordem de classificação nas nomeações;
+
+II - irredutibilidade de vencimentos, observados, quanto à remuneração, o artigo 37, XI, primeira parte;
+
+III - prerrogativas inerentes à advocacia, podendo requisitar, de qualquer órgão da Administração, informações, esclarecimentos e diligências necessárias ao cumprimento de suas funções;
+
+**Art. 54.** A Procuradoria Geral oficiará obrigatoriamente no controle interno da legalidade dos atos do Poder Executivo e exercerá a defesa dos interesses legítimos do Município.
 { #art-54 }
 
+!!! info "Redação dada pela Emenda nº 002/2026"
+    Redação dada pela [Emenda nº 002/2026, art. 1º](#emenda-002-2026). A redação anterior era:
+
+    "Art. 54. Incumbe o Município à Procuradoria a manutenção do serviço público de assistência jurídica plena, que deverá ser prestada gratuitamente às pessoas e entidades sem recursos para prover, por seus próprios meios, a defesa de seus direitos."
+
 **Art. 55.** O Município, para garantir os serviços públicos de assistência jurídica plena, além de utilizar os seus próprios recursos, poderá manter convênios com os departamentos jurídicos ou escritórios-modelos existentes nas faculdades de direito e nas entidades sem fins lucrativos, que tenham sido criados para esta finalidade.
-{ #art-55 }
+{ #art-55 .revogado }
+
+!!! danger "Artigo revogado"
+    Revogado pela [Emenda nº 002/2026, art. 2º](#emenda-002-2026).
 
 Parágrafo único - Será definida por lei, a dotação orçamentária específica destinada à organização e manutenção dos serviços de assistência jurídica.
+{ .revogado }
 
 ### SEÇÃO VI — DA GUARDA MUNICIPAL { .centro }
 
@@ -1420,6 +1459,24 @@ b) com os dispositivos do texto da proposta ou do projeto de lei.
 § 8º - Aplicam-se aos projetos e propostas mencionadas neste artigo, no que não contrariar o disposto nesta subseção, as demais normas relativas ao processo legislativo.
 
 § 9º - Os recursos que, em decorrência de veto, emenda ou rejeição de proposta do orçamento anual, ficarem sem despesas correspondentes, poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
+
+**Art. 74-A.** O Projeto de Lei Orçamentária Anual, contará com a dotação específica para atendimento de programações decorrentes de Emendas Individuais, aos Parlamentares do Município com a reserva de 2,0 % (dois por cento) da receita corrente líquida – RCL do exercício anterior ao encaminhamento do projeto, observando que a metade desse percentual será destinada a ações e serviços públicos de saúde.
+{ #art-74-a }
+
+!!! info "Redação dada pela Emenda nº 001/2023"
+    Redação dada pela [Emenda nº 001/2023, art. 1º](#emenda-001-2023). Os arts. 74-A a 74-G não estão no texto da Lei Orgânica publicado pela prefeitura. Aqui aparecem só os três que a Emenda nº 001/2023 transcreve; os arts. 74-B, 74-D, 74-E e 74-F e eventuais parágrafos não foram localizados. Publicações da Câmara citam como origem da emenda impositiva a Emenda à Lei Orgânica nº 008, de 10 de junho de 2019.
+
+**Art. 74-C.** Fica obrigatória a execução orçamentária e financeira das programações a que se refere o artigo 74-A, em montante correspondente a 2,0% (dois por cento) da receita corrente líquida realizada no exercício anterior, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no parágrafo 9º do artigo 165 da Constituição Federal.
+{ #art-74-c }
+
+!!! info "Redação dada pela Emenda nº 001/2023"
+    Redação dada pela [Emenda nº 001/2023, art. 1º](#emenda-001-2023).
+
+**Art. 74-G.** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no artigo 74-C, até o limite de 1,0% (um por cento) da receita corrente líquida no exercício anterior
+{ #art-74-g }
+
+!!! info "Redação dada pela Emenda nº 001/2023"
+    Redação dada pela [Emenda nº 001/2023, art. 1º](#emenda-001-2023).
 
 **Art. 75.** São vedados:
 { #art-75 }
@@ -2028,8 +2085,11 @@ III - estímulo aos pais e às organizações sociais para formação moral, cí
 
 IV - colaboração com as entidades assistenciais que visem à proteção e educação da criança.
 
-**Art. 158.** Fica isento de pagamento do IPTU todas as pessoas aposentadas que residem na cidade e que possuem apenas um imóvel urbano, cuja área construída não ultrapasse a cinqüenta metros quadrados, e que tenham uma renda familiar que não ultrapasse a um salário mínimo mensal.
+**Art. 158.** É isento do pagamento do Imposto Predial e Territorial Urbano — IPTU o idoso que resida no Município e possua apenas um imóvel urbano destinado à sua residência, observados os requisitos, critérios e limites definidos em lei complementar municipal, respeitadas as normas de Direito Financeiro aplicáveis à espécie.
 { #art-158 }
+
+!!! info "Redação dada pela Emenda nº 001/2026"
+    Redação dada pela [Emenda nº 001/2026, art. 1º](#emenda-001-2026). A redação anterior era: "Art. 158. Fica isento de pagamento do IPTU todas as pessoas aposentadas que residem na cidade e que possuem apenas um imóvel urbano, cuja área construída não ultrapasse a cinqüenta metros quadrados, e que tenham uma renda familiar que não ultrapasse a um salário mínimo mensal."
 
 ## CAPÍTULO VI — DA ADMINISTRAÇÃO PÚBLICA { .centro }
 
@@ -2437,7 +2497,7 @@ Batayporã, MS, 5 de abril de 1990
 # EMENDAS À LEI ORGÂNICA { .centro }
 
 !!! note "Sobre esta seção"
-    Emendas publicadas no fim do PDF da Lei Orgânica, transcritas e conferidas com as imagens das páginas. O texto que cada emenda dá à Lei Orgânica aparece em destaque (no PDF, em itálico).
+    As emendas de 1990 a 2002 estão no fim do PDF da Lei Orgânica e foram transcritas e conferidas com as imagens das páginas. O texto que cada emenda dá à Lei Orgânica aparece em destaque (no PDF, em itálico). As de 2022 em diante foram transcritas do Diário Oficial.
 
 ## EMENDA Nº 001/1990, DE 17 DE ABRIL DE 1990 { #emenda-001-1990 .centro }
 
@@ -2980,6 +3040,86 @@ Revisão:
 Profº. Antonio Carlos Braz  
 Diretor Executivo
 
+## EMENDA Nº 001/2022, DE 28 DE NOVEMBRO DE 2022 { #emenda-001-2022 .centro }
+
+!!! info "Publicação"
+    Esta emenda não está no PDF da Lei Orgânica publicado pela prefeitura; foi transcrita do Diário Oficial dos Municípios (Assomasul): [nº 3236, de 14/12/2022, págs. 327 a 328](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76483/3236---14-12-22.pdf#page=327){ target="_blank" rel="noopener" }. O título no Diário é "Emenda Modificativa nº 001/2022 a Lei Orgânica do Município de Batayporã/MS".
+
+“Modifica o caput do artigo 19, da Lei Orgânica do Município de Batayporã, e dá outras providências”.
+
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE BATAYPORÃ, Estado de Mato Grosso do Sul, nos termos do [art. 25](#art-25), § 2º, da Lei Orgânica do Município, promulga a seguinte Emenda à Lei Orgânica do município de Batayporã-MS.
+
+**Art. 1º.** O caput do [artigo 19](#art-19) da Lei Orgânica do Município de Batayporã-MS, modificada, passa a vigorar com a seguinte redação:
+
+> Art. 19. A Câmara Municipal reunir-se-á, ordinariamente, em sessão legislativa anual, de primeiro de fevereiro a quinze de julho e de primeiro de agosto a vinte de dezembro.
+
+**Art. 2º.** Esta Emenda à Lei Orgânica Municipal entrará em vigor na data de sua publicação, produzindo efeitos a partir de janeiro de 2023, revogadas as disposições em contrário.
+
+Plenário das Deliberações “Erberto Flauzino de Oliveira”, em 28 de novembro de 2022.
+
+JUSTIFICATIVA: A medida vem ao encontro do momento de protagonismo vivenciado pelo Legislativo na discussão de matérias de grande importância para o município de Batayporã/MS. No mais, verificamos que a não realização de reuniões no período de janeiro a fevereiro, bem como no mês de julho prejudica o desenvolvimento das atividades parlamentares, embora os vereadores trabalhem ininterruptamente em todos os dias do ano e a Câmara permaneça aberta e em trabalho normal por meio dos servidores.
+
+**João Paulo da Silva Souza**  
+Ver. Presidente
+{ .centro }
+
+**João Carlos de Souza**  
+Ver. Vice-Presidente
+{ .centro }
+
+**José Henrique Pereira de Moraes**  
+Ver. 1º Secretário
+{ .centro }
+
+**Vanderley Rodrigues Pedroso**  
+Ver. 2º Secretário
+{ .centro }
+
+## EMENDA Nº 001/2023, DE 29 DE MAIO DE 2023 { #emenda-001-2023 .centro }
+
+!!! info "Publicação"
+    Esta emenda não está no PDF da Lei Orgânica publicado pela prefeitura; foi transcrita do Diário Oficial dos Municípios (Assomasul): [nº 3367, de 23/06/2023, pág. 43](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87357/3367---23-06-2023.pdf#page=43){ target="_blank" rel="noopener" }. O título no Diário é "Emenda Modificativa a Lei Orgânica do Município de Batayporã/MS. nº 001/2023".
+
+**Autoria:** João Carlos de Souza, João Paulo da Silva Souza, José Henrique Pereira de Moraes e Vanderley Rodrigues Pedroso.
+
+“Altera a Lei Orgânica do município de Batayporã/MS, alterando os artigos 74-A, 74C e 74-G, instituindo e regulamento a EMENDA IMPOSITIVA AO ORÇAMENTO MUNICIPAL, e dá outras providências”.
+
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE BATAYPORÃ, Estado de Mato Grosso do Sul, nos termos do [art. 25](#art-25), § 2º, da Lei Orgânica do Município, promulga a seguinte Emenda à Lei Orgânica do município de Batayporã-MS.
+
+**Art. 1º.** Os artigos [74-A](#art-74-a), [74-C](#art-74-c) e [74-G](#art-74-g) da Lei Orgânica do Município de Batayporã-MS, modificadas, passam a vigorar com a seguinte redação:
+
+> Art. 74-A. O Projeto de Lei Orçamentária Anual, contará com a dotação específica para atendimento de programações decorrentes de Emendas Individuais, aos Parlamentares do Município com a reserva de 2,0 % (dois por cento) da receita corrente líquida – RCL do exercício anterior ao encaminhamento do projeto, observando que a metade desse percentual será destinada a ações e serviços públicos de saúde.
+>
+> (...)
+>
+> Art. 74-C. Fica obrigatória a execução orçamentária e financeira das programações a que se refere o artigo 74-A, em montante correspondente a 2,0% (dois por cento) da receita corrente líquida realizada no exercício anterior, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no parágrafo 9º do artigo 165 da Constituição Federal.
+>
+> (...)
+>
+> Art. 74-G. Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no artigo 74-C, até o limite de 1,0% (um por cento) da receita corrente líquida no exercício anterior
+
+**Art. 2º.** Esta Emenda à Lei Orgânica Municipal entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Plenário das Deliberações “Erberto Flauzino de Oliveira”, em 29 de maio de 2023
+
+JUSTIFICATIVA: A Proposta de Emenda a Lei Orgânica do município de Batayporã - MS, visa a formalização da Emenda Impositiva Municipal no Orçamento Público, aprovado todos os anos por esta augusta casa de leis, dando maior participação e fiscalização deste poder legislativo junto ao orçamento público, credenciando a nós representantes do povo, a legitimidade em legislar é fiscalizar as atribuições conferidas a nós e previstas em nossa constituição, no qual os recursos públicos sejam aplicados em prol dos anseios de nossa sociedade.
+
+Vale salientar que esta proposta tem como finalidade melhorar e auxiliar a Administração Pública Municipal, conforme já e notórios e praticado nessa casa e em outras unidades legislativas pelo país o emprego das emendas impositivas municipais, proporcionando um elo de participação da comunidade no orçamento público, aproximando nossos respectivos mandatos de nossas bases e dos anseios sociais e econômicos para desenvolvimento e geração de emprego a nossa gente.
+
+Diante da Emenda Constitucional nº 126/2022 aumentou de 1,2% para 2,0% (dois por cento) o limite para as emendas obrigatórias sobre a lei orçamentária anual, esse aumento, contudo, valerá somente no orçamento de 2024.
+
+Todavia, a partir de 2024, a receita-base será a do ano que antecede o da proposta orçamentária, vale dizer, que as emendas impositivas de 2024 estarão limitadas em 2% da receita corrente liquida do exercício financeiro de 2022.
+
+Diante da relevância da matéria, espero contar com o apoiamento dos nobres pares, para APROVAÇÃO, desta emenda bem como o cumprimento legal deste dispositivo.
+
+Para tanto, propomos a referida Emenda à Lei Orgânica desta municipalidade.
+
+Plenário das Deliberações “Erberto Flauzino de Oliveira”, em 23 de maio de 2023.
+
+**João Paulo da Silva Souza**  
+Vereador Presidente
+{ .centro }
+
 ## EMENDA Nº 001/2025, DE 15 DE SETEMBRO DE 2025 { #emenda-001-2025 .centro }
 
 !!! info "Publicação"
@@ -3004,3 +3144,91 @@ Plenário das Deliberações “Erberto Flauzino de Oliveira”, em 15 de setemb
 
 Fabio Vinicius Santana de Mello  
 Vereador
+
+## EMENDA Nº 002/2026, DE 30 DE SETEMBRO DE 2026 { #emenda-002-2026 .centro }
+
+!!! info "Publicação"
+    Esta emenda não está no PDF da Lei Orgânica publicado pela prefeitura; foi transcrita do Diário Oficial dos Municípios (Assomasul): [nº 4191, de 02/10/2026, pág. 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154059/4191---02-10-2026.pdf#page=46){ target="_blank" rel="noopener" }.
+
+Altera os artigos 52, 53, 54 e revoga o artigo 55 e inciso III, do artigo 13, da Lei Orgânica Municipal, e dá outras providências.
+
+A MESA DIRETORA DA CÂMARA MUNICIPAL DE BATAYPORÃ, Estado de Mato Grosso do Sul, no uso das atribuições que lhe conferem o artigo 29, caput, da Constituição Federal e o [artigo 25](#art-25), § 2º, da Lei Orgânica do Município de Batayporã, PROMULGA a seguinte Emenda à Lei Orgânica:
+
+**Art. 1º.** Os arts. [52](#art-52), [53](#art-53) e [54](#art-54) da Lei Orgânica Municipal passam a vigorar com as seguintes redações:
+
+> “Art. 52. A Procuradoria Geral do Município é instituição essencial à Administração Pública Municipal, que representa, o Munícipio de Batayporã judicialmente e extrajudicial, cabendo-lhe para tanto a defesa dos direitos e interesses do Município de Batayporã, na área judicial e administrativa, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+>
+> § 1º. A Procuradoria Geral do Município tem por chefe o Procurador Geral do Município (PGM), nomeado pelo Prefeito, dentre os Procuradores efetivos da carreira e estáveis.
+>
+> § 2º. Incumbe ao Procurador Geral do Município, dentre suas atribuições, que serão fixadas por Lei Complementar, assessorar o Chefe do Poder Executivo Municipal em assuntos de natureza jurídica, elaborando pareceres, estudos ou propondo normas, medidas e diretrizes;
+>
+> § 3º. O Município é citado e intimado nas causas em que seja interessado, na condição de autor, réu, assistente, oponente, recorrente ou recorrido, somente na pessoa do Prefeito ou do Procurador Geral do Município;
+>
+> § 4º. Os Procuradores Municipais efetivos não carecerão de instrumento de mandato ad judicia (procuração), para a representação do Município de Batayporã, tanto judicial como extrajudicialmente.
+>
+> Art. 53. Lei complementar disporá sobre a organização, as atribuições e o funcionamento da Procuradoria-Geral do Município e sobre o Estatuto dos Procuradores do Município, com observância do seguinte:
+>
+> I - ingresso nos cargos iniciais da carreira de Procurador do Município, por concurso público de provas ou de provas e títulos, realizado perante comissão composta por servidores municipais, sob a Presidência do Procurador Geral, caso não haja impedimento deste, assegurada a participação da Ordem dos Advogados do Brasil na sua realização e observada à ordem de classificação nas nomeações;
+>
+> II - irredutibilidade de vencimentos, observados, quanto à remuneração, o artigo 37, XI, primeira parte;
+>
+> III - prerrogativas inerentes à advocacia, podendo requisitar, de qualquer órgão da Administração, informações, esclarecimentos e diligências necessárias ao cumprimento de suas funções;
+>
+> Art. 54. A Procuradoria Geral oficiará obrigatoriamente no controle interno da legalidade dos atos do Poder Executivo e exercerá a defesa dos interesses legítimos do Município.” (NR)
+
+**Art. 2º.** Revoga-se o [artigo 55](#art-55) da Lei Orgânica Municipal.
+
+**Art. 3º.** Revoga-se o Inciso III, do [artigo 13](#art-13), da Lei Orgânica Municipal.
+
+**Art. 4.** Esta Emenda à Lei Orgânica Municipal entra em vigor na data de sua publicação.
+
+Câmara Municipal de Batayporã, 30 de Setembro de 2026.
+
+**Fabio Vinicius Santana de Mello**  
+Vereador Presidente
+{ .centro }
+
+**Marcos da Silva Sãovesso**  
+Vereador Vice Presidente
+{ .centro }
+
+**João Paulo da Silva Souza**  
+Vereador 1º Secretário
+{ .centro }
+
+**Andrea Cruz**  
+Vereadora 2º Secretária
+{ .centro }
+
+## EMENDA Nº 001/2026, DE 23 DE OUTUBRO DE 2026 { #emenda-001-2026 .centro }
+
+!!! info "Publicação"
+    Esta emenda não está no PDF da Lei Orgânica publicado pela prefeitura; foi transcrita do Diário Oficial dos Municípios (Assomasul): [nº 4207, de 27/10/2026, págs. 44 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/155293/4207---27-10-2026.pdf#page=44){ target="_blank" rel="noopener" }. O texto publicado diz que os vereadores "apresentam a seguinte Proposta de Emenda", mas o veto ao Projeto de Lei nº 010/2026, publicado no [nº 4223, de 19/11/2026, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/156739/4223---19-11-2026.pdf#page=48){ target="_blank" rel="noopener" }, trata a emenda como já em vigor.
+
+“Altera o art. 158 da Lei Orgânica do Município de Batayporã, para suprimir os requisitos objetivos de área construída e renda familiar do texto constitucional municipal e remeter à Lei Complementar a definição dos requisitos e critérios da isenção de IPTU ao idoso”
+
+Os vereadores FABIO VINICIUS SANTANA DE MELLO, MARCOS DA SILVA SÃOVESSO, JOÃO PAULO DA SILVA SOUZA e ANDREA CRUZ, representando no mínimo 1/3 (um terço) dos membros da Câmara Municipal de Batayporã, Estado de Mato Grosso do Sul, no uso das atribuições que lhes são conferidas pelo [Artigo 25](#art-25), caput, da Lei Orgânica Municipal, apresentam a seguinte Proposta de Emenda à Lei Orgânica:
+
+**Art. 1º** O [Artigo 158](#art-158) da Lei Orgânica do Município de Batayporã-MS passa a vigorar com a seguinte redação:
+
+> “Art. 158 — É isento do pagamento do Imposto Predial e Territorial Urbano — IPTU o idoso que resida no Município e possua apenas um imóvel urbano destinado à sua residência, observados os requisitos, critérios e limites definidos em lei complementar municipal, respeitadas as normas de Direito Financeiro aplicáveis à espécie.”
+
+**Art. 2º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
+
+Plenário das Deliberações, Erberto Flauzino de Oliveira, 23 de outubro de 2026.
+
+**Fabio Vinicius Santana de Mello**  
+Vereador
+{ .centro }
+
+**Marcos da Silva Sãovesso**  
+Vereador
+{ .centro }
+
+**João Paulo da Silva Souza**  
+Vereador
+{ .centro }
+
+**Andrea Cruz**  
+Vereadora
+{ .centro }
