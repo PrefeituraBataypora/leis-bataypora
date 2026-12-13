@@ -11,6 +11,7 @@ publicacao:
     data: 2022-08-29
     paginas: "pág. 31"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72315/3165---29-08-22.pdf#page=31"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3165, de 29/08/2022, pág. 31.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3165, de 29/08/2022, pág. 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72315/3165---29-08-22.pdf#page=31){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

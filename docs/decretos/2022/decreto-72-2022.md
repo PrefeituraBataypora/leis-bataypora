@@ -5,6 +5,19 @@ ementa: "Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 072.2022-SERVIDORES CEDIDOS AO ESTADO MS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3216
+    data: 2022-11-16
+    paginas: "pág. 90"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=90"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3217
+    data: 2022-11-17
+    paginas: "pág. 58"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75282/3217---17-11-22.pdf#page=58"
 hide:
   - toc
 ---
@@ -13,11 +26,14 @@ hide:
 
 > Coloca servidores à disposição do Estado de Mato Grosso do Sul e dá outras providencias.
 
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3216, de 16/11/2022, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=90){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3217, de 17/11/2022, pág. 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75282/3217---17-11-22.pdf#page=58){ target="_blank" rel="noopener" }.
+
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
-!!! info "Republicação"
-    Republicação por incorreção do extrato do decreto, corrigindo no art. 1º a servidora cedida de Luciana Pereira de Lima (Contrato 167/2021) para Ana Rosa Gonçalves (Contrato 209/2022). Data da republicação não informada no arquivo.
+!!! info "Republicação (17/11/2022)"
+    Republicação por incorreção do extrato do decreto, corrigindo no art. 1º a servidora cedida de Luciana Pereira de Lima (Contrato 167/2021) para Ana Rosa Gonçalves (Contrato 209/2022).
 
 Baixar: [PDF](../../baixar/decretos/2022/decreto-72-2022.pdf){ .md-button download="decreto-72-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-72-2022.docx){ .md-button download="decreto-72-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-72-2022.txt){ .md-button download="decreto-72-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-72-2022.md.txt){ .md-button download="decreto-72-2022.md" }
 

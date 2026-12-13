@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a composição do Conselho Municipal de Acompanhamento e 
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 079.2022-COMPOSIÇÃO DIRETORIA CONSELHO CACS FUNDEB- LEI N. 1251.2021.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3240
+    data: 2022-12-20
+    paginas: "págs. 50 a 51"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76808/3240---20-12-22.pdf#page=50"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 79/2022
 
 > Dispõe sobre a composição do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3240, de 20/12/2022, págs. 50 a 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76808/3240---20-12-22.pdf#page=50){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

@@ -11,6 +11,7 @@ publicacao:
     data: 2022-08-29
     paginas: "pág. 31"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72315/3165---29-08-22.pdf#page=31"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Dispõe sobre Luto Oficial e Ponto facultativo nas repartições públicas municipais de Batayporã-MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3165, de 29/08/2022, pág. 31.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3165, de 29/08/2022, pág. 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72315/3165---29-08-22.pdf#page=31){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-61-2022/decreto-61-2022.pdf), e **ainda em revisão**.

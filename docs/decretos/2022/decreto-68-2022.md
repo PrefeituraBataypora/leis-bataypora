@@ -11,6 +11,7 @@ publicacao:
     data: 2022-10-17
     paginas: "págs. 35 a 36"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=35"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3196, de 17/10/2022, págs. 35 a 36.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3196, de 17/10/2022, págs. 35 a 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=35){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

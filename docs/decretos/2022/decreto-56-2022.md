@@ -5,6 +5,13 @@ ementa: "Integra na zona urbana do município de Batayporã a área que especifi
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 056.2022-URBANIZAÇÃO DE AREA URBANA-ACPLAN-DIVA DE SOUZA ARRUDA E OUTROS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3146
+    data: 2022-08-02
+    paginas: "pág. 33"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=33"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 56/2022
 
 > Integra na zona urbana do município de Batayporã a área que especifica, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3146, de 02/08/2022, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

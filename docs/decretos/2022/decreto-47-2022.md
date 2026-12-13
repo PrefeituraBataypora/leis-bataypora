@@ -5,6 +5,13 @@ ementa: "Cancela empenhos não processados, que constam em restos a pagar, e dá
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 047.2022-CANCELAMENTO DE RESTOS A PAGAR-PMB.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3146
+    data: 2022-08-02
+    paginas: "pág. 32"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=32"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 47/2022
 
 > Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3146, de 02/08/2022, pág. 32](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=32){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

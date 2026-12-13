@@ -5,6 +5,13 @@ ementa: "Nomeia a Equipe Técnica – ET, responsável pelo Monitoramento do Pla
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 059.2022-EQUIPE TÉCNICA PLANO MUNICIPAL DE EDUCAÇÃO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3160
+    data: 2022-08-22
+    paginas: "pág. 47"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72150/3160---22-08-22.pdf#page=47"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 59/2022
 
 > Nomeia a Equipe Técnica – ET, responsável pelo Monitoramento do Plano Municipal de Educação - Lei nº 1.100/2015 de 14 de julho de 2015, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3160, de 22/08/2022, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72150/3160---22-08-22.pdf#page=47){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

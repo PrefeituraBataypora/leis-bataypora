@@ -5,6 +5,13 @@ ementa: "Fixa o Valor de Referência Municipal – VR para o Exercício Financei
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 080.2022-VALOR DE REFERENCIA MUNICIPAL 2023.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3242
+    data: 2022-12-22
+    paginas: "pág. 47"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76911/3242---22-12-22.pdf#page=47"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 80/2022
 
 > Fixa o Valor de Referência Municipal – VR para o Exercício Financeiro do ano de 2023, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3242, de 22/12/2022, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76911/3242---22-12-22.pdf#page=47){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

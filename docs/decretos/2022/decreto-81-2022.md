@@ -5,6 +5,13 @@ ementa: "Dispõe sobre nomeação dos membros do Conselho Municipal de Defesa do
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 081.2022-NOMEAÇÃO CONSELHO PESSOAS IDOSA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3243
+    data: 2022-12-23
+    paginas: "págs. 60 a 61"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76995/3243---23-12-22.pdf#page=60"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 81/2022
 
 > Dispõe sobre nomeação dos membros do Conselho Municipal de Defesa dos Direitos da Pessoa Idosa, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3243, de 23/12/2022, págs. 60 a 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76995/3243---23-12-22.pdf#page=60){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

@@ -5,6 +5,13 @@ ementa: "Nomeia membros do Conselho Municipal de Alimentação Escolar- COMAE, e
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 076.2022-NOMEAÇÃO CONSELHO MUNICIPAL DE ALIMENTAÇÃO ESCOLAR.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3238
+    data: 2022-12-16
+    paginas: "pág. 33"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76640/3238---16-12-22.pdf#page=33"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 76/2022
 
 > Nomeia membros do Conselho Municipal de Alimentação Escolar- COMAE, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3238, de 16/12/2022, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76640/3238---16-12-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

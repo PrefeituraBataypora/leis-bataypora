@@ -11,6 +11,7 @@ publicacao:
     data: 2022-09-28
     paginas: "pág. 86"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/73604/3186---28-09-22.pdf#page=86"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Regulamenta a implantação do Sistema de Gestão de Documentos Arquivísticos Eletrônicos (SIGA) no âmbito da Prefeitura Municipal de Batayporã, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3186, de 28/09/2022, pág. 86.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3186, de 28/09/2022, pág. 86](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/73604/3186---28-09-22.pdf#page=86){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-64-2022/decreto-64-2022.pdf), e **ainda em revisão**.

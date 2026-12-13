@@ -11,6 +11,7 @@ publicacao:
     data: 2022-10-17
     paginas: "págs. 33 a 34"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=33"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Nomeia membros para comporem o Conselho Municipal dos Direitos da Mulher – CMDM, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3196, de 17/10/2022, págs. 33 a 34.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3196, de 17/10/2022, págs. 33 a 34](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-65-2022/decreto-65-2022.pdf), e **ainda em revisão**.

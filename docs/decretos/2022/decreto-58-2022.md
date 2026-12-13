@@ -5,6 +5,13 @@ ementa: "Nomeia a Comissão Municipal de Monitoramento e Avaliação do Plano Mu
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 058.2022-COMISSÃO MUNICIPAL DE MONITORAMENTO E AVALIAÇÃO PLANO MUNICIPAL DE EDUCAÇÃO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3160
+    data: 2022-08-22
+    paginas: "págs. 46 a 47"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72150/3160---22-08-22.pdf#page=46"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 58/2022
 
 > Nomeia a Comissão Municipal de Monitoramento e Avaliação do Plano Municipal de Educação de Batayporã–MS - CMMA-PME, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3160, de 22/08/2022, págs. 46 a 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72150/3160---22-08-22.pdf#page=46){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

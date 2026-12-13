@@ -5,6 +5,13 @@ ementa: "Declara Hóspedes Oficiais do Município de Batayporã-MS."
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 071.2022-HOSPEDE OFICIAL-ROTARY.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3216
+    data: 2022-11-16
+    paginas: "págs. 89 a 90"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=89"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 71/2022
 
 > Declara Hóspedes Oficiais do Município de Batayporã-MS.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3216, de 16/11/2022, págs. 89 a 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=89){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

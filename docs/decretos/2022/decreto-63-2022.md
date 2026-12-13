@@ -5,6 +5,13 @@ ementa: "Dispõe sobre a implantação e tramitação dos processos administrati
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 063.2022-IMPLANT. PROCESSO ADMINISTRATIVO ELETRONICO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3186
+    data: 2022-09-28
+    paginas: "págs. 82 a 86"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/73604/3186---28-09-22.pdf#page=82"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 63/2022
 
 > Dispõe sobre a implantação e tramitação dos processos administrativos eletrônicos interno no âmbito da Administração Pública Direta e Indireta do Município de Batayporã/MS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3186, de 28/09/2022, págs. 82 a 86](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/73604/3186---28-09-22.pdf#page=82){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

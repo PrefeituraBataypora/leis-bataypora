@@ -5,6 +5,13 @@ ementa: "Revoga o Decreto nº. 4, de 4 de janeiro de 2021, e dá outras providê
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 052.2022-REVOGA DECRETO 04.2022-GABRIEL NÃO RESPONDE MAIS PELA SEC. DE GOVERNO.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3135
+    data: 2022-07-18
+    paginas: "pág. 44"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70370/3135---18-07-22.pdf#page=44"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 52/2022
 
 > Revoga o Decreto nº. 4, de 4 de janeiro de 2021, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3135, de 18/07/2022, pág. 44](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70370/3135---18-07-22.pdf#page=44){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

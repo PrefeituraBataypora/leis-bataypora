@@ -11,6 +11,7 @@ publicacao:
     data: 2022-12-16
     paginas: "págs. 33 a 36"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76640/3238---16-12-22.pdf#page=33"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Aprova a Planta Genérica de Valores dos imóveis de Batayporã/MS para fins de lançamento do IPTU e ITBI do Exercício de 2023, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3238, de 16/12/2022, págs. 33 a 36.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3238, de 16/12/2022, págs. 33 a 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76640/3238---16-12-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-75-2022/decreto-75-2022.pdf), e **ainda em revisão**.

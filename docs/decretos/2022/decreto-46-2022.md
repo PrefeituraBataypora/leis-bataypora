@@ -12,6 +12,12 @@ publicacao:
     paginas: "pág. 22"
     tipo: "publicação"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=22"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3146
+    data: 2022-08-02
+    paginas: "págs. 31 a 32"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=31"
 hide:
   - toc
 ---
@@ -20,7 +26,8 @@ hide:
 
 > Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 22](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=22){ target="_blank" rel="noopener" }.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 22](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=22){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3146, de 02/08/2022, págs. 31 a 32](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=31){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

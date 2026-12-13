@@ -11,6 +11,7 @@ publicacao:
     data: 2022-09-15
     paginas: "págs. 70 a 73"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72898/3177---15-09-22.pdf#page=70"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Dispõe sobre o processo de qualificação e de consulta pública para o exercício das Funções Gratificadas de Diretor Escolar das Instituições de Ensino mantidas pela Rede Pública Municipal de Ensino de Batayporã-MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3177, de 15/09/2022, págs. 70 a 73.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3177, de 15/09/2022, págs. 70 a 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72898/3177---15-09-22.pdf#page=70){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

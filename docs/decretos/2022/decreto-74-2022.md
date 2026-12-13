@@ -11,6 +11,7 @@ publicacao:
     data: 2022-11-21
     paginas: "pág. 64"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75432/3219---21-11-22.pdf#page=64"
 hide:
   - toc
 ---
@@ -19,7 +20,7 @@ hide:
 
 > Dispõe sobre o horário de expediente nas repartições e órgãos da administração pública municipal, em dias de Jogos da Seleção Brasileira de Futebol pela Copa do Mundo de 2022 no Catar, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3219, de 21/11/2022, pág. 64.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3219, de 21/11/2022, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75432/3219---21-11-22.pdf#page=64){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-74-2022/decreto-74-2022.pdf), e **ainda em revisão**.

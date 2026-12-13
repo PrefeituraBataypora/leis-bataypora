@@ -11,11 +11,13 @@ publicacao:
     data: 2022-07-18
     paginas: "pág. 45"
     tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70370/3135---18-07-22.pdf#page=45"
   - diario: "Diário Oficial dos Municípios (Assomasul)"
     edicao: 3154
     data: 2022-08-12
     paginas: "pág. 195"
     tipo: "retificação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71958/3154---12-08-22.pdf#page=195"
 hide:
   - toc
 ---
@@ -24,8 +26,8 @@ hide:
 
 > Substitui membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS, do Município de Batayporã, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) nº 3135, de 18/07/2022, pág. 45.  
-**Retificação:** Diário Oficial dos Municípios (Assomasul) nº 3154, de 12/08/2022, pág. 195.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3135, de 18/07/2022, pág. 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70370/3135---18-07-22.pdf#page=45){ target="_blank" rel="noopener" }.  
+**Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3154, de 12/08/2022, pág. 195](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71958/3154---12-08-22.pdf#page=195){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-53-2022/decreto-53-2022.pdf), e **ainda em revisão**.

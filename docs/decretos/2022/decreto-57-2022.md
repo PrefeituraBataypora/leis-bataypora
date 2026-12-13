@@ -5,6 +5,13 @@ ementa: "Substitui membros do Conselho Municipal de Saúde - CMS, e dá outras p
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 057.2022-SUBSTITUIÇÃO MEMBROS CONSELHO MUNICIPAL SAUDE-CMS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3152
+    data: 2022-08-10
+    paginas: "pág. 71"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71860/3152---10-08-22.pdf#page=71"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 57/2022
 
 > Substitui membros do Conselho Municipal de Saúde - CMS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3152, de 10/08/2022, pág. 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71860/3152---10-08-22.pdf#page=71){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

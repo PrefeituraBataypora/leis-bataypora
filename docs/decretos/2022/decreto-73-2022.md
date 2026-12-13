@@ -5,6 +5,13 @@ ementa: "Nomeia membros do Conselho Municipal de Assistência Social - CMAS, e d
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 073.2022-NOMEAÇÃO MEMBROS CONSELHO MUNICIPAL DA ASSISTENCIA SOCIAL-CMAS.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3216
+    data: 2022-11-16
+    paginas: "pág. 87"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=87"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 73/2022
 
 > Nomeia membros do Conselho Municipal de Assistência Social - CMAS, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3216, de 16/11/2022, pág. 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=87){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.

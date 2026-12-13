@@ -5,6 +5,13 @@ ementa: "Substitui membros do Conselho Municipal dos Direitos da Criança e do A
 extracao: "documento .doc da prefeitura"
 fonte_doc: "DECRETO 069.2022-SUBSTITUIÇÃO MEMBRO CONSELHO CMDCA.doc (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3196
+    data: 2022-10-17
+    paginas: "pág. 36"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=36"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 69/2022
 
 > Substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3196, de 17/10/2022, pág. 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=36){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-69-2022/decreto-69-2022.pdf), e **ainda em revisão**.

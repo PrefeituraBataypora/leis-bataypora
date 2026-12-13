@@ -5,6 +5,13 @@ ementa: "Estabelece normas relativas ao encerramento da execução orçamentári
 extracao: "PDF da prefeitura"
 fonte_doc: "DECRETO 070.2022-DIGITALIZADO.pdf (arquivo da prefeitura)"
 revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 3199
+    data: 2022-10-20
+    paginas: "págs. 100 a 102"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74381/3199---20-10-22.pdf#page=100"
 hide:
   - toc
 ---
@@ -12,6 +19,8 @@ hide:
 # Decreto nº 70/2022
 
 > Estabelece normas relativas ao encerramento da execução orçamentária e financeira do Exercício de 2022, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3199, de 20/10/2022, págs. 100 a 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74381/3199---20-10-22.pdf#page=100){ target="_blank" rel="noopener" }.
 
 !!! warning "Texto em revisão"
     Transcrito da [cópia assinada](../../assets/decreto-70-2022/decreto-70-2022.pdf) e **ainda em revisão**.
