@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2763, de 12/01/2021, págs. 35 a 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/40946/2763---12-01-21.pdf#page=35){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-8-2021.pdf){ .md-button download="portaria-8-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-8-2021.docx){ .md-button download="portaria-8-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-8-2021.txt){ .md-button download="portaria-8-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-8-2021.md.txt){ .md-button download="portaria-8-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 8, de 04 de janeiro de 2021.**
 { .centro }
@@ -44,9 +44,9 @@ Baixar: [PDF](../../baixar/portarias/2021/portaria-8-2021.pdf){ .md-button downl
 
 **Art. 5º** Fica revogado a portaria 066/2018 de 06 de março de 2018, que designou o servidor Benedito Aparecido do Nascimento, matricula nº 776, para responder pela Coordenação Pedagógica da Escola Municipal Anízio Teixeira da Silva, a partir do dia 1º de janeiro de 2021.
 
-**Art. 6º** Fica revogado a portaria 050/2020 de 18 de fevereiro de 2020, que designou a servidora Fabiane Cristine Belasco, matricula nº 044/2007, para responder pelo Assessoramento Pedagógico junto a Secretaria Municipal de Educação, Cultura, esporte e Lazer, a partir do dia 1º de janeiro de 2021.
+**Art. 6º** Fica revogado a [portaria 050/2020](../2020/portaria-50-2020.md) de 18 de fevereiro de 2020, que designou a servidora Fabiane Cristine Belasco, matricula nº 044/2007, para responder pelo Assessoramento Pedagógico junto a Secretaria Municipal de Educação, Cultura, esporte e Lazer, a partir do dia 1º de janeiro de 2021.
 
-**Art. 7º** Fica revogado a portaria 070/2020 de 17 de março de 2020, que nomeou o servidor Júnior Cesar de Souza, matriculas nº 014/2015 e 636, para responder pela Direção da Escola Municipal Shiozo Takahashi, a partir do dia 1º de janeiro de 2021
+**Art. 7º** Fica revogado a [portaria 070/2020](../2020/portaria-70-2020.md) de 17 de março de 2020, que nomeou o servidor Júnior Cesar de Souza, matriculas nº 014/2015 e 636, para responder pela Direção da Escola Municipal Shiozo Takahashi, a partir do dia 1º de janeiro de 2021
 
 **Art. 8º** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
 

@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2764, de 13/01/2021, pág. 78](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41004/2764---13-01-21.pdf#page=78){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 62/2021](decreto-62-2021.md).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-14-2021.pdf){ .md-button download="decreto-14-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-14-2021.docx){ .md-button download="decreto-14-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-14-2021.txt){ .md-button download="decreto-14-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-14-2021.md.txt){ .md-button download="decreto-14-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 14, de 8 de janeiro de 2021.**
 { .centro .revogado .tudo }
@@ -66,7 +66,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 § 2º Aos servidores portadores de doenças preexistentes crônicas ou graves que, por ventura estejam com quadro de saúde agravado, comprovado por laudo médico, deverão afastar-se por meio de auxílio doença junto ao INSS, ou por meio de avaliação de profissional médico do município com a finalidade de análise de Readaptação Funcional.
 { .revogado .tudo }
 
-**Art. 2º** Revogam-se as disposições em contrário, e em especial o Decreto nº 45, de 19 de maio de 2020.
+**Art. 2º** Revogam-se as disposições em contrário, e em especial o [Decreto nº 45, de 19 de maio de 2020](../2020/decreto-45-2020.md).
 { #art-2 .revogado }
 
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação e ou afixação.

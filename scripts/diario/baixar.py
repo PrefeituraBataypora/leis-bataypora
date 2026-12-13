@@ -31,7 +31,7 @@ UA = "Mozilla/5.0 (compatible; leitor-de-diario/1.0)"
 PAUSA_PDF, PAUSA_LISTA, MAX_PDFS = 60, 5, 40
 
 CPF = re.compile(r"(CPF(?:/MF|\s*\(MF\))?\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|[:\-–])?\s*)(\d[\d.\-/ ]{9,16}\d)", re.I)  # aceita "123.456.789.10", "0123.456.789-10"
-RG = re.compile(r"((?:\bRG\b\.?|\bR\.G\.|C[ée]dula de Identidade(?: RG)?)\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|:)?\s*)"
+RG = re.compile(r"((?:\bRG\b\.?|\bR\.G\.|C[ée]dula\s+de\s+Identidade(?:\s+(?:RG|de\s+Registro\s+Geral))?|\bRegistro\s+Geral)\s*(?:n[º°o.]*|sob\s*(?:o\s*)?n?[º°o.]*|:)?\s*)"
                 r"(\d[\d.\-xX ]{3,}\d)", re.I)
 CPF_SOLTO = re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b|\b\d{3}\.\d{3}\.\d{3}\s?/\s?\d{2}\b")
 DV_SOBRA = re.compile(r"\[omitido\]-[ \t-]*\n?[ \t-]*\d{1,2}(?!\d)|\[omitido\]-(?=[ \t]*\n)")
@@ -102,7 +102,7 @@ def numero_pagina(texto):
     """Número da página do Diário: o número sozinho no fim da última linha com texto (rodapé)."""
     linhas = [l for l in texto.splitlines() if l.strip()]
     for l in reversed(linhas[-3:]):
-        m = re.search(r"(?:^|\s)(\d{1,4})\s*$", l)
+        m = re.search(r"(?:^|\s)(\d{1,4})(?:/\d{2,4})?\s*$", l)  # "34/216" até janeiro de 2020
         if m:
             return int(m.group(1))
     return None

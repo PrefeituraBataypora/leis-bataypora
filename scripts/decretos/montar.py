@@ -15,7 +15,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "diario"))
+sys.path.append(str(Path(__file__).resolve().parents[1]))
 import indice  # noqa: E402  (scripts/diario/indice.py)
+from marca import MARCA  # noqa: E402
 
 ANO = sys.argv[1]
 RAIZ = Path(__file__).resolve().parents[2]
@@ -23,7 +25,7 @@ DOCS = RAIZ / "docs"
 DEC = DOCS / "decretos"
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ANO
 TRAB = FONTES / "trabalho"
-ANOS_AVISO_DIARIO = {"2021", "2023", "2024", "2025", "2026"}  # anos em que todo decreto leva o aviso curto, mesmo os transcritos do arquivo da prefeitura
+ANOS_AVISO_DIARIO = {"2020", "2021", "2023", "2024", "2025", "2026"}  # anos em que todo decreto leva o aviso curto, mesmo os transcritos do arquivo da prefeitura
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
 
@@ -50,13 +52,6 @@ def publicacoes(n, data_decreto=None):
 
 
 linha_publicacao, coluna_publicacao, yaml_publicacao = indice.linhas_md, indice.coluna, indice.yaml_front
-
-
-def botoes(rel):
-    b = f"../../baixar/decretos/{ANO}/{rel}"
-    return ("Baixar: " + " ".join(f"[{nome}]({b}{ext}){{ .md-button download=\"{rel}{dl}\" }}" for nome, ext, dl in (
-        ("PDF", ".pdf", ".pdf"), ("Word (.docx)", ".docx", ".docx"), ("Texto (.txt)", ".txt", ".txt"),
-        ("Markdown (.md)", ".md.txt", ".md"))))
 
 
 def ancoras(corpo):
@@ -169,7 +164,7 @@ def pagina(n, r):
     else:
         fonte = f"Transcrito da [cópia assinada]({link_pdf})" if link_pdf else "Transcrito da cópia assinada"
         extracao, fonte_doc = "PDF da prefeitura", pdf
-    aviso = f'!!! warning "Texto em revisão"\n    ' + (
+    aviso = f'!!! warning "Aviso"\n    ' + (
         "Este texto não substitui o publicado no Diário Oficial da Assomasul." if r.get("_diario") or ANO in ANOS_AVISO_DIARIO
         else f"{fonte} e **ainda em revisão**.")
     def titulo(a):
@@ -181,7 +176,7 @@ def pagina(n, r):
     cab = ["---", f'title: "Decreto nº {n}/{ANO}"', f"data: {r['data']}", f"ementa: {yaml(ementa)}",
            f"extracao: {yaml(extracao)}", *([f"fonte_doc: {yaml(fonte_doc + ' (arquivo da prefeitura)')}"] if fonte_doc else []),
            "revisao: pendente"] + yaml_publicacao(pubs) + ["hide:", "  - toc", "---", "", f"# Decreto nº {n}/{ANO}", "",
-           f"> {ementa}", ""] + linha_publicacao(pubs) + [aviso, ""] + [x for nt in notas for x in (nt, "")] + [botoes(slug(n)), ""]
+           f"> {ementa}", ""] + linha_publicacao(pubs) + [aviso, ""] + [x for nt in notas for x in (nt, "")] + [MARCA, ""]
     texto = "\n".join(cab) + "\n" + corpo.rstrip() + "\n"
     # ajustes.json (opcional, na pasta de trabalho): [[antes, depois], ...] para erros do original, como um ano errado
     if (w / "ajustes.json").exists():
@@ -281,7 +276,7 @@ def revogacoes():
                     bs = p.read_text().rstrip("\n").split("\n\n")
                     if any(b.startswith(cab) and slug(n, ano_de) in b for b in bs):
                         continue
-                    k = next((k for k, b in enumerate(bs) if b.startswith("Baixar: ")), len(bs))  # sem texto: no fim
+                    k = next((k for k, b in enumerate(bs) if b.startswith(MARCA)), len(bs))  # sem texto: no fim
                     bs.insert(k, cab + "\n    " + frase)
                     p.write_text("\n\n".join(bs) + "\n")
 

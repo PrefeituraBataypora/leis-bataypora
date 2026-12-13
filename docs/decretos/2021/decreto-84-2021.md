@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2883, de 07/07/2021, pág. 174](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/50706/2883---07-07-21.pdf#page=174){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-84-2021.pdf){ .md-button download="decreto-84-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-84-2021.docx){ .md-button download="decreto-84-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-84-2021.txt){ .md-button download="decreto-84-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-84-2021.md.txt){ .md-button download="decreto-84-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 84, de 28 de junho de 2021.**
 { .centro }
@@ -40,7 +40,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **DECRETA:**
 
-**Art. 1º** Para fins de aplicação do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, em razão dos impactos socioeconômicos e financeiros decorrentes da pandemia do COVID-19, fica prorrogado, pelo período de até 30 de dezembro de 2021, o estado de calamidade pública no âmbito de todo o território do Município de Batayporã, estabelecido no Decreto Municipal nº. 31, de 15 de abril de 2020, reconhecido pela Assembleia Legislativa do Estado do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020.
+**Art. 1º** Para fins de aplicação do art. 65 da Lei Complementar nº 101, de 04 de maio de 2000, em razão dos impactos socioeconômicos e financeiros decorrentes da pandemia do COVID-19, fica prorrogado, pelo período de até 30 de dezembro de 2021, o estado de calamidade pública no âmbito de todo o território do Município de Batayporã, estabelecido no [Decreto Municipal nº. 31, de 15 de abril de 2020](../2020/decreto-31-2020.md), reconhecido pela Assembleia Legislativa do Estado do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020.
 { #art-1 }
 
 Parágrafo único: Para fins de reconhecimento, a prorrogação do estado de calamidade pública de que trata o caput deverá ser submetida à deliberação da Assembleia Legislativa do Estado do Estado de Mato Grosso do Sul.

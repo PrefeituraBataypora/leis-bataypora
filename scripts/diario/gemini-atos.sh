@@ -2,7 +2,8 @@
 # gemini-atos.sh ANO NOME... — lista os atos de Batayporã de cada edição com o Gemini (agy), 3 por vez, no lugar da Haiku.
 # Usa o mesmo pedido (pedido-atos.txt), trocando ENTRADA pelo texto.txt da pasta da edição e a gravação em SAIDA pela
 # resposta estruturada (schema-atos.json). Cada edição roda numa pasta só com o seu texto (FONTES/diario/ANO/gemini/NOME);
-# a resposta vai para atos/NOME.json. Sem NOME, roda as edições com texto/ e sem atos/.
+# a resposta vai para atos/NOME.json. Sem NOME, roda as edições com texto/ e sem atos/
+# (ou com a lista provisória, só de decretos e leis achados pelo título: "origem": "titulos").
 D=$(cd "$(dirname "$0")"; pwd); ANO=$1; shift
 F=~/Documents/leis-bataypora-fontes/diario/$ANO
 AGY=${AGY:-$HOME/.local/bin/agy}
@@ -16,7 +17,7 @@ print(t)
 PY
 )
 nomes=("$@")
-[ ${#nomes[@]} -eq 0 ] && for t in "$F"/texto/*.txt; do n=$(basename "$t" .txt); [ -f "$F/atos/$n.json" ] || nomes+=("$n"); done
+[ ${#nomes[@]} -eq 0 ] && for t in "$F"/texto/*.txt; do n=$(basename "$t" .txt); { [ -f "$F/atos/$n.json" ] && ! grep -q '"origem": "titulos"' "$F/atos/$n.json"; } || nomes+=("$n"); done
 for n in "${nomes[@]}"; do
   w=$F/gemini/$n; mkdir -p "$w"; cp "$F/texto/$n.txt" "$w/texto.txt"
   ( cd "$w" && "$AGY" -p "$PEDIDO" --model gemini-4-hydrogen-high --output-format json \

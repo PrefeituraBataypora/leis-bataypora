@@ -17,7 +17,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "diario"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.append(str(Path(__file__).resolve().parents[1]))  # no fim: scripts/ tem outro indice.py
 import indice  # noqa: E402
+from marca import MARCA  # noqa: E402
 import baixar  # noqa: E402  (scripts/diario/baixar.py: omitir() mascara CPF/RG)
 from extrair import do_ano_seguinte, portarias, recorte, sem_titulo  # noqa: E402
 
@@ -273,7 +275,7 @@ def dia_extenso(t):
         if len(p) > 1 and p[1] in DIAS:
             v += DIAS.index(p[1])
         return f"{v} de " if v else m.group(0)
-    return re.sub(r"aos ([a-zç ]+?) dias? do m[êe]s de ", num, t)
+    return re.sub(r"aos? ([a-zà-ÿ ]+?) dias? do m[êe]s de ", num, t)
 
 
 def data_do_titulo(t, ano):
@@ -321,7 +323,7 @@ def pagina(ano, n, orgao, versoes):
            f"orgao: {yaml('Câmara Municipal' if orgao.lower().startswith('c') else 'Prefeitura Municipal')}",
            'extracao: "Diário Oficial dos Municípios (Assomasul)"', "revisao: pendente"] + indice.yaml_front(pubs) + [
            "hide:", "  - toc", "---", "", f"# {tit}", "", f"> {ementa}", ""] + indice.linhas_md(pubs) + [
-           '!!! warning "Texto em revisão"',
+           '!!! warning "Aviso"',
            "    Este texto não substitui o publicado no Diário Oficial da Assomasul.",
            ""]
     if len(versoes) > 1:
@@ -330,10 +332,7 @@ def pagina(ano, n, orgao, versoes):
             cab += ['!!! info "Publicada com textos diferentes"',
                     "    Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última "
                     "versão e, depois dela, as anteriores.", ""]
-    b = f"../../baixar/portarias/{ano}/{s}"
-    cab += ["Baixar: " + " ".join(f"[{nome}]({b}{ext}){{ .md-button download=\"{s}{dl}\" }}" for nome, ext, dl in (
-        ("PDF", ".pdf", ".pdf"), ("Word (.docx)", ".docx", ".docx"), ("Texto (.txt)", ".txt", ".txt"),
-        ("Markdown (.md)", ".md.txt", ".md"))), "", md]
+    cab += [MARCA, "", md]
     if len(versoes) > 1 and len({tuple(markdown(v[2]).split("\n")[2:]) for v in versoes}) > 1:
         for arq0, a0, l0 in reversed(versoes[:-1]):
             d0 = json.loads(next(indice.FONTES.glob(f"*/atos/{arq0}.json")).read_text())["data"]

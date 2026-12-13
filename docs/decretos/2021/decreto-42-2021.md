@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2812, de 24/03/2021, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46054/2812---24-03-21.pdf#page=66){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 2832, de 23/04/2021, pág. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47960/2832---23-04-21.pdf#page=42){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (22/04/2021)"
     Retificou a publicação de 24/03/2021 no Diário Oficial da ASSOMASUL (Edição nº 2812, pág. 66): onde se lia "Decreto nº 42, de 22 de março de 2020.", leia-se "Decreto nº 42, de 22 de março de 2021.".
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-42-2021.pdf){ .md-button download="decreto-42-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-42-2021.docx){ .md-button download="decreto-42-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-42-2021.txt){ .md-button download="decreto-42-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-42-2021.md.txt){ .md-button download="decreto-42-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 42, de 22 de março de 2021.**
 { .centro }
@@ -46,7 +46,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **DECRETA:**
 
-**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e complementar o mandato no período de 09/02/2021 a 15/04/2021, em substituição a membros nomeados por meio do Decreto nº 35/2019 de 20 de maio de 2019, com alterações introduzidas pelo Decreto nº 061/2019 de 22 de outubro de 2019 e Decreto nº 8, de 5 de fevereiro de 2020.
+**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA, e complementar o mandato no período de 09/02/2021 a 15/04/2021, em substituição a membros nomeados por meio do Decreto nº 35/2019 de 20 de maio de 2019, com alterações introduzidas pelo Decreto nº 061/2019 de 22 de outubro de 2019 e [Decreto nº 8, de 5 de fevereiro de 2020](../2020/decreto-8-2020.md).
 { #art-1 }
 
 | Órgão/Entidade | Membro | Em substituição a |

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2815, de 29/03/2021, pág. 145](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46669/2815---29-03-21.pdf#page=145){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-51-2021.pdf){ .md-button download="decreto-51-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-51-2021.docx){ .md-button download="decreto-51-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-51-2021.txt){ .md-button download="decreto-51-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-51-2021.md.txt){ .md-button download="decreto-51-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 51, de 26 de março de 2021.**
 { .centro }
@@ -98,7 +98,7 @@ Suplente: Dieimy Sara Marques da Silva
 **Art. 2º** - Os membros constantes do artigo anterior cumprirão o mandato e suas atribuições nos termos da [Lei Municipal nº. 1.251, de 24 de março de 2021](../../leis-ordinarias/2021/lei-1251-2021.md), e demais legislações pertinentes.
 { #art-2 }
 
-**Art. 3º** - Revogam-se as disposições em contrário, e em especial o Decreto nº 4, de 22 de janeiro de 2020.
+**Art. 3º** - Revogam-se as disposições em contrário, e em especial o [Decreto nº 4, de 22 de janeiro de 2020](../2020/decreto-4-2020.md).
 { #art-3 }
 
 **Art. 4º** - Este Decreto entra em vigor na data de sua publicação e/ou afixação, com seus efeitos contados a partir de 25 de março de 2021.

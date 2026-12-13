@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/diario"
-LIXO = re.compile(r"^(=====|Diário Oficial Nº|ASSOCIAÇÃO DOS MUNIC|ASSOMASUL$|www\.diariooficialms|\d{1,4}$|PREFEITURA MUNICIPAL DE$|"
+LIXO = re.compile(r"^(=====|ANO [XVI]+ N[º°]|Diário Oficial Nº|ASSOCIAÇÃO DOS MUNIC|ASSOMASUL$|www\.diariooficialms|\d{1,4}$|PREFEITURA MUNICIPAL DE$|"
                   r"BATAYPOR[ÃA]$|_{5,})")
 
 

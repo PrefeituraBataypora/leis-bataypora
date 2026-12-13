@@ -22,7 +22,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2777, de 01/02/2021, págs. 35 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42163/2777---01-02-21.pdf#page=35){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 38/2021"
@@ -31,7 +31,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 58/2021"
     O [Decreto nº 58/2021](decreto-58-2021.md) alterou o art. 2º (acrescenta o § 5º) e o art. 3º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-21-2021.pdf){ .md-button download="decreto-21-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-21-2021.docx){ .md-button download="decreto-21-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-21-2021.txt){ .md-button download="decreto-21-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-21-2021.md.txt){ .md-button download="decreto-21-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 21, de 28 de janeiro de 2021.**
 { .centro }
@@ -50,7 +50,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **CONSIDERANDO** que a situação da pandemia COVID-19 (Novo Coronavírus), ainda demanda a manutenção de urgente emprego de medidas de prevenção, controle e contenção de riscos, danos e agravos à saúde pública, a fim de evitar a disseminação da doença no município de Batayporã;
 
-**CONSIDERANDO** o [Decreto Municipal nº 10, de 6 de janeiro de 2021](decreto-10-2021.md), que prorrogou o estado de calamidade pública no âmbito de todo o território do Município de Batayporã, estabelecido no Decreto Municipal nº. 31, de 15 de abril de 2020, reconhecido pela Assembleia Legislativa do Estado do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020;
+**CONSIDERANDO** o [Decreto Municipal nº 10, de 6 de janeiro de 2021](decreto-10-2021.md), que prorrogou o estado de calamidade pública no âmbito de todo o território do Município de Batayporã, estabelecido no [Decreto Municipal nº. 31, de 15 de abril de 2020](../2020/decreto-31-2020.md), reconhecido pela Assembleia Legislativa do Estado do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020;
 
 **CONSIDERANDO** as deliberações do Comitê Municipal de Prevenção e Enfrentamento ao Coronavírus – COVID-19, instituído por meio do [Decreto nº 9, de 4 de janeiro de 2021](decreto-9-2021.md);
 

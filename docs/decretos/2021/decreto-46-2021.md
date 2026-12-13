@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2813, de 25/03/2021, págs. 27 a 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46263/2813---25-03-21.pdf#page=27){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2814, de 26/03/2021, pág. 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46418/2814---26-03-21.pdf#page=49){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
@@ -38,7 +38,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 59/2021"
     O [Decreto nº 59/2021](decreto-59-2021.md) alterou o art. 2º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-46-2021.pdf){ .md-button download="decreto-46-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-46-2021.docx){ .md-button download="decreto-46-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-46-2021.txt){ .md-button download="decreto-46-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-46-2021.md.txt){ .md-button download="decreto-46-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 46, de 24 de março de 2021.**
 { .centro }
@@ -56,7 +56,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 **Art. 1º**. O expediente das repartições públicas da Administração Municipal de Batayporã passará a funcionar, a partir de 26 de março de 2021, das 7h às 13h, em dias uteis, com atendimento ao público será das 07h00 às 11h00.
 { #art-1 }
 
-§1º. O funcionamento de que trata o caput deste artigo será em caráter excepcional, enquanto perdurar o estado de calamidade pública no Município de Batayporã, assim declarado por meio do Decreto nº. 31, de 15 de abril de 2020, o qual foi prorrogado por meio do [Decreto Municipal nº 10, de 6 de janeiro de 2021](decreto-10-2021.md), em razão da pandemia causada pelo Coronavírus (SARS-CoV-2).
+§1º. O funcionamento de que trata o caput deste artigo será em caráter excepcional, enquanto perdurar o estado de calamidade pública no Município de Batayporã, assim declarado por meio do [Decreto nº. 31, de 15 de abril de 2020](../2020/decreto-31-2020.md), o qual foi prorrogado por meio do [Decreto Municipal nº 10, de 6 de janeiro de 2021](decreto-10-2021.md), em razão da pandemia causada pelo Coronavírus (SARS-CoV-2).
 
 §2º. O horário definido no caput deste artigo poderá ser estendido ou reduzido, sempre que as circunstancias exigirem, de forma a garantir, sem prejuízo, o atendimento e a manutenção dos serviços básicos.
 

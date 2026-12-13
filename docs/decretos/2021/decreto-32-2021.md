@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2813, de 25/03/2021, págs. 26 a 27](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46263/2813---25-03-21.pdf#page=26){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-32-2021.pdf){ .md-button download="decreto-32-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-32-2021.docx){ .md-button download="decreto-32-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-32-2021.txt){ .md-button download="decreto-32-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-32-2021.md.txt){ .md-button download="decreto-32-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 32, de 19 de fevereiro de 2021.**
 { .centro }
@@ -46,7 +46,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **CONSIDERANDO** o contido no Anexo XIV da Norma Regulamentadora NR-15, que dispõe acerca das atividades e operações insalubres;
 
-**CONSIDERANDO** o Decreto Municipal nº 31, de 15 de abril de 2020, que declarou estado de calamidade pública no Município de Batayporã, em virtude dos problemas de saúde pública e econômicos gerados pelo enfrentamento da pandemia decorrente do Coronavírus (COVID-19), que foi reconhecido pela Assembleia Legislativa do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020;
+**CONSIDERANDO** o [Decreto Municipal nº 31, de 15 de abril de 2020](../2020/decreto-31-2020.md), que declarou estado de calamidade pública no Município de Batayporã, em virtude dos problemas de saúde pública e econômicos gerados pelo enfrentamento da pandemia decorrente do Coronavírus (COVID-19), que foi reconhecido pela Assembleia Legislativa do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 626 de 14 de maio de 2020;
 
 **CONSIDERANDO** o [Decreto nº 10, de 6 de janeiro de 2021](decreto-10-2021.md), 15 de abril de 2020, que prorrogou o estado de calamidade pública no território do Município de Batayporã, até o dia 30 de junho de 2021, que foi reconhecido pela Assembleia Legislativa do Estado de Mato Grosso do Sul, por meio do Decreto Legislativo nº 687, de 11 de fevereiro de 2021;
 

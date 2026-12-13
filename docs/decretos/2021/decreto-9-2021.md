@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2759, de 06/01/2021, págs. 22 a 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/40861/2759---06-01-21.pdf#page=22){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-9-2021.pdf){ .md-button download="decreto-9-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-9-2021.docx){ .md-button download="decreto-9-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-9-2021.txt){ .md-button download="decreto-9-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-9-2021.md.txt){ .md-button download="decreto-9-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 9, de 4 de janeiro de 2021.**
 { .centro }
@@ -113,7 +113,7 @@ Parágrafo único. Em ambas as situações, a pauta da reunião será preparada 
 **Art. 7º** As recomendações do CEEC, no curso de suas atividades, terão natureza consultiva e propositiva.
 { #art-7 }
 
-**Art. 8º** Ficam revogados o Decreto nº 15, de 18 de março de 2020 e Decreto nº 19 de 25 de março de 2020.
+**Art. 8º** Ficam revogados o [Decreto nº 15, de 18 de março de 2020](../2020/decreto-15-2020.md) e [Decreto nº 19 de 25 de março de 2020](../2020/decreto-19-2020.md).
 { #art-8 }
 
 **Art. 9º**. Este Decreto entra em vigor na data de sua publicação e/ou afixação, retroagindo seus efeitos a 1º de janeiro de 2021.
