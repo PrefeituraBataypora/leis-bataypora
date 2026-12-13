@@ -36,10 +36,10 @@ hide:
     Republicou por incorreção o decreto, corrigindo o período do mandato dos membros do CMDCA no segundo considerando e no art. 1º de 11/05/2021 a 15/04/2021 (como constava no extrato original) para 11/05/2021 a 15/04/2023.
 
 !!! info "Alterado pelo Decreto nº 24/2022"
-    O [Decreto nº 24/2022](../2022/decreto-24-2022.md) alterou substitui membros (Titular e Suplente) da Secretaria Municipal de Administração Finanças e Planejamento no CMDCA.
+    O [Decreto nº 24/2022](../2022/decreto-24-2022.md) substitui membros (Titular e Suplente) da Secretaria Municipal de Administração Finanças e Planejamento no CMDCA.
 
 !!! info "Alterado pelo Decreto nº 60/2022"
-    O [Decreto nº 60/2022](../2022/decreto-60-2022.md) alterou substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA.
+    O [Decreto nº 60/2022](../2022/decreto-60-2022.md) substitui membros do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA.
 
 !!! info "Alterado pelo Decreto nº 69/2022"
     O [Decreto nº 69/2022](../2022/decreto-69-2022.md) alterou os representantes da Secretaria Municipal de Saúde no CMDCA.

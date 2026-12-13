@@ -109,7 +109,7 @@ IX. Encaminhar os registros de cada etapa ao Dirigente Municipal de Educação p
 X. Auxiliar na elaboração de Relatórios Anuais de Monitoramento.
 { .revogado .tudo }
 
-**Art. 3º** - Revogam-se as disposições em contrário, e em especial o Decreto nº 94, de 29 de outubro de 2020.
+**Art. 3º** - Revogam-se as disposições em contrário, e em especial o [Decreto nº 94, de 29 de outubro de 2020](../2020/decreto-94-2020.md).
 { #art-3 .revogado }
 
 **Art. 4º** - Este Decreto entra em vigor na data de sua publicação e/ou afixação.

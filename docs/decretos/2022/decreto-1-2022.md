@@ -26,7 +26,7 @@ hide:
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 36/2022"
-    O [Decreto nº 36/2022](decreto-36-2022.md) alterou substitui membro suplente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância (Leticia Giovanni Silva por Douglas Leite Pereira).
+    O [Decreto nº 36/2022](decreto-36-2022.md) substitui membro suplente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância (Leticia Giovanni Silva por Douglas Leite Pereira).
 
 <!-- início do texto -->
 

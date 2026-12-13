@@ -29,13 +29,13 @@ hide:
     O [Decreto nº 53/2022](decreto-53-2022.md) alterou membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS (substitui titular e suplente da Secretaria Municipal de Saúde e da Secretaria Municipal de Obras, Desenvolvimento Econômico, Turismo e Meio Ambiente).
 
 !!! info "Alterado pelo Decreto nº 26/2023"
-    O [Decreto nº 26/2023](../2023/decreto-26-2023.md) alterou substitui membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS.
+    O [Decreto nº 26/2023](../2023/decreto-26-2023.md) substitui membros do Conselho-Gestor do Fundo de Habitação de Interesse Social – FHIS.
 
 !!! info "Alterado pelo Decreto nº 15/2024"
     O [Decreto nº 15/2024](../2024/decreto-15-2024.md) alterou a composição da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância (substitui membro suplente).
 
 !!! info "Alterado pelo Decreto nº 65/2024"
-    O [Decreto nº 65/2024](../2024/decreto-65-2024.md) alterou substitui membro Presidente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância.
+    O [Decreto nº 65/2024](../2024/decreto-65-2024.md) substitui membro Presidente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância.
 
 <!-- início do texto -->
 

@@ -45,13 +45,13 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 **Art. 1º**-Este Decreto regulamenta a modalidade de licitação pregão, na forma eletrônica, para aquisição de bens e contratação de serviços comuns, no âmbito do Município de Batayporã, Estado do Mato Grosso do Sul.
 { #art-1 }
 
-§ 1º Para aquisição de bens e contratação de serviços comuns com a utilização de recursos da União decorrentes de emenda Parlamentar e Convênio, a modalidade pregão, na forma eletrônica será obrigatória, exceto nos casos em que a lei ou a regulamentação específica que dispuser sobre a modalidade de transferência discipline de forma diversa as contratações com os recursos do repasse, bem como as demais previsões dispostas no Decreto Municipal n° 68/2020.
+§ 1º Para aquisição de bens e contratação de serviços comuns com a utilização de recursos da União decorrentes de emenda Parlamentar e Convênio, a modalidade pregão, na forma eletrônica será obrigatória, exceto nos casos em que a lei ou a regulamentação específica que dispuser sobre a modalidade de transferência discipline de forma diversa as contratações com os recursos do repasse, bem como as demais previsões dispostas no [Decreto Municipal n° 68/2020](../2020/decreto-68-2020.md).
 
 § 2º- É obrigatória à utilização do pregão, na forma eletrônica, de que trata este decreto, pelos órgãos da administração pública municipal direta e indireta e os fundos especiais.
 
 § 3º Excepcionalmente, mediante prévia justificativa da autoridade competente, será admitida a utilização da forma de pregão presencial nas licitações de que trata o caput nas seguintes situações:
 
-I - desde que fique comprovada desvantagem para a Administração na realização da forma eletrônica, nos termos do Decreto Municipal n° 68/2020.
+I - desde que fique comprovada desvantagem para a Administração na realização da forma eletrônica, nos termos do [Decreto Municipal n° 68/2020](../2020/decreto-68-2020.md).
 
 II - nos casos em que a lei ou a regulamentação específica que dispuser sobre a modalidade de transferência discipline de forma diversa as contratações com os recursos do repasse; e
 

@@ -29,7 +29,7 @@ hide:
     O [Decreto nº 96/2021](decreto-96-2021.md) alterou membros do Conselho Municipal de Saúde.
 
 !!! info "Alterado pelo Decreto nº 57/2022"
-    O [Decreto nº 57/2022](../2022/decreto-57-2022.md) alterou substitui membros e atualiza a composição do Conselho Municipal de Saúde.
+    O [Decreto nº 57/2022](../2022/decreto-57-2022.md) substitui membros e atualiza a composição do Conselho Municipal de Saúde.
 
 <!-- início do texto -->
 

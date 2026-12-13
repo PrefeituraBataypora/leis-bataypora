@@ -23,10 +23,10 @@ DIARIO = baixar.FONTES / ANO
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ANO
 TRAB = FONTES / "trabalho"
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
-TITULO = re.compile(r"^\s*(?:REPUBLICA\S* POR INCORREÇÃO\s*)?DECRETO\s+N[º°o.]+\s*(\d{1,3})(?:/" + ANO + r")?\s*,?\s*DE\s+"
+TITULO = re.compile(r"^\s*(?:REPUBLI\S* POR INCORREÇÃO,?\s*)?DECRETO\s+(?:MUNICIPAL\s+)?N[º°o.]+\s*(\d{1,3})(?:/" + ANO + r")?\s*,?\s*DE\s+"
                     r"(\d+)[º°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\.?\s*$", re.I)
-LIXO = re.compile(r"^(ANO X|EDIÇÃO:|DATA: \d|\d+(/\d+)?$)|Órgão de divulgação oficial|diariooficialms\.com\.br")
-NOVO = re.compile(r"^([“\"]?Art\.?\s*\d|[“\"]?Parágrafo [úu]nico|[“\"]?§|[IVXL]+\s*[-–—.)]\s|[IVXL]+\s*[-–—]|[a-z]\s?\)|\d+\s?\)|\d+(\.\d+)*[.\-–]\s|"
+LIXO = re.compile(r"^(ANO X|Diário Oficial Nº \d{4}\s|ASSOCIAÇÃO DOS MUNICÍPIOS DE MATO GROSSO DO SUL$|EDIÇÃO:|DATA: \d|\d+(/\d+)?$)|Órgão de divulgação oficial|diariooficialms\.com\.br")
+NOVO = re.compile(r"^([“\"]?Art[.,]?\s*\d|[“\"]?Parágrafo [úu]nico|[“\"]?§|[IVXL]+\s*[-–—.)]\s|[IVXL]+\s*[-–—]|[a-z]\s?\)|\d+\s?\)|\d+(\.\d+)*[.\-–]\s|"
                   r"DECRETA|CONSIDERANDO|O PREFEITO|Batayporã\s?-\s?MS\.?,|Publicado e afixado|ANEXO|[•·]\s|Órgão/Entidade|\( ?\)|"
                   r"[A-ZÀ-Ú][\wà-ú/ -]{0,40}:(\s|$)|Representantes? |CAPÍTULO|SEÇÃO)")
 FECHO = re.compile(r"^Batayporã\s?[-–/]\s?MS\s?\.?,?\s.*\d{2}\.?$")
@@ -47,7 +47,7 @@ def recortes():
             t = TITULO.match(l)
             if t and not (cur and not cur["fim"]):
                 cur = {"n": int(t[1]), "dia": int(t[2]), "mes": t[3].lower(), "ed": f.stem, "ini": pg, "fim": 0, "l": [],
-                       "republicado": "REPUBLICA" in l.upper(), "ano_titulo": t[4]}
+                       "republicado": "REPUBLI" in l.upper(), "ano_titulo": t[4]}
                 out.append(cur)
                 continue
             if not cur or cur["fim"] or not s or LIXO.search(s):
@@ -55,8 +55,9 @@ def recortes():
             if "Matéria enviada" in s:
                 cur["fim"] = pg
             else:
-                cur["l"].append(s)
-    return out
+                cur["l"].append(s.replace("O P REFEITO MUNICIPAL", "O PREFEITO MUNICIPAL"))
+    # o texto guardado traz às vezes páginas de outro município: fica só o que cita Batayporã no começo
+    return [c for c in out if re.search("BATAYPOR", " ".join(c["l"][:40]), re.I)]
 
 
 def cols(s):
@@ -106,7 +107,7 @@ def paragrafos(linhas):
 
 
 def bloco(p):
-    p = re.sub(r"^Art\.?\s*(\d+)\s*(?:[º°]|o\b)?\s*\.?\s*[º°]?\s*([-–—]?)\s*",
+    p = re.sub(r"^Art[.,]?\s*(\d+)\s*(?:[º°]|o\b)?\s*\.?\s*[º°]?\s*([-–—]?)\s*",
                lambda m: f"**Art. {m[1]}{'º' if int(m[1]) < 10 else '.'}** {m[2] + ' ' if m[2] else ''}", p)
     p = re.sub(r"^Par[áa]grafo [Úú]nico\s*(?:[.:]\s*|(?=[-–]))", "**Parágrafo único.** ", p, flags=re.I)
     p = re.sub(r"^DECRETA\s*:?$", "**DECRETA:**", p)
@@ -134,7 +135,9 @@ def corpo(ps):
             while j < len(ps) and isinstance(ps[j], list):
                 j += 1
             n = max(len(x) for x in ps[i:j])
-            ls = [x + [""] * (n - len(x)) for x in ps[i:j]]
+            # linha do total com uma coluna a menos: o valor fica na última coluna, como no Diário
+            ls = [x[:1] + [""] * (n - 2) + x[1:] if len(x) == 2 < n and re.match(r"total\b", x[0], re.I) else
+                  x + [""] * (n - len(x)) for x in ps[i:j]]
             out += ["\n".join(["| " + " | ".join(ls[0]) + " |", "|" + "---|" * n] + ["| " + " | ".join(x) + " |" for x in ls[1:]]), ""]
             i = j
             continue
@@ -209,8 +212,10 @@ def markdown(c):
             print(f"Decreto {c['n']}: texto repetido na mesma publicação; a repetição ficou de fora")
         else:
             out += corpo(paragrafos(L[k + 1 + f:]))
-    out = citacao(out)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
+    md = re.sub(r"\n{3,}", "\n\n", "\n".join(citacao(out))).strip() + "\n"
+    # espaços que sobram na extração do PDF: "2020 , e dá", "“ Dispõe", "providências ”"
+    md = re.sub(r"(?<!CEP)(?<=[^\W_]|[”)]) ([,;.])(?=[ \n”])", r"\1", md)
+    return re.sub(r"(?<=\w) ”", "”", re.sub(r"“ (?=\w)", "“", md))
 
 
 def main():

@@ -34,7 +34,7 @@ JOÃO PAULO DA SILVA SOUZA , Presidente da Câmara Municipal de Batayporã, Esta
 
 CONSIDERANDO o disposto na Resolução nº 003/2011, no artigo 5º, o valor da diária dos Vereadores e Servidores será determinado pela aplicação do índice de base de cálculo sobre o valor U.F.M. (Unidade Fiscal do Município);
 
-CONSIDERANDO que o Poder Executivo fixou através do Decreto nº 120/2020, de 29 de dezembro de 2020, o valor de referência municipal em R$78,89 (Setenta e oito reais e oitenta e nove centavos), para o exercício financeiro de 2021.
+CONSIDERANDO que o Poder Executivo fixou através do [Decreto nº 120/2020](../../decretos/2020/decreto-120-2020.md), de 29 de dezembro de 2020, o valor de referência municipal em R$78,89 (Setenta e oito reais e oitenta e nove centavos), para o exercício financeiro de 2021.
 
 **RESOLVE:**
 

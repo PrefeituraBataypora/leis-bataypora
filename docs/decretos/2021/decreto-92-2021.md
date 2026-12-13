@@ -36,7 +36,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **DECRETA:**
 
-**Art. 1º** - Nomear o membro, abaixo descrito, para compor o CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL – CMAS, e complementar o mandato no período de 06/07/2021 a 22/10/2022, dos membros nomeados por meio do Decreto nº 95, de 29 de outubro de 2020, com alterações introduzidas por meio do [Decreto nº 50, de 26 de março de 2021](decreto-50-2021.md).
+**Art. 1º** - Nomear o membro, abaixo descrito, para compor o CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL – CMAS, e complementar o mandato no período de 06/07/2021 a 22/10/2022, dos membros nomeados por meio do [Decreto nº 95, de 29 de outubro de 2020](../2020/decreto-95-2020.md), com alterações introduzidas por meio do [Decreto nº 50, de 26 de março de 2021](decreto-50-2021.md).
 { #art-1 }
 
 | Órgão/Entidade | Membro | Em substituição a |

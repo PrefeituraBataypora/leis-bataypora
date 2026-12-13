@@ -91,7 +91,7 @@ II- Analisar e propor politicas públicas para assegurar a implementação das e
 III- Divulgar anualmente os resultados do monitoramento e, a cada 02 (dois) anos os das avaliações, do cumprimento das metas e estratégias do PME/Batayporã nos respectivos sítios institucionais da internet, nas instituições de ensino instaladas no município e em outros meios de divulgação que a Comissão Municipal de Monitoramento e Avaliação do PME entender necessários.
 { .revogado .tudo }
 
-**Art. 4º** - Revogam-se as disposições em contrário, e em especial o Decreto nº 93, de 29 de outubro de 2020.
+**Art. 4º** - Revogam-se as disposições em contrário, e em especial o [Decreto nº 93, de 29 de outubro de 2020](../2020/decreto-93-2020.md).
 { #art-4 .revogado }
 
 **Art. 5º** - Este Decreto entra em vigor na data de sua publicação e/ou afixação.

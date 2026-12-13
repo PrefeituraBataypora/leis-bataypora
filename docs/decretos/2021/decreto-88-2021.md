@@ -36,7 +36,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **DECRETA:**
 
-**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal de Defesa dos Direitos da Pessoa Idosa, em substituição a membros nomeados por meio do Decreto nº 62/2019 de 22 de outubro de 2019, com alterações introduzidas por meio do Decreto nº 63/2020 de 15 de julho de 2020, Decreto nº 72, de 17 de agosto de 2020, Decreto nº 114, de 15 de dezembro de 2020, e [Decreto nº 67, de 12 de maio de 2021](decreto-67-2021.md), pelo período de 23/06/2021 a 18/09/2021.
+**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal de Defesa dos Direitos da Pessoa Idosa, em substituição a membros nomeados por meio do Decreto nº 62/2019 de 22 de outubro de 2019, com alterações introduzidas por meio do [Decreto nº 63/2020](../2020/decreto-63-2020.md) de 15 de julho de 2020, [Decreto nº 72, de 17 de agosto de 2020](../2020/decreto-72-2020.md), [Decreto nº 114, de 15 de dezembro de 2020](../2020/decreto-114-2020.md), e [Decreto nº 67, de 12 de maio de 2021](decreto-67-2021.md), pelo período de 23/06/2021 a 18/09/2021.
 { #art-1 }
 
 Órgãos Não Governamentais

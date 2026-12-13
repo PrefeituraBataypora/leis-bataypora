@@ -26,7 +26,7 @@ hide:
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 46/2023"
-    O [Decreto nº 46/2023](../2023/decreto-46-2023.md) alterou substitui membros do Conselho Municipal de Cultura (Câmara Municipal de Batayporã) para complementação do mandato.
+    O [Decreto nº 46/2023](../2023/decreto-46-2023.md) substitui membros do Conselho Municipal de Cultura (Câmara Municipal de Batayporã) para complementação do mandato.
 
 <!-- início do texto -->
 

@@ -32,7 +32,7 @@ hide:
     O [Decreto nº 62/2024](../2024/decreto-62-2024.md) alterou a composição do Conselho Municipal de Saúde (substitui membros).
 
 !!! info "Alterado pelo Decreto nº 14/2025"
-    O [Decreto nº 14/2025](../2025/decreto-14-2025.md) alterou substitui membros do Conselho Municipal de Saúde e atualiza a composição do conselho (já alterado pelos Decretos nº 16/2024 e nº 62/2024).
+    O [Decreto nº 14/2025](../2025/decreto-14-2025.md) substitui membros do Conselho Municipal de Saúde e atualiza a composição do conselho (já alterado pelos Decretos nº 16/2024 e nº 62/2024).
 
 <!-- início do texto -->
 

@@ -26,7 +26,7 @@ hide:
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 13/2026"
-    O [Decreto nº 13/2026](../2026/decreto-13-2026.md) alterou substitui membros do Conselho Municipal dos Direitos da Mulher - CMDM.
+    O [Decreto nº 13/2026](../2026/decreto-13-2026.md) substitui membros do Conselho Municipal dos Direitos da Mulher - CMDM.
 
 <!-- início do texto -->
 

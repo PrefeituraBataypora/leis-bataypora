@@ -79,14 +79,14 @@ CONSIDERANDO o deliberado na reunião realizada no Gabinete de Prefeito com os s
 
 §1º. A Secretaria Municipal de Assistência Social, por meio de seu corpo técnico, deverá reorganizar as atividades socioassistenciais suprimidas no caput deste artigo de forma a minimizar o impacto àqueles em situação de vulnerabilidade social.
 
-§2º. A Secretaria Municipal de Assistência Social estará atendendo, naquilo que for possível, por meio do e-mail: social@bataypora.ms.gov.br , ou pelo fones 67 3443 1885, 67 3443 2728, 67 3443 2182, e 67 981275122.
+§2º. A Secretaria Municipal de Assistência Social estará atendendo, naquilo que for possível, por meio do e-mail: social@bataypora.ms.gov.br, ou pelo fones 67 3443 1885, 67 3443 2728, 67 3443 2182, e 67 981275122.
 
 **Art. 5º** Fica suspenso o funcionamento e atividades correlatas, pelo período de 19/03/2020 a 06/04/2020, de todos os projetos, programas e grupos de prevenção e promoção da saúde, tais como: Bem estar, Passos que salvam, Auriculoterapia, entre outros, bem como estão suspensos pelo mesmo período o agendamento de consultas eletivas com profissionais médicos especializados, exames laboratoriais e especializados, fisioterapias domiciliares aos idosos.
 { #art-5 }
 
 §1º. A Secretaria Municipal de Saúde, por meio de seu corpo técnico, deverá reorganizar as atividades e agendamentos dos serviços suprimidos no caput deste artigo de forma a minimizar o impacto aos usuários do Sistema único de Saúde - SUS.
 
-§2º. Os postos de atendimento da Estratégia Saúde da Família (ESF) e Secretaria Municipal de Saúde continuarão atendendo normalmente, contudo, a população, naquilo que for possível, poderá buscar informações por meio do e-mail: saude@bataypora.ms.gov.br , ou pelo fones 67 3443 2637 e 67 3443 2638.
+§2º. Os postos de atendimento da Estratégia Saúde da Família (ESF) e Secretaria Municipal de Saúde continuarão atendendo normalmente, contudo, a população, naquilo que for possível, poderá buscar informações por meio do e-mail: saude@bataypora.ms.gov.br, ou pelo fones 67 3443 2637 e 67 3443 2638.
 
 **Art. 6º** Os órgãos municipais, pelo período de 19/03/2020 a 06/04/2020 funcionarão em regime de expediente interno, como também os servidores públicos municipais, com mais de 60 (sessenta anos), servidoras gestantes e lactantes, e os servidores portadores de doenças crônicas, a partir de 19/03/2020 até 06/04/2020, devem trabalhar em casa e seguir orientação do titular de cada pasta, com exceção dos servidores que atuam na área de segurança pública, sistema público de saúde e serviços de limpeza pública.
 { #art-6 }

@@ -26,7 +26,7 @@ hide:
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 45/2023"
-    O [Decreto nº 45/2023](../2023/decreto-45-2023.md) alterou substitui membros do Conselho Municipal de Assistência Social - CMAS.
+    O [Decreto nº 45/2023](../2023/decreto-45-2023.md) substitui membros do Conselho Municipal de Assistência Social - CMAS.
 
 <!-- início do texto -->
 

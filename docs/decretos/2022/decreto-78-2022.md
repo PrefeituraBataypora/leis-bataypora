@@ -36,7 +36,7 @@ hide:
     Retificou o art. 4º na publicação do Diário Oficial da ASSOMASUL (Edição nº 3240, de 20/12/2022, página 50): onde se lia "Com seus efeitos contados a partir de 1º de dezembro de 2023.", leia-se "Com seus efeitos contados a partir de 1º de janeiro de 2023.".
 
 !!! info "Alterado pelo Decreto nº 25/2024"
-    O [Decreto nº 25/2024](../2024/decreto-25-2024.md) alterou substitui membros do CACS FUNDEB nomeados para o quadriênio 2023/2026.
+    O [Decreto nº 25/2024](../2024/decreto-25-2024.md) substitui membros do CACS FUNDEB nomeados para o quadriênio 2023/2026.
 
 <!-- início do texto -->
 

@@ -26,7 +26,7 @@ hide:
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 13/2024"
-    O [Decreto nº 13/2024](../2024/decreto-13-2024.md) alterou substitui membros do Conselho Municipal de Promoção da Igualdade Racial - COMPIR nomeados pelo Decreto nº 25/2023.
+    O [Decreto nº 13/2024](../2024/decreto-13-2024.md) substitui membros do Conselho Municipal de Promoção da Igualdade Racial - COMPIR nomeados pelo Decreto nº 25/2023.
 
 !!! info "Alterado pelo Decreto nº 18/2024"
     O [Decreto nº 18/2024](../2024/decreto-18-2024.md) alterou a composição do Conselho Municipal de Promoção da Igualdade Racial - COMPIR (substituição de membro titular da Secretaria Municipal de Assistência Social).

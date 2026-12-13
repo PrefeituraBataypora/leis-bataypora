@@ -52,10 +52,10 @@ hide:
     O [Decreto nº 92/2024](decreto-92-2024.md) alterou substituição de membros suplentes do Conselho Municipal de Turismo.
 
 !!! info "Alterado pelo Decreto nº 16/2025"
-    O [Decreto nº 16/2025](../2025/decreto-16-2025.md) alterou substitui dois membros suplentes do Conselho Municipal de Turismo.
+    O [Decreto nº 16/2025](../2025/decreto-16-2025.md) substitui dois membros suplentes do Conselho Municipal de Turismo.
 
 !!! info "Alterado pelo Decreto nº 83/2025"
-    O [Decreto nº 83/2025](../2025/decreto-83-2025.md) alterou substitui membro suplente representante do Poder Executivo Municipal.
+    O [Decreto nº 83/2025](../2025/decreto-83-2025.md) substitui membro suplente representante do Poder Executivo Municipal.
 
 <!-- início do texto -->
 

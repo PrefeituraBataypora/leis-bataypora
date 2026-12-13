@@ -26,7 +26,7 @@ hide:
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 67/2024"
-    O [Decreto nº 67/2024](../2024/decreto-67-2024.md) alterou substitui membros do Conselho Municipal de Meio Ambiente (Poder Legislativo Municipal).
+    O [Decreto nº 67/2024](../2024/decreto-67-2024.md) substitui membros do Conselho Municipal de Meio Ambiente (Poder Legislativo Municipal).
 
 <!-- início do texto -->
 

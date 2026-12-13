@@ -26,7 +26,7 @@ hide:
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 49/2025"
-    O [Decreto nº 49/2025](../2025/decreto-49-2025.md) alterou substitui membros da Comissão Municipal Intersetorial para elaboração do Plano Municipal pela Primeira Infância – PMPI.
+    O [Decreto nº 49/2025](../2025/decreto-49-2025.md) substitui membros da Comissão Municipal Intersetorial para elaboração do Plano Municipal pela Primeira Infância – PMPI.
 
 <!-- início do texto -->
 

@@ -32,7 +32,7 @@ hide:
 
 **O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais;
 
-CONSIDERANDO a decisão do Processo de Sindicância 002/2020 instaurado pela Portaria nº 175, de 15 de outubro de 2020.
+CONSIDERANDO a decisão do Processo de Sindicância 002/2020 instaurado pela [Portaria nº 175](../2020/portaria-175-2020.md), de 15 de outubro de 2020.
 
 **RESOLVE:**
 

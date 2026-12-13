@@ -26,7 +26,7 @@ hide:
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 34/2024"
-    O [Decreto nº 34/2024](../2024/decreto-34-2024.md) alterou substitui membros do Conselho Municipal de Alimentação Escolar – COMAE anteriormente nomeados.
+    O [Decreto nº 34/2024](../2024/decreto-34-2024.md) substitui membros do Conselho Municipal de Alimentação Escolar – COMAE anteriormente nomeados.
 
 <!-- início do texto -->
 

@@ -36,7 +36,7 @@ Nomeia Comissão Organizadora do Processo Seletivo Simplificado, a ser realizado
 
 CONSIDERANDO o deferimento do Executivo Municipal à C.I./ADM/N°07/2023 de 07 de fevereiro de 2023, que tem por finalidade a autorização de contratação de pessoa jurídica especializada na prestação de serviços de agente de integração de estudantes para atuarem como estagiários e administração do programa de estágio do município.
 
-CONSIDERANDO o Decreto n° 100, de 18 de novembro de 2020, que dispõe sobre o estágio de complementação educacional para estudantes de estabelecimentos oficiais de ensino superior e dá outras providências.
+CONSIDERANDO o [Decreto n° 100, de 18 de novembro de 2020](../../decretos/2020/decreto-100-2020.md), que dispõe sobre o estágio de complementação educacional para estudantes de estabelecimentos oficiais de ensino superior e dá outras providências.
 
 **RESOLVE:**
 

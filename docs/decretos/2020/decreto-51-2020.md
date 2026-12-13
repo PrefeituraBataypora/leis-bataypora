@@ -11,6 +11,12 @@ publicacao:
     paginas: "pág. 59"
     tipo: "publicação"
     link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/26971/2623---18-06-20.pdf#page=59"
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2637
+    data: 2020-07-08
+    paginas: "págs. 47 a 48"
+    tipo: "republicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/31825/2637---08-07-20.pdf#page=47"
 hide:
   - toc
 ---
@@ -19,10 +25,14 @@ hide:
 
 > Declara inservíveis os bens móveis que especifica, inscritos no Patrimônio Público Municipal de Batayporã-MS, e dá outras providências.
 
-**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2623, de 18/06/2020, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/26971/2623---18-06-20.pdf#page=59){ target="_blank" rel="noopener" }.
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2623, de 18/06/2020, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/26971/2623---18-06-20.pdf#page=59){ target="_blank" rel="noopener" }.  
+**Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2637, de 08/07/2020, págs. 47 a 48](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/31825/2637---08-07-20.pdf#page=47){ target="_blank" rel="noopener" }.
 
 !!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+!!! info "Republicação (08/07/2020)"
+    Publicado em 18/06/2020 e republicado por incorreção em 08/07/2020, quando a primeira publicação foi tornada sem efeito. A primeira publicação não trazia a primeira grade aradora, a plantadeira de mandioca, a grade aradora verde nem a carcaça de trator Massey Ferguson 283. Vale o texto abaixo, da republicação.
 
 <!-- início do texto -->
 
@@ -48,8 +58,12 @@ CONSIDERANDO os bens móveis que não apresentam mais condições de aproveitame
 | 2 | 1 | VEÍCULO: TRATOR FORD 610<br>MODELO 200<br>SÉRIE 0021542<br>COR AZUL E AGREGADOR<br>COM LÂMINA TIPO CONCHA | |
 | 3 | 1 | VEÍCULO: ÔNIBUS MERCEDEZ BENZ/APACHES 21U<br>CHASSIS 9B M38406728295388<br>CODIGO RENAVAM 777276100<br>PLACA DAJ 1766<br>COR BRANCA | |
 | 4 | 1 | CALCARIADEIRA<br>MODELO DCF 6000 CORREIRA<br>SÉRIE 07410001001<br>COR VERMELHA | |
-| 5 | | SUCATA DE ÔNIBUS (APROXIMADAMENTE 7 A 8 TONELADAS) | |
-| 6 | | SUCATA DIVERSAS (APROXIMADAMENTE 3 TONELADAS) | |
+| 5 | 1 | GRADE ARADORA INCOMPLETA | |
+| 6 | 1 | PLANTADEIRA DE MANDIOCVA INCOMPLETA | |
+| 7 | 1 | GRADE ARADORA INCOMPLETA – COR VERDE | |
+| 8 | | SUCATA DE ÔNIBUS (APROXIMADAMENTE 7 A 8 TONELADAS) | |
+| 9 | | SUCATA DIVERSAS (APROXIMADAMENTE 3 TONELADAS) | |
+| 10 | 1 | CARCAÇA DE TRATOR MASSEY FERGUSON 283 | |
 
 **Art. 2º** - Será nomeada uma Comissão de Avaliação dos Bens Móveis constantes do artigo anterior, que apresentará Relatório de Vistoria e Avaliação, com a finalidade de baixa e/ou alienação através de Processo Licitatório na modalidade Leilão, conforme dispõe o art. 17 da Lei 8.666/93 e alterações posteriores.
 { #art-2 }

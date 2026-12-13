@@ -26,7 +26,7 @@ hide:
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 11/2024"
-    O [Decreto nº 11/2024](../2024/decreto-11-2024.md) alterou substitui membros do Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti.
+    O [Decreto nº 11/2024](../2024/decreto-11-2024.md) substitui membros do Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti.
 
 <!-- início do texto -->
 

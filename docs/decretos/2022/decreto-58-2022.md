@@ -26,7 +26,7 @@ hide:
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 55/2024"
-    O [Decreto nº 55/2024](../2024/decreto-55-2024.md) alterou substitui os membros representantes do Poder Legislativo Municipal na Comissão Municipal de Monitoramento e Avaliação do Plano Municipal de Educação - CMMA-PME.
+    O [Decreto nº 55/2024](../2024/decreto-55-2024.md) substitui os membros representantes do Poder Legislativo Municipal na Comissão Municipal de Monitoramento e Avaliação do Plano Municipal de Educação - CMMA-PME.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 85/2024](../2024/decreto-85-2024.md).

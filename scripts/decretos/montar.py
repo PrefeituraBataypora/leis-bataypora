@@ -272,7 +272,7 @@ def revogacoes():
                     cab = '!!! danger "Decreto revogado"' if total else (
                         f'!!! info "{"Revogado em parte" if tipo == "revoga" else "Alterado"} pelo Decreto nº {n}/{ano_de}"')
                     frase = (f"Revogado {x['o_que']} pelo [Decreto nº {n}/{ano_de}]({rel})." if tipo == "revoga" else
-                             f"O [Decreto nº {n}/{ano_de}]({rel}) alterou {x['o_que']}.")
+                             f"O [Decreto nº {n}/{ano_de}]({rel}) alterou {x['o_que']}.".replace(" alterou substitui ", " substitui "))
                     bs = p.read_text().rstrip("\n").split("\n\n")
                     if any(b.startswith(cab) and slug(n, ano_de) in b for b in bs):
                         continue

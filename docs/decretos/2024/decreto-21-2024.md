@@ -30,7 +30,7 @@ hide:
 **Decreto nº 21, de 12 de abril de 2024.**
 { .centro }
 
-Altera a ementa e o art. 1º do Decreto nº 92/2020, de 29 de outubro de 2020, que criou a Escola Municipal Shiozo Takahashi, e dá outras providências.
+Altera a ementa e o art. 1º do [Decreto nº 92/2020](../2020/decreto-92-2020.md), de 29 de outubro de 2020, que criou a Escola Municipal Shiozo Takahashi, e dá outras providências.
 
 O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo das atribuições lhe conferidas pela [Lei Orgânica Municipal](../../lei-organica/lei-organica.md);
 

@@ -36,7 +36,7 @@ O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL, no uso e gozo 
 
 **DECRETA:**
 
-**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal dos Direitos da Mulher – CMDM, e complementar o mandato no período de 22/03/2021 a 08/09/2022, em substituição a membros nomeados por meio do Decreto nº 85, de 5 de outubro de 2020.
+**Art. 1º** - Nomear os representantes, abaixo relacionados, para compor o Conselho Municipal dos Direitos da Mulher – CMDM, e complementar o mandato no período de 22/03/2021 a 08/09/2022, em substituição a membros nomeados por meio do [Decreto nº 85, de 5 de outubro de 2020](../2020/decreto-85-2020.md).
 { #art-1 }
 
 | Órgão/Entidade | Membro | Em substituição a |

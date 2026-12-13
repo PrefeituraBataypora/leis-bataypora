@@ -26,10 +26,10 @@ hide:
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-65-2022/decreto-65-2022.pdf), e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 47/2023"
-    O [Decreto nº 47/2023](../2023/decreto-47-2023.md) alterou substitui os representantes do Conselho Comunitário de Segurança Pública no CMDM.
+    O [Decreto nº 47/2023](../2023/decreto-47-2023.md) substitui os representantes do Conselho Comunitário de Segurança Pública no CMDM.
 
 !!! info "Alterado pelo Decreto nº 12/2024"
-    O [Decreto nº 12/2024](../2024/decreto-12-2024.md) alterou substitui membros do Conselho Municipal dos Direitos da Mulher – CMDM (com as alterações do Decreto nº 47/2023).
+    O [Decreto nº 12/2024](../2024/decreto-12-2024.md) substitui membros do Conselho Municipal dos Direitos da Mulher – CMDM (com as alterações do Decreto nº 47/2023).
 
 <!-- início do texto -->
 
