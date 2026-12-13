@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3898, de 06/08/2025, pág. 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127263/3898---06-08-2025.pdf#page=46){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3899, de 07/08/2025, pág. 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127324/3899---07-08-2025.pdf#page=51){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-camara-29-2025.pdf){ .md-button download="portaria-camara-29-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-camara-29-2025.docx){ .md-button download="portaria-camara-29-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-camara-29-2025.txt){ .md-button download="portaria-camara-29-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-camara-29-2025.md.txt){ .md-button download="portaria-camara-29-2025.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO - Portaria 029-2025.**
 { .centro }

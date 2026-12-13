@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3225, de 29/11/2022, págs. 30 a 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75905/3225---29-11-22.pdf#page=30){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3226, de 30/11/2022, pág. 110](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76086/3226---30-11-22.pdf#page=110){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2022/portaria-camara-38-2022.pdf){ .md-button download="portaria-camara-38-2022.pdf" } [Word (.docx)](../../baixar/portarias/2022/portaria-camara-38-2022.docx){ .md-button download="portaria-camara-38-2022.docx" } [Texto (.txt)](../../baixar/portarias/2022/portaria-camara-38-2022.txt){ .md-button download="portaria-camara-38-2022.txt" } [Markdown (.md)](../../baixar/portarias/2022/portaria-camara-38-2022.md.txt){ .md-button download="portaria-camara-38-2022.md" }
+<!-- início do texto -->
 
 **Republicado por incorreção - Portaria nº. 038/2022 de 22 de novembro de 2022.**
 { .centro }

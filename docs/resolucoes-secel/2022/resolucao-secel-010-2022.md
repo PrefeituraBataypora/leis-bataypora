@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3139, de 22/07/2022, págs. 84 a 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70767/3139---22-07-22.pdf#page=84){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2022/resolucao-secel-010-2022.pdf){ .md-button download="resolucao-secel-010-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2022/resolucao-secel-010-2022.docx){ .md-button download="resolucao-secel-010-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2022/resolucao-secel-010-2022.txt){ .md-button download="resolucao-secel-010-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2022/resolucao-secel-010-2022.md.txt){ .md-button download="resolucao-secel-010-2022.md" }
+<!-- início do texto -->
 
 **Resolução SECEL n° 010/2022, de 10 de junho de 2022.**
 { .centro }

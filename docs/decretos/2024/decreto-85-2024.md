@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3669, de 05/09/2024, pág. 114](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/108654/3669---05-09-2024.pdf#page=114){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 31/2025](../2025/decreto-31-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-85-2024.pdf){ .md-button download="decreto-85-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-85-2024.docx){ .md-button download="decreto-85-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-85-2024.txt){ .md-button download="decreto-85-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-85-2024.md.txt){ .md-button download="decreto-85-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 85, de 4 de setembro de 2024.**
 { .centro .revogado .tudo }

@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4005, de 07/01/2026, pág. 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136112/4005---07-01-2026.pdf#page=85){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4006, de 08/01/2026, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136145/4006---08-01-2026.pdf#page=66){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-1-2026.pdf){ .md-button download="portaria-1-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-1-2026.docx){ .md-button download="portaria-1-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-1-2026.txt){ .md-button download="portaria-1-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-1-2026.md.txt){ .md-button download="portaria-1-2026.md" }
+<!-- início do texto -->
 
 **Republicar por incorreção Portaria nº. 001, de 06 de janeiro de 2026.**
 { .centro }

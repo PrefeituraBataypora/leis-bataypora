@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3277, de 09/02/2023, págs. 61 a 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=61){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 11/2024"
     O [Decreto nº 11/2024](../2024/decreto-11-2024.md) alterou substitui membros do Comitê Municipal de Mobilização, Prevenção e Combate ao Vetor Aedes Aegypti.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-13-2023.pdf){ .md-button download="decreto-13-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-13-2023.docx){ .md-button download="decreto-13-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-13-2023.txt){ .md-button download="decreto-13-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-13-2023.md.txt){ .md-button download="decreto-13-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 13, de 8 de fevereiro de 2023.**
 { .centro }

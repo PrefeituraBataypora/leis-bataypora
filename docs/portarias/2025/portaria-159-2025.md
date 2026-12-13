@@ -29,10 +29,10 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3863, de 17/06/2025, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124376/3863---17-06-2025.pdf#page=73){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3878, de 09/07/2025, pág. 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125622/3878---09-07-2025.pdf#page=61){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-159-2025.pdf){ .md-button download="portaria-159-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-159-2025.docx){ .md-button download="portaria-159-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-159-2025.txt){ .md-button download="portaria-159-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-159-2025.md.txt){ .md-button download="portaria-159-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº. 159, de 16 de junho de 2025.**
 { .centro }

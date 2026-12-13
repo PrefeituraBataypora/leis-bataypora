@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3647, de 06/08/2024, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/107529/3647---06-08-2024.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2024/resolucao-secel-005-2024.pdf){ .md-button download="resolucao-secel-005-2024.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2024/resolucao-secel-005-2024.docx){ .md-button download="resolucao-secel-005-2024.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2024/resolucao-secel-005-2024.txt){ .md-button download="resolucao-secel-005-2024.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2024/resolucao-secel-005-2024.md.txt){ .md-button download="resolucao-secel-005-2024.md" }
+<!-- início do texto -->
 
 **Resolução Secel nº. 005-2024, de 05 de agosto de 2024.**
 { .centro }

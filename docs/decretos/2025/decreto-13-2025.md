@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3781, de 17/02/2025, pág. 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116183/3781---17-02-2025.pdf#page=74){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 34/2026](../2026/decreto-34-2026.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-13-2025.pdf){ .md-button download="decreto-13-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-13-2025.docx){ .md-button download="decreto-13-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-13-2025.txt){ .md-button download="decreto-13-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-13-2025.md.txt){ .md-button download="decreto-13-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 13, de 14 de fevereiro de 2025.**
 { .centro .revogado .tudo }

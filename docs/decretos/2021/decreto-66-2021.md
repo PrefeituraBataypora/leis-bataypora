@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2839, de 04/05/2021, págs. 57 a 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/48316/2839---04-05-21.pdf#page=57){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Revogado em parte pelo Decreto nº 49/2022"
     Revogado o Anexo Único pelo [Decreto nº 49/2022](../2022/decreto-49-2022.md).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-66-2021.pdf){ .md-button download="decreto-66-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-66-2021.docx){ .md-button download="decreto-66-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-66-2021.txt){ .md-button download="decreto-66-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-66-2021.md.txt){ .md-button download="decreto-66-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 66, de 3 de maio de 2021.**
 { .centro }

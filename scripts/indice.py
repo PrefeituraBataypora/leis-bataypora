@@ -1,8 +1,7 @@
 """Gera um índice (títulos, capítulos, seções e subseções, com links para os artigos) no topo das
 leis que têm essa divisão, no mesmo formato do índice do Código Tributário.
 
-O índice fica num quadro "Índice", logo depois dos botões de download, e não entra nos arquivos
-para baixar (o exportar.py tira os quadros). Rodar de novo substitui o índice anterior.
+O índice fica num quadro "Índice", logo depois da marca do início do texto. Rodar de novo substitui o índice anterior.
 Uso: python scripts/indice.py [página.md ...]   (sem argumentos: todas as leis com 3+ divisões)
 """
 import re
@@ -101,7 +100,7 @@ def aplicar(pagina: Path):
     if sum(1 for i in itens if i[0] is not None) < 3:
         return False
     bloco = '!!! abstract "Índice"\n' + "\n".join("    " + l for l in tabela(itens)) + "\n"
-    m = re.search(r"^Baixar: .*$", texto, re.M)
+    m = re.search(r"^<!-- início do texto.*$", texto, re.M)
     texto = texto[:m.end()] + "\n\n" + bloco + texto[m.end():]
     pagina.write_text(re.sub(r"\n{3,}", "\n\n", texto))
     return True

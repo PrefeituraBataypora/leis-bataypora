@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2773, de 26/01/2021, pág. 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41547/2773---26-01-21.pdf#page=28){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Revogada pela [Resolução SECEL nº 006/2021](resolucao-secel-006-2021.md).
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2021/resolucao-secel-004-2021.pdf){ .md-button download="resolucao-secel-004-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2021/resolucao-secel-004-2021.docx){ .md-button download="resolucao-secel-004-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2021/resolucao-secel-004-2021.txt){ .md-button download="resolucao-secel-004-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2021/resolucao-secel-004-2021.md.txt){ .md-button download="resolucao-secel-004-2021.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº. 004/2021, 22 de janeiro de 2021.**
 { .centro }

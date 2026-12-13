@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4044, de 04/03/2026, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139244/4044---04-03-2026.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 21/2026](decreto-21-2026.md).
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-18-2026.pdf){ .md-button download="decreto-18-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-18-2026.docx){ .md-button download="decreto-18-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-18-2026.txt){ .md-button download="decreto-18-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-18-2026.md.txt){ .md-button download="decreto-18-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 18, de 3 de março de 2026.**
 { .centro .revogado .tudo }

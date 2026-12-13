@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3114, de 15/06/2022, págs. 100 a 101](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69188/3114---15-06-22.pdf#page=100){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2022/portaria-camara-16-2022.pdf){ .md-button download="portaria-camara-16-2022.pdf" } [Word (.docx)](../../baixar/portarias/2022/portaria-camara-16-2022.docx){ .md-button download="portaria-camara-16-2022.docx" } [Texto (.txt)](../../baixar/portarias/2022/portaria-camara-16-2022.txt){ .md-button download="portaria-camara-16-2022.txt" } [Markdown (.md)](../../baixar/portarias/2022/portaria-camara-16-2022.md.txt){ .md-button download="portaria-camara-16-2022.md" }
+<!-- início do texto -->
 
 **Portaria nº. 016/2022 de 07 de junho de 2022.**
 { .centro }

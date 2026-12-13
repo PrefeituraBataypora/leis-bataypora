@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3763, de 22/01/2025, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114286/3763---22-01-2025.pdf#page=53){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-camara-13-2025.pdf){ .md-button download="portaria-camara-13-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-camara-13-2025.docx){ .md-button download="portaria-camara-13-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-camara-13-2025.txt){ .md-button download="portaria-camara-13-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-camara-13-2025.md.txt){ .md-button download="portaria-camara-13-2025.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº 013//2025.**
 { .centro }

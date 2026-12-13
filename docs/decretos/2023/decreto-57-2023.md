@@ -22,7 +22,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3402, de 11/08/2023, pág. 141](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89564/3402---11-08-2023.pdf#page=141){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 16/2024"
@@ -34,7 +34,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 14/2025"
     O [Decreto nº 14/2025](../2025/decreto-14-2025.md) alterou substitui membros do Conselho Municipal de Saúde e atualiza a composição do conselho (já alterado pelos Decretos nº 16/2024 e nº 62/2024).
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-57-2023.pdf){ .md-button download="decreto-57-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-57-2023.docx){ .md-button download="decreto-57-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-57-2023.txt){ .md-button download="decreto-57-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-57-2023.md.txt){ .md-button download="decreto-57-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 57, de 10 de agosto de 2023.**
 { .centro }

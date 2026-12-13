@@ -111,3 +111,73 @@
   white-space: nowrap;
   font-weight: 700;
 }
+
+/* Impressão (Ctrl+P; docs/javascripts/imprimir.js): a página como no site, sem o que só serve na tela, com as tabelas
+   inteiras */
+.so-na-impressao {
+  display: none;
+}
+.imprimindo .md-typeset table:not([class]) th,
+.imprimindo .md-typeset table:not([class]) td,
+.imprimindo .md-typeset table.revogado th,
+.imprimindo .md-typeset table.revogado td {
+  min-width: 0;
+  padding: .4em .7em;
+}
+@media print {
+  /* com o site no modo escuro, as margens da folha sairiam pretas */
+  :root,
+  body,
+  [data-md-color-scheme] {
+    color-scheme: light !important;
+    background: #fff !important;
+  }
+  .md-typeset .headerlink,
+  .md-content__button,
+  .md-top,
+  .md-footer {
+    display: none !important;
+  }
+  .md-typeset .fonte-impressa {
+    display: block;
+    margin-top: 2em;
+    padding-top: .6em;
+    border-top: .05rem solid var(--md-default-fg-color--lightest);
+    font-size: .56rem;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  /* as cores dos avisos saem sem precisar marcar "Gráficos de segundo plano" */
+  .md-typeset .admonition,
+  .md-typeset .admonition-title {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .md-typeset .admonition,
+  .md-typeset tr {
+    break-inside: avoid;
+  }
+  .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4 {
+    break-after: avoid;
+  }
+  .md-typeset thead {
+    display: table-header-group;
+  }
+  .md-typeset__scrollwrap,
+  .md-typeset__table,
+  .md-typeset table:not([class]) {
+    overflow: visible !important;
+  }
+  .md-typeset__scrollwrap {
+    margin: 1em 0;
+  }
+  .md-typeset__table {
+    padding: 0;
+    margin: 0;
+  }
+  .md-typeset table:not([class]),
+  .md-typeset table.revogado {
+    display: table;
+    max-width: none;
+  }
+}

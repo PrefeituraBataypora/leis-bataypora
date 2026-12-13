@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3994, de 19/12/2025, pág. 150](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135459/3994---19-12-2025.pdf#page=150){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3995, de 22/12/2025, pág. 197](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135609/3995---22-12-2025.pdf#page=197){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-251-2025.pdf){ .md-button download="portaria-251-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-251-2025.docx){ .md-button download="portaria-251-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-251-2025.txt){ .md-button download="portaria-251-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-251-2025.md.txt){ .md-button download="portaria-251-2025.md" }
+<!-- início do texto -->
 
 **Republicar por incorreção Portaria nº 251, de 18 de dezembro de 2025.**
 { .centro }

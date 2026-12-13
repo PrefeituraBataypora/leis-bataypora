@@ -18,6 +18,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import baixar  # noqa: E402
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from marca import MARCA  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
@@ -171,10 +173,10 @@ hide:
 
 > {em}
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     {aviso}
 
-Baixar: [PDF](../../baixar/leis-ordinarias/{ano}/{slug}.pdf){{ .md-button download="{slug}.pdf" }} [Word (.docx)](../../baixar/leis-ordinarias/{ano}/{slug}.docx){{ .md-button download="{slug}.docx" }} [Texto (.txt)](../../baixar/leis-ordinarias/{ano}/{slug}.txt){{ .md-button download="{slug}.txt" }} [Markdown (.md)](../../baixar/leis-ordinarias/{ano}/{slug}.md.txt){{ .md-button download="{slug}.md" }}
+{MARCA}
 
 {md}"""
     def link(x):

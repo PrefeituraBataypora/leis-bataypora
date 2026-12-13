@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3540, de 04/03/2024, págs. 127 a 128](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/98790/3540---04-03-2024.pdf#page=127){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-camara-6-2024.pdf){ .md-button download="portaria-camara-6-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-camara-6-2024.docx){ .md-button download="portaria-camara-6-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-camara-6-2024.txt){ .md-button download="portaria-camara-6-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-camara-6-2024.md.txt){ .md-button download="portaria-camara-6-2024.md" }
+<!-- início do texto -->
 
 **Portaria n.º 006/2024 de 01 de março de 2024.**
 { .centro }

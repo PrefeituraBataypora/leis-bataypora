@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3053, de 17/03/2022, pág. 117](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62789/3053---17-03-22.pdf#page=117){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3297, de 13/03/2023, pág. 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80827/3297---13-03-2023.pdf#page=58){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-17-2022/decreto-17-2022.pdf), e **ainda em revisão**.
 
 !!! info "Retificação (10/03/2023)"
     Retificou a publicação do Decreto nº 17, de 3 de março de 2022, no Diário Oficial da ASSOMASUL de 17/03/2022 (Edição nº 3053, página 117), no art. 1º (Contrato nº 001/2018, STAF SISTEMAS LTDA, Empenho nº 1/2021): onde se leu R$ 13.204,38, leia-se R$ 13.204,68.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-17-2022.pdf){ .md-button download="decreto-17-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-17-2022.docx){ .md-button download="decreto-17-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-17-2022.txt){ .md-button download="decreto-17-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-17-2022.md.txt){ .md-button download="decreto-17-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 17, de 3 de março de 2022.**
 { .centro }

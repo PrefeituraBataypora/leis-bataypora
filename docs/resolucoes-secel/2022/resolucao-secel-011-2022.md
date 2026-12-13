@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3152, de 10/08/2022, págs. 74 a 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71860/3152---10-08-22.pdf#page=74){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Republicada por incorreção, com mudanças no regimento, pela [Resolução SECEL nº 003/2023](../2023/resolucao-secel-003-2023.md). O Diário pula do art. 9º para o art. 13.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2022/resolucao-secel-011-2022.pdf){ .md-button download="resolucao-secel-011-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2022/resolucao-secel-011-2022.docx){ .md-button download="resolucao-secel-011-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2022/resolucao-secel-011-2022.txt){ .md-button download="resolucao-secel-011-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2022/resolucao-secel-011-2022.md.txt){ .md-button download="resolucao-secel-011-2022.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 011/2022, 05 de agosto de 2022.**
 { .centro }

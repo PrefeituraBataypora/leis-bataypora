@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2797, de 03/03/2021, págs. 49 a 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43582/2797---03-03-21.pdf#page=49){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2805, de 15/03/2021, págs. 184 a 185](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/44364/2805---15-03-21.pdf#page=184){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
     Republicou o Decreto nº 35, de 1º de março de 2021, constando Fábio Vinicius Santana de Mello como suplente da Secretaria Municipal de Administração Finanças e Planejamento no lugar de Aberilza Correa da Silva (que constava no extrato original). Data da republicação não informada no arquivo extra-republicação.md.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-35-2021.pdf){ .md-button download="decreto-35-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-35-2021.docx){ .md-button download="decreto-35-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-35-2021.txt){ .md-button download="decreto-35-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-35-2021.md.txt){ .md-button download="decreto-35-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 35, de 1º de março de 2021.**
 { .centro }

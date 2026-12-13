@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3763, de 22/01/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114286/3763---22-01-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-8-2025.pdf){ .md-button download="decreto-8-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-8-2025.docx){ .md-button download="decreto-8-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-8-2025.txt){ .md-button download="decreto-8-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-8-2025.md.txt){ .md-button download="decreto-8-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 8, de 21 de janeiro de 2025.**
 { .centro }

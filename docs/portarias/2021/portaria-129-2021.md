@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2820, de 06/04/2021, pág. 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47219/2820---06-04-21.pdf#page=81){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-129-2021.pdf){ .md-button download="portaria-129-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-129-2021.docx){ .md-button download="portaria-129-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-129-2021.txt){ .md-button download="portaria-129-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-129-2021.md.txt){ .md-button download="portaria-129-2021.md" }
+<!-- início do texto -->
 
 **Portaria nº. 129, de 05 de abril de 2021.**
 { .centro }

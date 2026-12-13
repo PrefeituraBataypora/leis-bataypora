@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4208, de 28/10/2026, págs. 68 a 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/155402/4208---28-10-2026.pdf#page=68){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4209, de 29/10/2026, págs. 87 a 96](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/155501/4209---29-10-2026.pdf#page=87){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Saiu duas vezes seguidas no Diário nº 4208 e foi republicada por incorreção no Diário nº 4209, de 29/10/2026. O texto é o da republicação.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-027-2026.pdf){ .md-button download="resolucao-cmas-027-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-027-2026.docx){ .md-button download="resolucao-cmas-027-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-027-2026.txt){ .md-button download="resolucao-cmas-027-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-027-2026.md.txt){ .md-button download="resolucao-cmas-027-2026.md" }
+<!-- início do texto -->
 
 **Republicação por Incorreção da Resolução CMAS Nº 27/2026, de 27 de outubro de 2026.**
 { .centro }

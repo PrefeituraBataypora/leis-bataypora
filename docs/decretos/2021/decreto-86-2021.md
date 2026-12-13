@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2883, de 07/07/2021, pág. 173](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/50706/2883---07-07-21.pdf#page=173){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-86-2021.pdf){ .md-button download="decreto-86-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-86-2021.docx){ .md-button download="decreto-86-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-86-2021.txt){ .md-button download="decreto-86-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-86-2021.md.txt){ .md-button download="decreto-86-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 86, de 2 de julho de 2021.**
 { .centro }

@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3562, de 05/04/2024, pág. 129](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/102612/3562---05-04-2024.pdf#page=129){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 79/2024](decreto-79-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-19-2024.pdf){ .md-button download="decreto-19-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-19-2024.docx){ .md-button download="decreto-19-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-19-2024.txt){ .md-button download="decreto-19-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-19-2024.md.txt){ .md-button download="decreto-19-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 19, de 3 de abril de 2024.**
 { .centro .revogado .tudo }

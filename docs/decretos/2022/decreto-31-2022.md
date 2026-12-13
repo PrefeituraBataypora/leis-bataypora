@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3063, de 31/03/2022, págs. 171 a 172](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/65505/3063---31-03-22.pdf#page=171){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-31-2022.pdf){ .md-button download="decreto-31-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-31-2022.docx){ .md-button download="decreto-31-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-31-2022.txt){ .md-button download="decreto-31-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-31-2022.md.txt){ .md-button download="decreto-31-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 31, de 30 de março de 2022.**
 { .centro }

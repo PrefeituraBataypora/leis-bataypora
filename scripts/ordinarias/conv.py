@@ -1696,7 +1696,7 @@ def converter(num, extras=None, complementar=False):
     if re.search(r"\]\(#[^)]*[^\x00-\x7f]", texto):  # links para âncoras com acento: sumário do Word
         texto = sumario_do_word(texto)
     # imagens que o pandoc deixa como <img> (com largura em polegadas) viram imagem Markdown: o tamanho fica por conta
-    # do site, e o exportar.py leva as imagens em Markdown para o PDF e o Word (as <img> ficavam de fora)
+    # do site
     texto = re.sub(r'<img src="(media/[^"]+)"[^>]*?/?>', r"![](\1)", texto)
     texto = texto.replace("\\$", "$")  # o pandoc escapa o cifrão, mas o Markdown do site mostraria a barra
     # CPF e RG de pessoas citadas nas leis (doações, cessões) não vão para o site

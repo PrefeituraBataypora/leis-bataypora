@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2770, de 21/01/2021, pág. 48](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41328/2770---21-01-21.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 112/2021](decreto-112-2021.md).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-16-2021.pdf){ .md-button download="decreto-16-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-16-2021.docx){ .md-button download="decreto-16-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-16-2021.txt){ .md-button download="decreto-16-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-16-2021.md.txt){ .md-button download="decreto-16-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 16, de 18 de janeiro de 2021.**
 { .centro .revogado .tudo }

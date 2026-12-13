@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4126, de 02/07/2026, págs. 69 a 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148799/4126---02-07-2026.pdf#page=69){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4127, de 03/07/2026, pág. 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148870/4127---03-07-2026.pdf#page=70){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-122-2026.pdf){ .md-button download="portaria-122-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-122-2026.docx){ .md-button download="portaria-122-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-122-2026.txt){ .md-button download="portaria-122-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-122-2026.md.txt){ .md-button download="portaria-122-2026.md" }
+<!-- início do texto -->
 
 **REPUBLICAR POR INCORREÇÃO Portaria nº 122, de 30 de junho de 2026.**
 { .centro }

@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2814, de 26/03/2021, págs. 49 a 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/46418/2814---26-03-21.pdf#page=49){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 53/2021"
     O [Decreto nº 53/2021](decreto-53-2021.md) alterou o art. 2º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-48-2021.pdf){ .md-button download="decreto-48-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-48-2021.docx){ .md-button download="decreto-48-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-48-2021.txt){ .md-button download="decreto-48-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-48-2021.md.txt){ .md-button download="decreto-48-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 48, de 25 de março de 2021.**
 { .centro }

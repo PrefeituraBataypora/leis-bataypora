@@ -36,7 +36,7 @@ hide:
 **Anulação:** Diário Oficial dos Municípios (Assomasul) [nº 3784, de 20/02/2025, pág. 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116425/3784---20-02-2025.pdf#page=94){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3785, de 21/02/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116477/3785---21-02-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (19/02/2025)"
@@ -51,7 +51,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 58/2025](decreto-58-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-11-2025.pdf){ .md-button download="decreto-11-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-11-2025.docx){ .md-button download="decreto-11-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-11-2025.txt){ .md-button download="decreto-11-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-11-2025.md.txt){ .md-button download="decreto-11-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 11, de 11 de fevereiro de 2025.**
 { .centro .revogado .tudo }

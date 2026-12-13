@@ -28,13 +28,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3714, de 08/11/2024, págs. 115 a 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111039/3714---08-11-2024.pdf#page=115){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3720, de 19/11/2024, pág. 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111340/3720---19-11-2024.pdf#page=87){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (18/11/2024)"
     Retificação publicada no Diário Oficial dos Municípios (Assomasul) nº 3720, de 19/11/2024, pág. 87: no art. 1º, onde se leu “PREFEITURA MUNICIPAL DE BATAYPORÃ/SECEL”, leia-se “PREFEITURA MUNICIPAL DE BATAYPORÃ/SEGOV”.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-98-2024.pdf){ .md-button download="decreto-98-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-98-2024.docx){ .md-button download="decreto-98-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-98-2024.txt){ .md-button download="decreto-98-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-98-2024.md.txt){ .md-button download="decreto-98-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 98, de 07 de novembro de 2024.**
 { .centro }

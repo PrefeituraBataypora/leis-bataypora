@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3295, de 09/03/2023, pág. 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80677/3295---09-03-2023.pdf#page=67){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-19-2023.pdf){ .md-button download="decreto-19-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-19-2023.docx){ .md-button download="decreto-19-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-19-2023.txt){ .md-button download="decreto-19-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-19-2023.md.txt){ .md-button download="decreto-19-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 19, de 8 de março de 2023.**
 { .centro }

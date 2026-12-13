@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4070, de 10/04/2026, págs. 71 a 72](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/142460/4070---10-04-2026.pdf#page=71){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O título publicado diz “09 de abril de 2025”, mas a resolução é de 2026 (número 006/2026, aprovada em 08/04/2026 e homologada em 09/04/2026); a data aqui é 09/04/2026.
 
-Baixar: [PDF](../../baixar/resolucoes-cms/2026/resolucao-cms-006-2026.pdf){ .md-button download="resolucao-cms-006-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cms/2026/resolucao-cms-006-2026.docx){ .md-button download="resolucao-cms-006-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cms/2026/resolucao-cms-006-2026.txt){ .md-button download="resolucao-cms-006-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cms/2026/resolucao-cms-006-2026.md.txt){ .md-button download="resolucao-cms-006-2026.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO CMS/BATAYPORÃ Nº 006/2026 DE 09 DE ABRIL DE 2025.**
 { .centro }

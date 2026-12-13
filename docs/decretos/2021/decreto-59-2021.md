@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2825, de 13/04/2021, pág. 30](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47548/2825---13-04-21.pdf#page=30){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-59-2021.pdf){ .md-button download="decreto-59-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-59-2021.docx){ .md-button download="decreto-59-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-59-2021.txt){ .md-button download="decreto-59-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-59-2021.md.txt){ .md-button download="decreto-59-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 59, de 12 de abril de 2021.**
 { .centro }

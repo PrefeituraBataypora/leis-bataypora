@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4029, de 10/02/2026, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/138242/4029---10-02-2026.pdf#page=70){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-47-2026.pdf){ .md-button download="portaria-47-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-47-2026.docx){ .md-button download="portaria-47-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-47-2026.txt){ .md-button download="portaria-47-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-47-2026.md.txt){ .md-button download="portaria-47-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº. 47, de 9 de fevereiro de 2026.**
 { .centro }

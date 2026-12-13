@@ -22,7 +22,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3196, de 17/10/2022, págs. 33 a 34](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/74220/3196---17-10-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-65-2022/decreto-65-2022.pdf), e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 47/2023"
@@ -31,7 +31,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 12/2024"
     O [Decreto nº 12/2024](../2024/decreto-12-2024.md) alterou substitui membros do Conselho Municipal dos Direitos da Mulher – CMDM (com as alterações do Decreto nº 47/2023).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-65-2022.pdf){ .md-button download="decreto-65-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-65-2022.docx){ .md-button download="decreto-65-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-65-2022.txt){ .md-button download="decreto-65-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-65-2022.md.txt){ .md-button download="decreto-65-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 65, de 30 de setembro de 2022.**
 { .centro }

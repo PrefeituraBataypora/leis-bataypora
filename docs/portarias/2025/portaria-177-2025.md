@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3893, de 30/07/2025, págs. 38 a 39](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/126964/3893---30-07-2025.pdf#page=38){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-177-2025.pdf){ .md-button download="portaria-177-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-177-2025.docx){ .md-button download="portaria-177-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-177-2025.txt){ .md-button download="portaria-177-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-177-2025.md.txt){ .md-button download="portaria-177-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº. 177, de 29 de julho de 2025.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3490, de 20/12/2023, pág. 68](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94984/3490---20-12-2023.pdf#page=68){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cms/2023/resolucao-cms-007-2023.pdf){ .md-button download="resolucao-cms-007-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-cms/2023/resolucao-cms-007-2023.docx){ .md-button download="resolucao-cms-007-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-cms/2023/resolucao-cms-007-2023.txt){ .md-button download="resolucao-cms-007-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-cms/2023/resolucao-cms-007-2023.md.txt){ .md-button download="resolucao-cms-007-2023.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO CMS/BATAYPORÃ Nº 007/2023 DE 13 DE DEZEMBRO DE 2023**
 { .centro }

@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3328, de 27/04/2023, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85041/3328---27-04-2023.pdf#page=57){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3329, de 28/04/2023, pág. 184](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85059/3329---28-04-2023.pdf#page=184){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (27/04/2023)"
@@ -41,7 +41,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 46/2024](../2024/decreto-46-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-27-2023.pdf){ .md-button download="decreto-27-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-27-2023.docx){ .md-button download="decreto-27-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-27-2023.txt){ .md-button download="decreto-27-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-27-2023.md.txt){ .md-button download="decreto-27-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 27, de 26 de abril de 2023.**
 { .centro .revogado .tudo }

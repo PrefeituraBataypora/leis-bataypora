@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4175, de 10/09/2026, pág. 82](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152778/4175---10-09-2026.pdf#page=82){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-014-2026.pdf){ .md-button download="resolucao-secel-014-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-014-2026.docx){ .md-button download="resolucao-secel-014-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-014-2026.txt){ .md-button download="resolucao-secel-014-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-014-2026.md.txt){ .md-button download="resolucao-secel-014-2026.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº. 014-2026, de 09 de setembro de 2026.**
 { .centro }

@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3985, de 08/12/2025, pág. 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/134397/3985---08-12-2025.pdf#page=79){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3987, de 10/12/2025, págs. 54 a 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/134622/3987---10-12-2025.pdf#page=54){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/12/2025)"
     Tornou sem efeito a publicação do Decreto nº 84, de 4 de dezembro de 2025, veiculada no dia 8 de dezembro de 2025, à página 79, Edição nº 3985 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-84-2025.pdf){ .md-button download="decreto-84-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-84-2025.docx){ .md-button download="decreto-84-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-84-2025.txt){ .md-button download="decreto-84-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-84-2025.md.txt){ .md-button download="decreto-84-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 84, de 4 de dezembro de 2025.**
 { .centro }

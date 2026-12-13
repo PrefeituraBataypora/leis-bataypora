@@ -11,7 +11,7 @@ A legislação municipal de Batayporã (MS) em texto pesquisável, com históric
 Os textos vêm dos acervos da Prefeitura Municipal de Batayporã e foram convertidos
 automaticamente, alguns por OCR (reconhecimento de texto em documentos escaneados).
 
-!!! warning "Textos em revisão"
+!!! warning "Aviso"
     Alguns textos ainda estão **em revisão** e podem ter erros de conversão, principalmente nas
     leis escaneadas.
 

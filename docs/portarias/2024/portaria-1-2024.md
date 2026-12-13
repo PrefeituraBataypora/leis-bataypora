@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3525, de 09/02/2024, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97689/3525---09-02-2024.pdf#page=70){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3530, de 19/02/2024, pág. 252](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97905/3530---19-02-2024.pdf#page=252){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-1-2024.pdf){ .md-button download="portaria-1-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-1-2024.docx){ .md-button download="portaria-1-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-1-2024.txt){ .md-button download="portaria-1-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-1-2024.md.txt){ .md-button download="portaria-1-2024.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO POR INCORREÇÃO PORTARIA Nº 1, DE 15 DE JANEIRO DE 2024.**
 { .centro }

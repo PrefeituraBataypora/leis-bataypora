@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4146, de 30/07/2026, pág. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150660/4146---30-07-2026.pdf#page=42){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4148, de 03/08/2026, pág. 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150786/4148---03-08-2026.pdf#page=49){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (31/07/2026)"
     Retificou a publicação de 30/07/2026 no Diário Oficial da ASSOMASUL (Edição nº 4146, p. 42) referente ao inciso VI do art. 2º: onde se lia "Goleiro mais vazado: R$ 500,00 (quinhentos reais);", leia-se "Goleiro menos vazado: R$ 500,00 (quinhentos reais);" (retificação publicada no Diário Oficial da ASSOMASUL em 03/08/2026).
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-68-2026.pdf){ .md-button download="decreto-68-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-68-2026.docx){ .md-button download="decreto-68-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-68-2026.txt){ .md-button download="decreto-68-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-68-2026.md.txt){ .md-button download="decreto-68-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 68, de 29 de julho de 2026.**
 { .centro }

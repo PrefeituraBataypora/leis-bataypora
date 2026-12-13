@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3031, de 11/02/2022, págs. 56 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60908/3031---11-02-22.pdf#page=56){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2022/resolucao-secel-004-2022.pdf){ .md-button download="resolucao-secel-004-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2022/resolucao-secel-004-2022.docx){ .md-button download="resolucao-secel-004-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2022/resolucao-secel-004-2022.txt){ .md-button download="resolucao-secel-004-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2022/resolucao-secel-004-2022.md.txt){ .md-button download="resolucao-secel-004-2022.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 004/2022, 10 de fevereiro de 2022.**
 { .centro }

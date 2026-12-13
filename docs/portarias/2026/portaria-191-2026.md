@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4226, de 25/11/2026, págs. 1 a 2](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157165/4226---25-11-2026---SUPLEMENTO.pdf#page=1){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-191-2026.pdf){ .md-button download="portaria-191-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-191-2026.docx){ .md-button download="portaria-191-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-191-2026.txt){ .md-button download="portaria-191-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-191-2026.md.txt){ .md-button download="portaria-191-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº 191, de 25 de novembro de 2026.**
 { .centro }

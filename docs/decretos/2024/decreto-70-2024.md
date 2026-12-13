@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3629, de 11/07/2024, págs. 39 a 40](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/106202/3629---11-07-2024.pdf#page=39){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-70-2024.pdf){ .md-button download="decreto-70-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-70-2024.docx){ .md-button download="decreto-70-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-70-2024.txt){ .md-button download="decreto-70-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-70-2024.md.txt){ .md-button download="decreto-70-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 70, de 05 de Julho de 2024.**
 { .centro }

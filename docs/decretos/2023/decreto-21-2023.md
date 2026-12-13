@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3307, de 27/03/2023, pág. 157](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/82789/3307---27-03-2023.pdf#page=157){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-21-2023.pdf){ .md-button download="decreto-21-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-21-2023.docx){ .md-button download="decreto-21-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-21-2023.txt){ .md-button download="decreto-21-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-21-2023.md.txt){ .md-button download="decreto-21-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 21, de 24 de março de 2023.**
 { .centro }

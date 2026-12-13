@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4059, de 25/03/2026, pág. 123](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/141073/4059---25-03-2026.pdf#page=123){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-25-2026.pdf){ .md-button download="decreto-25-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-25-2026.docx){ .md-button download="decreto-25-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-25-2026.txt){ .md-button download="decreto-25-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-25-2026.md.txt){ .md-button download="decreto-25-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 25, de 24 de março de 2026.**
 { .centro }

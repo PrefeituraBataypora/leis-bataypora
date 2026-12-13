@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3625, de 05/07/2024, págs. 207 a 208](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105958/3625---05-07-2024.pdf#page=207){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 69/2024](decreto-69-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-64-2024.pdf){ .md-button download="decreto-64-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-64-2024.docx){ .md-button download="decreto-64-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-64-2024.txt){ .md-button download="decreto-64-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-64-2024.md.txt){ .md-button download="decreto-64-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 64, de 4 de julho de 2024.**
 { .centro .revogado .tudo }

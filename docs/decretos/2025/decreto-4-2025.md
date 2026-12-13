@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3755, de 10/01/2025, pág. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/113762/3755---10-01-2025.pdf#page=63){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-4-2025.pdf){ .md-button download="decreto-4-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-4-2025.docx){ .md-button download="decreto-4-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-4-2025.txt){ .md-button download="decreto-4-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-4-2025.md.txt){ .md-button download="decreto-4-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 4, de 9 de janeiro de 2025.**
 { .centro }

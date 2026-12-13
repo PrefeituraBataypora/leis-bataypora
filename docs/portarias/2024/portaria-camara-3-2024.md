@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3521, de 05/02/2024, pág. 119](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97412/3521---05-02-2024.pdf#page=119){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-camara-3-2024.pdf){ .md-button download="portaria-camara-3-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-camara-3-2024.docx){ .md-button download="portaria-camara-3-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-camara-3-2024.txt){ .md-button download="portaria-camara-3-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-camara-3-2024.md.txt){ .md-button download="portaria-camara-3-2024.md" }
+<!-- início do texto -->
 
 **Portaria n.º 003/2024 de 17 de Janeiro de 2024.**
 { .centro }

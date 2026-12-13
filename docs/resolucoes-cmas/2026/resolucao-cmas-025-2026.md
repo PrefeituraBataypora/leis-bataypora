@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4144, de 28/07/2026, págs. 108 a 110](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150353/4144---28-07-2026.pdf#page=108){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-025-2026.pdf){ .md-button download="resolucao-cmas-025-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-025-2026.docx){ .md-button download="resolucao-cmas-025-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-025-2026.txt){ .md-button download="resolucao-cmas-025-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-025-2026.md.txt){ .md-button download="resolucao-cmas-025-2026.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 25/2026, de 27 de julho de 2026.**
 { .centro }

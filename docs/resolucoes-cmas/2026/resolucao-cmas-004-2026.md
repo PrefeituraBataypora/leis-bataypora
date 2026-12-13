@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4019, de 27/01/2026, pág. 88](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137082/4019---27-01-2026.pdf#page=88){ target="_blank" rel="noopener" }.  
 **Errata:** Diário Oficial dos Municípios (Assomasul) [nº 4042, de 02/03/2026, pág. 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139121/4042---02-03-2026.pdf#page=94){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     No Diário nº 4020, de 28/01/2026, saiu com o número desta resolução o texto da Resolução nº 02/2026, com a mesma tabela de partilha do FEAS. A “Segunda Errata da Resolução CMAS Nº 04/2026” (Diário nº 4042, de 02/03/2026) corrige o título dessa tabela de 2025 para 2026. O texto aqui é o da publicação no Diário nº 4019.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-004-2026.pdf){ .md-button download="resolucao-cmas-004-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-004-2026.docx){ .md-button download="resolucao-cmas-004-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-004-2026.txt){ .md-button download="resolucao-cmas-004-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-004-2026.md.txt){ .md-button download="resolucao-cmas-004-2026.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 04/2026, de 26 de janeiro de 2026.**
 { .centro }

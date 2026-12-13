@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-44-2022/decreto-44-2022.pdf), e **ainda em revisão**.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-44-2022.pdf){ .md-button download="decreto-44-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-44-2022.docx){ .md-button download="decreto-44-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-44-2022.txt){ .md-button download="decreto-44-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-44-2022.md.txt){ .md-button download="decreto-44-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 44, de 30 de maio de 2022.**
 { .centro }

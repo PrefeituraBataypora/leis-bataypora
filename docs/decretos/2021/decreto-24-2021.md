@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2785, de 11/02/2021, págs. 83 a 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42756/2785---11-02-21.pdf#page=83){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2786, de 12/02/2021, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42800/2786---12-02-21.pdf#page=92){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação (12/02/2021)"
     Republicação por incorreção no Diário Oficial nº 2786 de 12/02/2021, corrigindo o art. 1º (de "dias 15 e 17 de fevereiro de 2021" para "dias 15 a 17 de fevereiro de 2021") e o art. 2º (retirando a menção à Secretaria Municipal de Saúde).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-24-2021.pdf){ .md-button download="decreto-24-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-24-2021.docx){ .md-button download="decreto-24-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-24-2021.txt){ .md-button download="decreto-24-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-24-2021.md.txt){ .md-button download="decreto-24-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 24, de 8 de fevereiro de 2021.**
 { .centro }

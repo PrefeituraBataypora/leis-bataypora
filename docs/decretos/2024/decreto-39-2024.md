@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3588, de 14/05/2024, págs. 35 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/103937/3588---14-05-2024.pdf#page=35){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-39-2024.pdf){ .md-button download="decreto-39-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-39-2024.docx){ .md-button download="decreto-39-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-39-2024.txt){ .md-button download="decreto-39-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-39-2024.md.txt){ .md-button download="decreto-39-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 39, de 09 de maio de 2024.**
 { .centro }

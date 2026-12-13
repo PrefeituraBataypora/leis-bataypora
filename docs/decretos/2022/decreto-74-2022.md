@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3219, de 21/11/2022, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75432/3219---21-11-22.pdf#page=64){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-74-2022/decreto-74-2022.pdf), e **ainda em revisão**.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-74-2022.pdf){ .md-button download="decreto-74-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-74-2022.docx){ .md-button download="decreto-74-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-74-2022.txt){ .md-button download="decreto-74-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-74-2022.md.txt){ .md-button download="decreto-74-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 74, de 16 de novembro de 2022.**
 { .centro }

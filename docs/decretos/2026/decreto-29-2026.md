@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4070, de 10/04/2026, pág. 62](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/142460/4070---10-04-2026.pdf#page=62){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-29-2026.pdf){ .md-button download="decreto-29-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-29-2026.docx){ .md-button download="decreto-29-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-29-2026.txt){ .md-button download="decreto-29-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-29-2026.md.txt){ .md-button download="decreto-29-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 29, de 9 de abril de 2026.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3696, de 15/10/2024, pág. 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/110170/3696---15-10-2024.pdf#page=31){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-216-2024.pdf){ .md-button download="portaria-216-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-216-2024.docx){ .md-button download="portaria-216-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-216-2024.txt){ .md-button download="portaria-216-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-216-2024.md.txt){ .md-button download="portaria-216-2024.md" }
+<!-- início do texto -->
 
 **Portaria nº 216, de 14 de outubro de 2024.**
 { .centro }

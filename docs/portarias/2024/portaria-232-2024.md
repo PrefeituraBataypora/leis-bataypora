@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3715, de 11/11/2024, págs. 18 a 19](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/111086/3715---11-11-2024.pdf#page=18){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-232-2024.pdf){ .md-button download="portaria-232-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-232-2024.docx){ .md-button download="portaria-232-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-232-2024.txt){ .md-button download="portaria-232-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-232-2024.md.txt){ .md-button download="portaria-232-2024.md" }
+<!-- início do texto -->
 
 **Portaria nº. 232, de 07 de novembro de 2024.**
 { .centro }

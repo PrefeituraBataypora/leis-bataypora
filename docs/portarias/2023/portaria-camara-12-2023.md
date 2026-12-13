@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3263, de 20/01/2023, págs. 42 a 43](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77708/3263---20-01-2023.pdf#page=42){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3267, de 26/01/2023, pág. 95](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77882/3267---26-01-2023.pdf#page=95){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-camara-12-2023.pdf){ .md-button download="portaria-camara-12-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-camara-12-2023.docx){ .md-button download="portaria-camara-12-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-camara-12-2023.txt){ .md-button download="portaria-camara-12-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-camara-12-2023.md.txt){ .md-button download="portaria-camara-12-2023.md" }
+<!-- início do texto -->
 
 **Republicado por Incorreção - Portaria N.º 012/2023 De 12 de janeiro de 2023.**
 { .centro }

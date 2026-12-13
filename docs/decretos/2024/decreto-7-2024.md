@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3518, de 31/01/2024, pág. 147](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97213/3518---31-01-2024.pdf#page=147){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3521, de 05/02/2024, pág. 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97412/3521---05-02-2024.pdf#page=116){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (02/02/2024)"
@@ -44,7 +44,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 79/2024](decreto-79-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-7-2024.pdf){ .md-button download="decreto-7-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-7-2024.docx){ .md-button download="decreto-7-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-7-2024.txt){ .md-button download="decreto-7-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-7-2024.md.txt){ .md-button download="decreto-7-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 7, de 30 de janeiro de 2024.**
 { .centro .revogado .tudo }

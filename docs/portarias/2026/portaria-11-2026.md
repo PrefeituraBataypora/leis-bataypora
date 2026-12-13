@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4010, de 14/01/2026, pág. 109](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136253/4010---14-01-2026.pdf#page=109){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-11-2026.pdf){ .md-button download="portaria-11-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-11-2026.docx){ .md-button download="portaria-11-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-11-2026.txt){ .md-button download="portaria-11-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-11-2026.md.txt){ .md-button download="portaria-11-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº. 11, de 13 de janeiro de 2026.**
 { .centro }

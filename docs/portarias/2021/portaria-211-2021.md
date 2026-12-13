@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2947, de 07/10/2021, pág. 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/54937/2947---07-10-21.pdf#page=46){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-211-2021.pdf){ .md-button download="portaria-211-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-211-2021.docx){ .md-button download="portaria-211-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-211-2021.txt){ .md-button download="portaria-211-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-211-2021.md.txt){ .md-button download="portaria-211-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 211, DE 5 DE OUTUBRO DE 2021.**
 { .centro }

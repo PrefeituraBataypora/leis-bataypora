@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3479, de 05/12/2023, pág. 76](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/94151/3479---05-12-2023.pdf#page=76){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-camara-43-2023.pdf){ .md-button download="portaria-camara-43-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-camara-43-2023.docx){ .md-button download="portaria-camara-43-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-camara-43-2023.txt){ .md-button download="portaria-camara-43-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-camara-43-2023.md.txt){ .md-button download="portaria-camara-43-2023.md" }
+<!-- início do texto -->
 
 **Portaria n.º 043/2023 de 04 de dezembro de 2023.**
 { .centro }

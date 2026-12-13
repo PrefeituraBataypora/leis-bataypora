@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4110, de 10/06/2026, págs. 36 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147560/4110---10-06-2026.pdf#page=36){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Revogado em parte pelo Decreto nº 58/2026"
     Revogado a nomeação do candidato relacionado no Anexo I pelo [Decreto nº 58/2026](decreto-58-2026.md).
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-46-2026.pdf){ .md-button download="decreto-46-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-46-2026.docx){ .md-button download="decreto-46-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-46-2026.txt){ .md-button download="decreto-46-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-46-2026.md.txt){ .md-button download="decreto-46-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 46, de 9 de junho de 2026.**
 { .centro }

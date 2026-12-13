@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4225, de 24/11/2026, págs. 100 a 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/156933/4225---24-11-2026.pdf#page=100){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-031-2026.pdf){ .md-button download="resolucao-cmas-031-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-031-2026.docx){ .md-button download="resolucao-cmas-031-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-031-2026.txt){ .md-button download="resolucao-cmas-031-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-031-2026.md.txt){ .md-button download="resolucao-cmas-031-2026.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO CMAS Nº 31/2026, DE 23 DE NOVEMBRO DE 2026.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3358, de 12/06/2023, pág. 6](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/86754/3358---12-06-2023.pdf#page=6){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-110-2023.pdf){ .md-button download="portaria-110-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-110-2023.docx){ .md-button download="portaria-110-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-110-2023.txt){ .md-button download="portaria-110-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-110-2023.md.txt){ .md-button download="portaria-110-2023.md" }
+<!-- início do texto -->
 
 **Portaria nº.110, de 09 de junho de 2023.**
 { .centro }

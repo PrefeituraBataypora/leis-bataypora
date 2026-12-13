@@ -1442,7 +1442,7 @@ def inserir_externa(num, onde, nota):
     if corpo in texto:
         return  # já inserida
     if onde == "topo":
-        i = texto.index("\nBaixar: ")
+        i = texto.index("\n" + converter.MARCA)
         texto = texto[:i] + "\n" + nota + "\n" + texto[i:]
     else:
         assert texto.count(onde) == 1, (num, onde)
@@ -1563,10 +1563,10 @@ def main():
         cab = ["---", f'title: "{titulo}"', f"data: {r['data']}", f"ementa: {converter.yaml_str(r['ementa'])}",
                f'extracao: "{extracao}"', f"fonte_doc: {converter.yaml_str(doc if doc == DIARIO else doc + ' (arquivo da prefeitura)')}",
                "revisao: pendente", "hide:", "  - toc", "---", "", f"# {titulo}", "", f"> {r['ementa']}", "",
-               f'!!! warning "Texto em revisão"\n    {aviso}', ""] + ([copia, ""] if copia else [])
+               f'!!! warning "Aviso"\n    {aviso}', ""] + ([copia, ""] if copia else [])
         for n in NOTAS.get(num, []):
             cab += [n, ""]
-        cab += [converter.botoes_download(f"{PASTA}/{slug}.md"), ""]
+        cab += [converter.MARCA, ""]
         (DOCS / PASTA / f"{slug}.md").write_text("\n".join(cab) + "\n" + texto.rstrip() + "\n")
         fontes_novas.append({
             "origem": "doc", "titulo": titulo, "titulo_detectado": titulo, "url": None, "pdf_local": None,

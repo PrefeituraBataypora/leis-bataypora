@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2987, de 09/12/2021, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/57681/2987---09-12-21.pdf#page=47){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-234-2021.pdf){ .md-button download="portaria-234-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-234-2021.docx){ .md-button download="portaria-234-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-234-2021.txt){ .md-button download="portaria-234-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-234-2021.md.txt){ .md-button download="portaria-234-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 234, de 30 de novembro de 2021.**
 { .centro }

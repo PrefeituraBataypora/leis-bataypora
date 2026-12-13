@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3838, de 13/05/2025, págs. 60 a 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/122531/3838---13-05-2025.pdf#page=60){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3841, de 16/05/2025, págs. 53 a 55](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/122741/3841---16-05-2025.pdf#page=53){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (15/05/2025)"
     Tornou sem efeito a publicação do Decreto nº 28, de 12 de maio de 2025, veiculada em 13/05/2025 nas páginas 60 e 63 da Edição nº 3838 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-28-2025.pdf){ .md-button download="decreto-28-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-28-2025.docx){ .md-button download="decreto-28-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-28-2025.txt){ .md-button download="decreto-28-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-28-2025.md.txt){ .md-button download="decreto-28-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 28, de 12 de maio de 2025.**
 { .centro }

@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, págs. 22 a 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=22){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3146, de 02/08/2022, pág. 31](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71531/3146---02-08-22.pdf#page=31){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Republicação"
     Republicação por incorreção do Decreto nº 45, de 3 de junho de 2022, incluindo o parágrafo único do art. 1º, que havia sido omitido no extrato publicado anteriormente (o arquivo não informa data própria da republicação, mantendo apenas a data original do decreto).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-45-2022.pdf){ .md-button download="decreto-45-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-45-2022.docx){ .md-button download="decreto-45-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-45-2022.txt){ .md-button download="decreto-45-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-45-2022.md.txt){ .md-button download="decreto-45-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 45, de 3 de junho de 2022.**
 { .centro }

@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2887, de 13/07/2021, pág. 59](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/50838/2887---13-07-21.pdf#page=59){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2891, de 19/07/2021, pág. 41](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51117/2891---19-07-21.pdf#page=41){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-175-2021.pdf){ .md-button download="portaria-175-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-175-2021.docx){ .md-button download="portaria-175-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-175-2021.txt){ .md-button download="portaria-175-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-175-2021.md.txt){ .md-button download="portaria-175-2021.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO DA PORTARIA Nº. 175, DE 7 DE JULHO DE 2021.**
 { .centro }

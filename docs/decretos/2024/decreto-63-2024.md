@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3624, de 04/07/2024, pág. 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105906/3624---04-07-2024.pdf#page=74){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3625, de 05/07/2024, pág. 209](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105958/3625---05-07-2024.pdf#page=209){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (04/07/2024)"
@@ -38,7 +38,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 74/2025](../2025/decreto-74-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-63-2024.pdf){ .md-button download="decreto-63-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-63-2024.docx){ .md-button download="decreto-63-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-63-2024.txt){ .md-button download="decreto-63-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-63-2024.md.txt){ .md-button download="decreto-63-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 63, de 3 de julho de 2024.**
 { .centro .revogado .tudo }

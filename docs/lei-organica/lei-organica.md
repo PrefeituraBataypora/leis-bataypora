@@ -16,10 +16,10 @@ hide:
 
 # Lei Orgânica do Município de Batayporã
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Texto do arquivo .doc da prefeitura, conferido com o PDF publicado (os pontos em que os dois divergem estão indicados) e **ainda em revisão**. Veja também o [PDF publicado pela prefeitura](https://ecrie.com.br/sistema/conteudos/arquivo/a_222_0_1_29092025102438.pdf) ([página de origem](https://bataypora.ms.gov.br/cidadao/legislacao-municipal/lei-organica-do-municipio-de-bataypora)).
 
-Baixar: [PDF](../baixar/lei-organica/lei-organica.pdf){ .md-button download="lei-organica.pdf" } [Word (.docx)](../baixar/lei-organica/lei-organica.docx){ .md-button download="lei-organica.docx" } [Texto (.txt)](../baixar/lei-organica/lei-organica.txt){ .md-button download="lei-organica.txt" } [Markdown (.md)](../baixar/lei-organica/lei-organica.md.txt){ .md-button download="lei-organica.md" }
+<!-- início do texto -->
 
 !!! abstract "Índice"
     | Divisão | Assunto | Artigos |

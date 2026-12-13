@@ -36,13 +36,13 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4020, de 28/01/2026, págs. 134 a 135](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137241/4020---28-01-2026.pdf#page=134){ target="_blank" rel="noopener" }.  
 **Errata:** Diário Oficial dos Municípios (Assomasul) [nº 4042, de 02/03/2026, pág. 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139121/4042---02-03-2026.pdf#page=94){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Publicada sem o anexo no Diário nº 4019 e de novo, com o Anexo I, no Diário nº 4020. A errata do Diário nº 4042, de 02/03/2026, corrige o título do anexo: onde se lê “exercício de 2025”, leia-se “exercício de 2026”.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-002-2026.pdf){ .md-button download="resolucao-cmas-002-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-002-2026.docx){ .md-button download="resolucao-cmas-002-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-002-2026.txt){ .md-button download="resolucao-cmas-002-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-002-2026.md.txt){ .md-button download="resolucao-cmas-002-2026.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 02/2026 de 26 de janeiro de 2026.**
 { .centro }

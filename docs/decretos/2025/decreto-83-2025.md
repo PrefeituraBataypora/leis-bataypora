@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3978, de 27/11/2025, págs. 51 a 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/133664/3978---27-11-2025.pdf#page=51){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-83-2025.pdf){ .md-button download="decreto-83-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-83-2025.docx){ .md-button download="decreto-83-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-83-2025.txt){ .md-button download="decreto-83-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-83-2025.md.txt){ .md-button download="decreto-83-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 83, de 25 de novembro de 2025.**
 { .centro }

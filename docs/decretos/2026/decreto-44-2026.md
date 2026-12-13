@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 4107, de 05/06/2026, pág. 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147364/4107---05-06-2026.pdf#page=37){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4109, de 09/06/2026, pág. 92](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147469/4109---09-06-2026.pdf#page=92){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (08/06/2026)"
     Tornou sem efeito a publicação de 05/06/2026, à página 37, Edição nº 4107 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-44-2026.pdf){ .md-button download="decreto-44-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-44-2026.docx){ .md-button download="decreto-44-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-44-2026.txt){ .md-button download="decreto-44-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-44-2026.md.txt){ .md-button download="decreto-44-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 44, de 3 de junho de 2026.**
 { .centro }

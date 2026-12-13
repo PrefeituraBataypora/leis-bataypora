@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2790, de 22/02/2021, págs. 67 a 68](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43128/2790---22-02-21.pdf#page=67){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-92-2021.pdf){ .md-button download="portaria-92-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-92-2021.docx){ .md-button download="portaria-92-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-92-2021.txt){ .md-button download="portaria-92-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-92-2021.md.txt){ .md-button download="portaria-92-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 92, DE 18 DE FEVEREIRO DE 2021.**
 { .centro }

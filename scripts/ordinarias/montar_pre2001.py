@@ -253,8 +253,8 @@ def main():
             f"ementa: {converter.yaml_str(em_txt)}", 'extracao: "OCR de cópia escaneada"',
             f"fonte_doc: {converter.yaml_str(arq.stem + '.pdf (cópia escaneada da prefeitura)')}",
             "revisao: pendente", "hide:", "  - toc", "---", "", f"# {titulo}", "", f"> {em_txt}", "",
-            f'!!! warning "Texto em revisão"\n    {fonte}', ""] + [x for n in NOTAS.get((num, ano), []) for x in (n, "")] + [
-            converter.botoes_download(f"{pasta}/{slug}.md"), ""]
+            f'!!! warning "Aviso"\n    {fonte}', ""] + [x for n in NOTAS.get((num, ano), []) for x in (n, "")] + [
+            converter.MARCA, ""]
         if not revisada:
             pagina.write_text("\n".join(cab) + "\n" + corpo + "\n", encoding="utf-8")
         por_ano.setdefault(ano, []).append({

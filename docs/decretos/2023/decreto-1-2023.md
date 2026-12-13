@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3258, de 13/01/2023, págs. 19 a 20](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77536/3258---13-01-2023.pdf#page=19){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3310, de 30/03/2023, pág. 223](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/83981/3310---30-03-2023.pdf#page=223){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (02/05/2023)"
     Retificou a publicação de 13/01/2023 no Diário Oficial da ASSOMASUL (Edição nº 3258, pp. 19 e 20) quanto ao parágrafo único do art. 7º: onde se leu "Secretário Municipal de Educação, Cultura, Esportes e Lazer", leia-se "Secretário Municipal de Governo".
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-1-2023.pdf){ .md-button download="decreto-1-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-1-2023.docx){ .md-button download="decreto-1-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-1-2023.txt){ .md-button download="decreto-1-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-1-2023.md.txt){ .md-button download="decreto-1-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 1, de 12 de janeiro de 2023.**
 { .centro }

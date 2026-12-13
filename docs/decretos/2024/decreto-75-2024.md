@@ -13,10 +13,10 @@ hide:
 
 > Decreta Luto Oficial no Município de Batayporã-MS em virtude do falecimento do Senhor JOSÉ MIGUIEL DOS SANTOS, Ex-vereador e Ex-Vice-prefeito deste município, e dá outras providências.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-75-2024.pdf){ .md-button download="decreto-75-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-75-2024.docx){ .md-button download="decreto-75-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-75-2024.txt){ .md-button download="decreto-75-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-75-2024.md.txt){ .md-button download="decreto-75-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 75, de 28 de julho de 2024.**
 { .centro }

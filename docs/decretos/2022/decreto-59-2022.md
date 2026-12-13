@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3160, de 22/08/2022, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/72150/3160---22-08-22.pdf#page=47){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 86/2024](../2024/decreto-86-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-59-2022.pdf){ .md-button download="decreto-59-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-59-2022.docx){ .md-button download="decreto-59-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-59-2022.txt){ .md-button download="decreto-59-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-59-2022.md.txt){ .md-button download="decreto-59-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 59, de 18 de agosto de 2022.**
 { .centro .revogado .tudo }

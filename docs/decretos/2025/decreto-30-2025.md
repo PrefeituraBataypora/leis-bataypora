@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3842, de 19/05/2025, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/122827/3842---19-05-2025.pdf#page=47){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 34/2025](decreto-34-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-30-2025.pdf){ .md-button download="decreto-30-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-30-2025.docx){ .md-button download="decreto-30-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-30-2025.txt){ .md-button download="decreto-30-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-30-2025.md.txt){ .md-button download="decreto-30-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 30, de 16 de maio de 2025.**
 { .centro .revogado .tudo }

@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 4171, de 03/09/2026, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152490/4171---03-09-2026.pdf#page=48){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4175, de 10/09/2026, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152778/4175---10-09-2026.pdf#page=70){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/09/2026)"
     Tornou sem efeito a publicação de 03/09/2026 na Edição nº 4171 (páginas 48 e 49) do Diário Oficial da ASSOMASUL, sendo o decreto republicado no mesmo diário em 10/09/2026.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-77-2026.pdf){ .md-button download="decreto-77-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-77-2026.docx){ .md-button download="decreto-77-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-77-2026.txt){ .md-button download="decreto-77-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-77-2026.md.txt){ .md-button download="decreto-77-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 77, de 2 de setembro de 2026.**
 { .centro }

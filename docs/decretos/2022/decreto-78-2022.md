@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3240, de 20/12/2022, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/76808/3240---20-12-22.pdf#page=50){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, pág. 184](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=184){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-78-2022/decreto-78-2022.pdf), e **ainda em revisão**.
 
 !!! info "Retificação (06/03/2023)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 25/2024"
     O [Decreto nº 25/2024](../2024/decreto-25-2024.md) alterou substitui membros do CACS FUNDEB nomeados para o quadriênio 2023/2026.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-78-2022.pdf){ .md-button download="decreto-78-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-78-2022.docx){ .md-button download="decreto-78-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-78-2022.txt){ .md-button download="decreto-78-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-78-2022.md.txt){ .md-button download="decreto-78-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 78, de 19 de dezembro de 2022.**
 { .centro }

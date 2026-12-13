@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4193, de 06/10/2026, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154174/4193---06-10-2026.pdf#page=33){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-84-2026.pdf){ .md-button download="decreto-84-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-84-2026.docx){ .md-button download="decreto-84-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-84-2026.txt){ .md-button download="decreto-84-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-84-2026.md.txt){ .md-button download="decreto-84-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 84, de 5 de outubro de 2026.**
 { .centro }

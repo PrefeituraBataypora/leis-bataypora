@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3498, de 03/01/2024, pág. 16](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95554/3498---03-01-2024.pdf#page=16){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-190-2023.pdf){ .md-button download="portaria-190-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-190-2023.docx){ .md-button download="portaria-190-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-190-2023.txt){ .md-button download="portaria-190-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-190-2023.md.txt){ .md-button download="portaria-190-2023.md" }
+<!-- início do texto -->
 
 **Portaria nº. 190, de 22 de dezembro de 2023.**
 { .centro }

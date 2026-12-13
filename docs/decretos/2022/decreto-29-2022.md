@@ -13,10 +13,10 @@ hide:
 
 > Designa os membros da Comissão Permanente de Avaliação de Bens Imóveis, e dá outras providências.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-29-2022.pdf){ .md-button download="decreto-29-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-29-2022.docx){ .md-button download="decreto-29-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-29-2022.txt){ .md-button download="decreto-29-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-29-2022.md.txt){ .md-button download="decreto-29-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 29, de 24 de março de 2022.**
 { .centro }

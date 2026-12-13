@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3823, de 17/04/2025, págs. 57 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/121539/3823---17-04-2025.pdf#page=57){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-117-2025.pdf){ .md-button download="portaria-117-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-117-2025.docx){ .md-button download="portaria-117-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-117-2025.txt){ .md-button download="portaria-117-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-117-2025.md.txt){ .md-button download="portaria-117-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº. 117, de 16 de abril de 2025.**
 { .centro }

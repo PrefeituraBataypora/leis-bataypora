@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3378, de 10/07/2023, págs. 289 a 290](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87826/3378---10-07-2023.pdf#page=289){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-126-2023.pdf){ .md-button download="portaria-126-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-126-2023.docx){ .md-button download="portaria-126-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-126-2023.txt){ .md-button download="portaria-126-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-126-2023.md.txt){ .md-button download="portaria-126-2023.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 126, DE 7 DE JULHO DE 2023.**
 { .centro }

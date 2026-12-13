@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3414, de 29/08/2023, págs. 37 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/90118/3414---29-08-2023.pdf#page=37){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-58-2023.pdf){ .md-button download="decreto-58-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-58-2023.docx){ .md-button download="decreto-58-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-58-2023.txt){ .md-button download="decreto-58-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-58-2023.md.txt){ .md-button download="decreto-58-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 58, de 28 de agosto de 2023.**
 { .centro }

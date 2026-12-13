@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2796, de 02/03/2021, pág. 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43495/2796---02-03-21.pdf#page=36){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2021/resolucao-secel-007-2021.pdf){ .md-button download="resolucao-secel-007-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2021/resolucao-secel-007-2021.docx){ .md-button download="resolucao-secel-007-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2021/resolucao-secel-007-2021.txt){ .md-button download="resolucao-secel-007-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2021/resolucao-secel-007-2021.md.txt){ .md-button download="resolucao-secel-007-2021.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº. 007/2021, 01 de março de 2021.**
 { .centro }

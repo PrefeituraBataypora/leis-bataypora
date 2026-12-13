@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4197, de 13/10/2026, págs. 67 a 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/154444/4197---13-10-2026.pdf#page=67){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O texto saiu duas vezes seguidas na mesma edição do Diário Oficial (páginas 67 a 81 e 81 a 96), sem número de resolução. A transcrição é da primeira.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-sn-2026.pdf){ .md-button download="resolucao-secel-sn-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-sn-2026.docx){ .md-button download="resolucao-secel-sn-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-sn-2026.txt){ .md-button download="resolucao-secel-sn-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-sn-2026.md.txt){ .md-button download="resolucao-secel-sn-2026.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO**
 { .centro }

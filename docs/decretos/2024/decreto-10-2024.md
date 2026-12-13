@@ -36,7 +36,7 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3540, de 04/03/2024, pág. 119](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/98790/3540---04-03-2024.pdf#page=119){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3978, de 27/11/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/133664/3978---27-11-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (01/03/2024)"
@@ -57,7 +57,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 83/2025"
     O [Decreto nº 83/2025](../2025/decreto-83-2025.md) alterou substitui membro suplente representante do Poder Executivo Municipal.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-10-2024.pdf){ .md-button download="decreto-10-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-10-2024.docx){ .md-button download="decreto-10-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-10-2024.txt){ .md-button download="decreto-10-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-10-2024.md.txt){ .md-button download="decreto-10-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 10, de 6 de fevereiro de 2024.**
 { .centro }

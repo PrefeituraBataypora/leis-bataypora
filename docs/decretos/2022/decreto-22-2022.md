@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3045, de 07/03/2022, pág. 106](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/61801/3045---07-03-22.pdf#page=106){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3047, de 09/03/2022, págs. 106 a 107](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62030/3047---09-03-22.pdf#page=106){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Republicação por incorreção"
     Republicação por incorreção em relação ao extrato anterior (extra-extrato.md), corrigindo nomes de membros no art. 1º: no inciso I, alínea 'a', passou a constar Anderson José Borges Claro (antes Anderson Borges Claro); no primeiro inciso VI (Saúde), passou a constar Viviane Pereira Teixeira (antes Tatiane Henrique Rodrigues); e no segundo inciso VI (Assistência Social), alínea 'c', passou a constar Tatiane Henrique Rodrigues (antes Cristiane Ramos dos Santos). O arquivo extra-republicação.md não informa a data específica da republicação.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-22-2022.pdf){ .md-button download="decreto-22-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-22-2022.docx){ .md-button download="decreto-22-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-22-2022.txt){ .md-button download="decreto-22-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-22-2022.md.txt){ .md-button download="decreto-22-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 22, de 4 de março de 2022.**
 { .centro }

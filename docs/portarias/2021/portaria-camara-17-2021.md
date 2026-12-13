@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2768, de 19/01/2021, págs. 43 a 44](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41201/2768---19-01-21.pdf#page=43){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-camara-17-2021.pdf){ .md-button download="portaria-camara-17-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-camara-17-2021.docx){ .md-button download="portaria-camara-17-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-camara-17-2021.txt){ .md-button download="portaria-camara-17-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-camara-17-2021.md.txt){ .md-button download="portaria-camara-17-2021.md" }
+<!-- início do texto -->
 
 **Portaria N.º 017/2021 De 18 de janeiro de 2021.**
 { .centro }

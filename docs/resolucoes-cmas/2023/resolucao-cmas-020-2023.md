@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3405, de 16/08/2023, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89641/3405---16-08-2023.pdf#page=64){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3406, de 17/08/2023, pág. 75](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89684/3406---17-08-2023.pdf#page=75){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Publicada primeiro com o número 19/2023 e a data de 04 de agosto no título (Diário nº 3405, de 16/08/2023) e republicada por incorreção com o número 20/2023.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2023/resolucao-cmas-020-2023.pdf){ .md-button download="resolucao-cmas-020-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-020-2023.docx){ .md-button download="resolucao-cmas-020-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-020-2023.txt){ .md-button download="resolucao-cmas-020-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-020-2023.md.txt){ .md-button download="resolucao-cmas-020-2023.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 20/2023, de 08 de agosto de 2023.**
 { .centro }

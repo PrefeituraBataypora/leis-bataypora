@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2790, de 22/02/2021, págs. 52 a 53](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43128/2790---22-02-21.pdf#page=52){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2791, de 23/02/2021, pág. 118](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43164/2791---23-02-21.pdf#page=118){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação"
     Republicação integral do decreto (sem data informada no arquivo extra-republicação.md), corrigindo na tabela do art. 2º a suplente de Reinaldo Antonio Mariscal (segmento Usuário) de Adriana Alves Peargentile Costa (constante no extrato original) para Giseli Aparecida Bernardes Bassi, conforme substituição já prevista no art. 1º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-31-2021.pdf){ .md-button download="decreto-31-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-31-2021.docx){ .md-button download="decreto-31-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-31-2021.txt){ .md-button download="decreto-31-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-31-2021.md.txt){ .md-button download="decreto-31-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 31, de 18 de fevereiro de 2021.**
 { .centro }

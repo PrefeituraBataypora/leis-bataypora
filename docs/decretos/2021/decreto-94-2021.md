@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2895, de 23/07/2021, págs. 43 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51523/2895---23-07-21.pdf#page=43){ target="_blank" rel="noopener" }.  
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, págs. 28 a 29](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=28){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 98/2021"
     O [Decreto nº 98/2021](decreto-98-2021.md) alterou o art. 1º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-94-2021.pdf){ .md-button download="decreto-94-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-94-2021.docx){ .md-button download="decreto-94-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-94-2021.txt){ .md-button download="decreto-94-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-94-2021.md.txt){ .md-button download="decreto-94-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 94, de 20 de julho de 2021.**
 { .centro }

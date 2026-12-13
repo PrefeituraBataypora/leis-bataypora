@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4111, de 11/06/2026, págs. 27 a 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147669/4111---11-06-2026.pdf#page=27){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-47-2026.pdf){ .md-button download="decreto-47-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-47-2026.docx){ .md-button download="decreto-47-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-47-2026.txt){ .md-button download="decreto-47-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-47-2026.md.txt){ .md-button download="decreto-47-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 47, de 10 de junho de 2026.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3409, de 22/08/2023, págs. 92 a 93](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89821/3409---22-08-2023.pdf#page=92){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-148-2023.pdf){ .md-button download="portaria-148-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-148-2023.docx){ .md-button download="portaria-148-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-148-2023.txt){ .md-button download="portaria-148-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-148-2023.md.txt){ .md-button download="portaria-148-2023.md" }
+<!-- início do texto -->
 
 **Portaria nº 148, 21 de agosto de 2023.**
 { .centro }

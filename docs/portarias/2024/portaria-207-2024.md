@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3674, de 12/09/2024, pág. 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/108867/3674---12-09-2024.pdf#page=71){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-207-2024.pdf){ .md-button download="portaria-207-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-207-2024.docx){ .md-button download="portaria-207-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-207-2024.txt){ .md-button download="portaria-207-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-207-2024.md.txt){ .md-button download="portaria-207-2024.md" }
+<!-- início do texto -->
 
 **Portaria nº. 207, de 11 de setembro de 2024.**
 { .centro }

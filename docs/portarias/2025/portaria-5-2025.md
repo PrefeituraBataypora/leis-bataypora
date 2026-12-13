@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3771, de 03/02/2025, págs. 78 a 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/115366/3771---03-02-2025.pdf#page=78){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-5-2025.pdf){ .md-button download="portaria-5-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-5-2025.docx){ .md-button download="portaria-5-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-5-2025.txt){ .md-button download="portaria-5-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-5-2025.md.txt){ .md-button download="portaria-5-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº 005, de 13 de janeiro de 2025.**
 { .centro }

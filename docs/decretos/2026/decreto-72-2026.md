@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4158, de 17/08/2026, pág. 35](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/151525/4158---17-08-2026.pdf#page=35){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-72-2026.pdf){ .md-button download="decreto-72-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-72-2026.docx){ .md-button download="decreto-72-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-72-2026.txt){ .md-button download="decreto-72-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-72-2026.md.txt){ .md-button download="decreto-72-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 72, de 14 de agosto de 2026.**
 { .centro }

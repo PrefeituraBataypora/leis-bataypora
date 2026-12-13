@@ -29,10 +29,10 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3275, de 07/02/2023, pág. 221](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79031/3275---07-02-2023.pdf#page=221){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3276, de 08/02/2023, pág. 121](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79168/3276---08-02-2023.pdf#page=121){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-23-2023.pdf){ .md-button download="portaria-23-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-23-2023.docx){ .md-button download="portaria-23-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-23-2023.txt){ .md-button download="portaria-23-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-23-2023.md.txt){ .md-button download="portaria-23-2023.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº 23, DE 3 DE FEVEREIRO DE 2023.**
 { .centro }

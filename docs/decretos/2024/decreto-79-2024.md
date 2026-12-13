@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3649, de 08/08/2024, págs. 38 a 39](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/107603/3649---08-08-2024.pdf#page=38){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3650, de 09/08/2024, págs. 51 a 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/107641/3650---09-08-2024.pdf#page=51){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (08/08/2024)"
     Tornou sem efeito a publicação do Decreto nº 79, de 7 de agosto de 2024, veiculada em 08/08/2024, às páginas 38 e 39, Edição nº 3649 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul.
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-79-2024.pdf){ .md-button download="decreto-79-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-79-2024.docx){ .md-button download="decreto-79-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-79-2024.txt){ .md-button download="decreto-79-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-79-2024.md.txt){ .md-button download="decreto-79-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 79, de 7 de agosto de 2024.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3027, de 07/02/2022, págs. 34 a 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/60626/3027---07-02-22.pdf#page=34){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-10-2022.pdf){ .md-button download="decreto-10-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-10-2022.docx){ .md-button download="decreto-10-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-10-2022.txt){ .md-button download="decreto-10-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-10-2022.md.txt){ .md-button download="decreto-10-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 10, de 3 de fevereiro de 2022.**
 { .centro }

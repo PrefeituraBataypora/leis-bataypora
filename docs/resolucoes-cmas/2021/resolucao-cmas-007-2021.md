@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2781, de 05/02/2021, pág. 68](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42552/2781---05-02-21.pdf#page=68){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2021/resolucao-cmas-007-2021.pdf){ .md-button download="resolucao-cmas-007-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-007-2021.docx){ .md-button download="resolucao-cmas-007-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-007-2021.txt){ .md-button download="resolucao-cmas-007-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-007-2021.md.txt){ .md-button download="resolucao-cmas-007-2021.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 07/2021, de 04 de fevereiro de 2021.**
 { .centro }

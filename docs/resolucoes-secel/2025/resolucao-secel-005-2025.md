@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3908, de 20/08/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127996/3908---20-08-2025.pdf#page=50){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2025/resolucao-secel-005-2025.pdf){ .md-button download="resolucao-secel-005-2025.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2025/resolucao-secel-005-2025.docx){ .md-button download="resolucao-secel-005-2025.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2025/resolucao-secel-005-2025.txt){ .md-button download="resolucao-secel-005-2025.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2025/resolucao-secel-005-2025.md.txt){ .md-button download="resolucao-secel-005-2025.md" }
+<!-- início do texto -->
 
 **Resolução Secel nº. 005-2025, de 18 de agosto de 2025.**
 { .centro }

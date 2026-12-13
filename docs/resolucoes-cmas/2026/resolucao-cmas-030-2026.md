@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4224, de 23/11/2026, págs. 207 a 209](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/156815/4224---23-11-2026.pdf#page=207){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4228, de 27/11/2026, págs. 66 a 69](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157285/4228---27-11-2026.pdf#page=66){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Retificada no Diário nº 4228, de 27/11/2026, que deu nova redação aos arts. 5º e 6º e incluiu os Anexos II, III e IV. A retificação está no fim da página.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-030-2026.pdf){ .md-button download="resolucao-cmas-030-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-030-2026.docx){ .md-button download="resolucao-cmas-030-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-030-2026.txt){ .md-button download="resolucao-cmas-030-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-030-2026.md.txt){ .md-button download="resolucao-cmas-030-2026.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO CMAS Nº 30, DE 19 DE NOVEMBRO DE 2026.**
 { .centro }

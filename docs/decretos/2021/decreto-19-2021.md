@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2772, de 25/01/2021, pág. 56](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41406/2772---25-01-21.pdf#page=56){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 43/2021"
     O [Decreto nº 43/2021](decreto-43-2021.md) alterou a composição da COMPDEC (substitui membro Coordenador).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-19-2021.pdf){ .md-button download="decreto-19-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-19-2021.docx){ .md-button download="decreto-19-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-19-2021.txt){ .md-button download="decreto-19-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-19-2021.md.txt){ .md-button download="decreto-19-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 19, de 21 de janeiro de 2021.**
 { .centro }

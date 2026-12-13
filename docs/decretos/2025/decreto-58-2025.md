@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3893, de 30/07/2025, págs. 32 a 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/126964/3893---30-07-2025.pdf#page=32){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3897, de 05/08/2025, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/127208/3897---05-08-2025.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (30/07/2025)"
@@ -38,7 +38,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 45/2026](../2026/decreto-45-2026.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-58-2025.pdf){ .md-button download="decreto-58-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-58-2025.docx){ .md-button download="decreto-58-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-58-2025.txt){ .md-button download="decreto-58-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-58-2025.md.txt){ .md-button download="decreto-58-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 58, de 29 de julho de 2025.**
 { .centro .revogado .tudo }

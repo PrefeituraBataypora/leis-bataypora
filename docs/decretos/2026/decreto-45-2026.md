@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 4115, de 17/06/2026, págs. 73 a 74](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148024/4115---17-06-2026.pdf#page=73){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4116, de 18/06/2026, págs. 84 a 86](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148116/4116---18-06-2026.pdf#page=84){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (17/06/2026)"
@@ -41,7 +41,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 77/2026](decreto-77-2026.md).
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-45-2026.pdf){ .md-button download="decreto-45-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-45-2026.docx){ .md-button download="decreto-45-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-45-2026.txt){ .md-button download="decreto-45-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-45-2026.md.txt){ .md-button download="decreto-45-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 45, de 9 de junho de 2026.**
 { .centro .revogado .tudo }

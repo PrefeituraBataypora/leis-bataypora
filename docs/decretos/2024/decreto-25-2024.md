@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3578, de 29/04/2024, págs. 56 a 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/103502/3578---29-04-2024.pdf#page=56){ target="_blank" rel="noopener" }.  
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3580, de 02/05/2024, págs. 121 a 122](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/103592/3580---02-05-2024.pdf#page=121){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (30/04/2024)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Republicação"
     Republicação por incorreção do Decreto nº 25, de 26 de abril de 2024, corrigindo o art. 2º, onde no extrato da primeira publicação constava "Conselho Municipal de Promoção da Igualdade Racial - COMPIR" em vez de "Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – CACS FUNDEB" (sem data própria de republicação informada no arquivo).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-25-2024.pdf){ .md-button download="decreto-25-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-25-2024.docx){ .md-button download="decreto-25-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-25-2024.txt){ .md-button download="decreto-25-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-25-2024.md.txt){ .md-button download="decreto-25-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 25, de 26 de abril de 2024.**
 { .centro }

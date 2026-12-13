@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3826, de 24/04/2025, pág. 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/121723/3826---24-04-2025.pdf#page=64){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-24-2025.pdf){ .md-button download="decreto-24-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-24-2025.docx){ .md-button download="decreto-24-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-24-2025.txt){ .md-button download="decreto-24-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-24-2025.md.txt){ .md-button download="decreto-24-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 24, de 23 de abril de 2025.**
 { .centro }

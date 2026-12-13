@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2980, de 30/11/2021, págs. 167 a 168](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/57205/2980---30-11-21.pdf#page=167){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-229-2021.pdf){ .md-button download="portaria-229-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-229-2021.docx){ .md-button download="portaria-229-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-229-2021.txt){ .md-button download="portaria-229-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-229-2021.md.txt){ .md-button download="portaria-229-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 229, DE 22 DE NOVEMBRO DE 2021.**
 { .centro }

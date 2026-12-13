@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4164, de 25/08/2026, págs. 79 a 80](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/151975/4164---25-08-2026.pdf#page=79){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-75-2026.pdf){ .md-button download="decreto-75-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-75-2026.docx){ .md-button download="decreto-75-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-75-2026.txt){ .md-button download="decreto-75-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-75-2026.md.txt){ .md-button download="decreto-75-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 75, de 24 de agosto de 2026.**
 { .centro }

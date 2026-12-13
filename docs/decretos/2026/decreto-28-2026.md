@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4069, de 09/04/2026, pág. 80](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/142407/4069---09-04-2026.pdf#page=80){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4071, de 13/04/2026, pág. 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/142526/4071---13-04-2026.pdf#page=102){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (10/04/2026)"
     Retificou a numeração do decreto publicado em 09/04/2026 no Diário Oficial da ASSOMASUL (Edição nº 4069, p. 80), em matéria publicada em 13/04/2026: onde se lia "DECRETO Nº. 24, DE 9 DE ABRIL DE 2026", leia-se "DECRETO Nº. 28, DE 9 DE ABRIL DE 2026".
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-28-2026.pdf){ .md-button download="decreto-28-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-28-2026.docx){ .md-button download="decreto-28-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-28-2026.txt){ .md-button download="decreto-28-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-28-2026.md.txt){ .md-button download="decreto-28-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 28, de 9 de abril de 2026.**
 { .centro }

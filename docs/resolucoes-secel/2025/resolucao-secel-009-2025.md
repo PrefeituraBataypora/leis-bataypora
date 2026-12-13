@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3994, de 19/12/2025, págs. 150 a 161](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135459/3994---19-12-2025.pdf#page=150){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2025/resolucao-secel-009-2025.pdf){ .md-button download="resolucao-secel-009-2025.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2025/resolucao-secel-009-2025.docx){ .md-button download="resolucao-secel-009-2025.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2025/resolucao-secel-009-2025.txt){ .md-button download="resolucao-secel-009-2025.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2025/resolucao-secel-009-2025.md.txt){ .md-button download="resolucao-secel-009-2025.md" }
+<!-- início do texto -->
 
 **Resolução/SECEL n° 009/2025 de 19 de dezembro de 2025.**
 { .centro }

@@ -22,13 +22,13 @@ hide:
 
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3385, de 19/07/2023, págs. 54 a 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/88218/3385---19-07-2023.pdf#page=54){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Republica a [Resolução SECEL nº 011/2022](../2022/resolucao-secel-011-2022.md). No Diário Oficial, vários incisos e alíneas saíram com números fora de ordem (“1.”, “9.”, “1.”) no lugar dos algarismos romanos e das letras, e o texto passa do art. 9º para o art. 11 e do art. 31 para o art. 33. A transcrição mantém a numeração publicada.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2023/resolucao-secel-003-2023.pdf){ .md-button download="resolucao-secel-003-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2023/resolucao-secel-003-2023.docx){ .md-button download="resolucao-secel-003-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2023/resolucao-secel-003-2023.txt){ .md-button download="resolucao-secel-003-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2023/resolucao-secel-003-2023.md.txt){ .md-button download="resolucao-secel-003-2023.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 003/2023, republica por incorreção a resolução n° 011/2022, de 05 de agosto de 2022 que instituiu e aprovou o Regimento Interno da Câmara de Vereadores Mirim de Batayporã/MS.**
 { .centro }

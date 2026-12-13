@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3393, de 31/07/2023, págs. 113 a 115](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89181/3393---31-07-2023.pdf#page=113){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3399, de 08/08/2023, págs. 47 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/89400/3399---08-08-2023.pdf#page=47){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (07/08/2023)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 66/2023"
     O [Decreto nº 66/2023](decreto-66-2023.md) alterou o art. 2º.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-54-2023.pdf){ .md-button download="decreto-54-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-54-2023.docx){ .md-button download="decreto-54-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-54-2023.txt){ .md-button download="decreto-54-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-54-2023.md.txt){ .md-button download="decreto-54-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 54, de 28 de julho de 2023.**
 { .centro }

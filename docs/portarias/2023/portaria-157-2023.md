@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3454, de 27/10/2023, págs. 98 a 100](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92542/3454---27-10-2023.pdf#page=98){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3455, de 30/10/2023, págs. 109 a 110](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92612/3455---30-10-2023.pdf#page=109){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-157-2023.pdf){ .md-button download="portaria-157-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-157-2023.docx){ .md-button download="portaria-157-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-157-2023.txt){ .md-button download="portaria-157-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-157-2023.md.txt){ .md-button download="portaria-157-2023.md" }
+<!-- início do texto -->
 
 **Republicar Portaria nº 157, 21 de setembro de 2023.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4033, de 16/02/2026, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/138571/4033---16-02-2026.pdf#page=73){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-13-2026.pdf){ .md-button download="decreto-13-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-13-2026.docx){ .md-button download="decreto-13-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-13-2026.txt){ .md-button download="decreto-13-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-13-2026.md.txt){ .md-button download="decreto-13-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 13, de 13 de fevereiro de 2026.**
 { .centro }

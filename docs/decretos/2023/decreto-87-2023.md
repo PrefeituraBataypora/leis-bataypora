@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 91 a 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=91){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 57/2024"
     O [Decreto nº 57/2024](../2024/decreto-57-2024.md) alterou o § 2º do art. 5º (acrescenta os incisos V e VI).
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-87-2023.pdf){ .md-button download="decreto-87-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-87-2023.docx){ .md-button download="decreto-87-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-87-2023.txt){ .md-button download="decreto-87-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-87-2023.md.txt){ .md-button download="decreto-87-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 87, de 20 de dezembro de 2023.**
 { .centro }

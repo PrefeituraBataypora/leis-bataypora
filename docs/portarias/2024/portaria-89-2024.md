@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3566, de 11/04/2024, págs. 132 a 133](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/102835/3566---11-04-2024.pdf#page=132){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-89-2024.pdf){ .md-button download="portaria-89-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-89-2024.docx){ .md-button download="portaria-89-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-89-2024.txt){ .md-button download="portaria-89-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-89-2024.md.txt){ .md-button download="portaria-89-2024.md" }
+<!-- início do texto -->
 
 **Portaria nº 89, de 08 de abril de 2024.**
 { .centro }

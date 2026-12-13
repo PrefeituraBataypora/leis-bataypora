@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2933, de 17/09/2021, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/54062/2933---17-09-21.pdf#page=53){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2021/resolucao-cmas-026-2021.pdf){ .md-button download="resolucao-cmas-026-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-026-2021.docx){ .md-button download="resolucao-cmas-026-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-026-2021.txt){ .md-button download="resolucao-cmas-026-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-026-2021.md.txt){ .md-button download="resolucao-cmas-026-2021.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 26/2021, de 16 de setembro de 2021.**
 { .centro }

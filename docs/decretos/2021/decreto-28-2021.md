@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2787, de 17/02/2021, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42864/2787---17-02-21.pdf#page=90){ target="_blank" rel="noopener" }.  
 **Segunda publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2789, de 19/02/2021, pág. 198](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/43088/2789---19-02-21.pdf#page=198){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação (19/02/2021)"
     Republicou o decreto no Diário Oficial nº 2789, de 19/02/2021 (2ª publicação), alterando o cargo de Eliana Rodrigues dos Santos Frutuoso no art. 1º, II, de "Fiscal de Obras e Posturas Municipais" para "Agente Fiscal de Tributação".
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-28-2021.pdf){ .md-button download="decreto-28-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-28-2021.docx){ .md-button download="decreto-28-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-28-2021.txt){ .md-button download="decreto-28-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-28-2021.md.txt){ .md-button download="decreto-28-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 28, de 11 de fevereiro de 2021.**
 { .centro }

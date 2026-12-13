@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2968, de 11/11/2021, pág. 34](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/56178/2968---11-11-21.pdf#page=34){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-camara-43-2021.pdf){ .md-button download="portaria-camara-43-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-camara-43-2021.docx){ .md-button download="portaria-camara-43-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-camara-43-2021.txt){ .md-button download="portaria-camara-43-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-camara-43-2021.md.txt){ .md-button download="portaria-camara-43-2021.md" }
+<!-- início do texto -->
 
 **Portaria n.º 043/2021 de 04 de novembro de 2021.**
 { .centro }

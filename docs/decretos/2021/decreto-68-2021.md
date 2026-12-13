@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2847, de 14/05/2021, págs. 38 a 39](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/48659/2847---14-05-21.pdf#page=38){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 58/2022](../2022/decreto-58-2022.md).
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-68-2021.pdf){ .md-button download="decreto-68-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-68-2021.docx){ .md-button download="decreto-68-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-68-2021.txt){ .md-button download="decreto-68-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-68-2021.md.txt){ .md-button download="decreto-68-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 68, de 12 de maio de 2021.**
 { .centro .revogado .tudo }

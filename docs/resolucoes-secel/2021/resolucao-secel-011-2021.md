@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2894, de 22/07/2021, pág. 134](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/51464/2894---22-07-21.pdf#page=134){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2021/resolucao-secel-011-2021.pdf){ .md-button download="resolucao-secel-011-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2021/resolucao-secel-011-2021.docx){ .md-button download="resolucao-secel-011-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2021/resolucao-secel-011-2021.txt){ .md-button download="resolucao-secel-011-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2021/resolucao-secel-011-2021.md.txt){ .md-button download="resolucao-secel-011-2021.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº. 011/2021, de 21 de julho de 2021 .**
 { .centro }

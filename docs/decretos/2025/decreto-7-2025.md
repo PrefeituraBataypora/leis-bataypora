@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3761, de 20/01/2025, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114124/3761---20-01-2025.pdf#page=90){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 40/2025](decreto-40-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-7-2025.pdf){ .md-button download="decreto-7-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-7-2025.docx){ .md-button download="decreto-7-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-7-2025.txt){ .md-button download="decreto-7-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-7-2025.md.txt){ .md-button download="decreto-7-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 7, de 17 de janeiro de 2025.**
 { .centro .revogado .tudo }

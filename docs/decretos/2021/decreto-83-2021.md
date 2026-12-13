@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2883, de 07/07/2021, págs. 175 a 177](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/50706/2883---07-07-21.pdf#page=175){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 87/2021"
     O [Decreto nº 87/2021](decreto-87-2021.md) alterou o art. 1º.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-83-2021.pdf){ .md-button download="decreto-83-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-83-2021.docx){ .md-button download="decreto-83-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-83-2021.txt){ .md-button download="decreto-83-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-83-2021.md.txt){ .md-button download="decreto-83-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 83, de 24 de junho de 2021.**
 { .centro }

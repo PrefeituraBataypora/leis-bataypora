@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3971, de 17/11/2025, págs. 70 a 71](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/132988/3971---17-11-2025.pdf#page=70){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-238-2025.pdf){ .md-button download="portaria-238-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-238-2025.docx){ .md-button download="portaria-238-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-238-2025.txt){ .md-button download="portaria-238-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-238-2025.md.txt){ .md-button download="portaria-238-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº 238, 13 de novembro de 2025.**
 { .centro }

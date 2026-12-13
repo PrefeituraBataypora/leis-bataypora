@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4120, de 24/06/2026, pág. 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148428/4120---24-06-2026.pdf#page=84){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-camara-7-2026.pdf){ .md-button download="portaria-camara-7-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-camara-7-2026.docx){ .md-button download="portaria-camara-7-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-camara-7-2026.txt){ .md-button download="portaria-camara-7-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-camara-7-2026.md.txt){ .md-button download="portaria-camara-7-2026.md" }
+<!-- início do texto -->
 
 **Portaria 007/2026, 23 de Junho de 2026.**
 { .centro }

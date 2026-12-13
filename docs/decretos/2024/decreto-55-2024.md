@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3613, de 19/06/2024, págs. 55 a 56](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105413/3613---19-06-2024.pdf#page=55){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3614, de 20/06/2024, págs. 29 a 30](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/105439/3614---20-06-2024.pdf#page=29){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (19/06/2024)"
@@ -38,7 +38,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 85/2024](decreto-85-2024.md).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-55-2024.pdf){ .md-button download="decreto-55-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-55-2024.docx){ .md-button download="decreto-55-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-55-2024.txt){ .md-button download="decreto-55-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-55-2024.md.txt){ .md-button download="decreto-55-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 55, de 3 de junho de 2024.**
 { .centro .revogado .tudo }

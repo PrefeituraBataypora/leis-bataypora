@@ -85,9 +85,9 @@ def aplicar(pagina: Path, teste=False) -> list:
             continue
         if topo and l.startswith(">"):  # ementa do topo da página
             continue
-        if l.startswith("Baixar: "):
+        if l.startswith("<!-- início do texto"):
             topo = False
-        if l.startswith(("!!!", "    ", "**LEI", "Baixar: ")) or not l.strip():
+        if l.startswith(("!!!", "    ", "**LEI", "<!-- início do texto")) or not l.strip():
             continue
         linhas[i] = ligar(l, pagina, achados)
     if achados and not teste:

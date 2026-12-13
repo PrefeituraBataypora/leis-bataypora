@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3216, de 16/11/2022, pág. 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=90){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3217, de 17/11/2022, pág. 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75282/3217---17-11-22.pdf#page=58){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Republicação (17/11/2022)"
     Republicação por incorreção do extrato do decreto, corrigindo no art. 1º a servidora cedida de Luciana Pereira de Lima (Contrato 167/2021) para Ana Rosa Gonçalves (Contrato 209/2022).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-72-2022.pdf){ .md-button download="decreto-72-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-72-2022.docx){ .md-button download="decreto-72-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-72-2022.txt){ .md-button download="decreto-72-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-72-2022.md.txt){ .md-button download="decreto-72-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 72, de 11 de novembro de 2022.**
 { .centro }

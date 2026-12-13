@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2906, de 09/08/2021, pág. 124](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52436/2906---09-08-21.pdf#page=124){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-193-2021.pdf){ .md-button download="portaria-193-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-193-2021.docx){ .md-button download="portaria-193-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-193-2021.txt){ .md-button download="portaria-193-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-193-2021.md.txt){ .md-button download="portaria-193-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 193, de 06 de agosto de 2021.**
 { .centro }

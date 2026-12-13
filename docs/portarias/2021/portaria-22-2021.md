@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2767, de 18/01/2021, págs. 133 a 134](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41169/2767--18-01-21.pdf#page=133){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2769, de 20/01/2021, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41291/2769---20-01-21.pdf#page=33){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-22-2021.pdf){ .md-button download="portaria-22-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-22-2021.docx){ .md-button download="portaria-22-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-22-2021.txt){ .md-button download="portaria-22-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-22-2021.md.txt){ .md-button download="portaria-22-2021.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO POR INCORREÇÃO PORTARIA Nº. 22, DE 11 DE JANEIRO DE 2021.**
 { .centro }

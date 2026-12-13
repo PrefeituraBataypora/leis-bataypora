@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2880, de 02/07/2021, pág. 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/50567/2880---02-07-21.pdf#page=28){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-camara-32-2021.pdf){ .md-button download="portaria-camara-32-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-camara-32-2021.docx){ .md-button download="portaria-camara-32-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-camara-32-2021.txt){ .md-button download="portaria-camara-32-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-camara-32-2021.md.txt){ .md-button download="portaria-camara-32-2021.md" }
+<!-- início do texto -->
 
 **Portaria N.º 032/2021 de 30 de junho de 2021.**
 { .centro }

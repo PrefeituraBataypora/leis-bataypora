@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3557, de 28/03/2024, pág. 165](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/101951/3557---28-03-2024.pdf#page=165){ target="_blank" rel="noopener" }.  
 **Nova publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3586, de 10/05/2024, pág. 25](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/103848/3586---10-05-2024.pdf#page=25){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Saiu de novo, com o mesmo texto, no Diário nº 3586, de 10/05/2024.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2024/resolucao-cmas-013-2024.pdf){ .md-button download="resolucao-cmas-013-2024.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-013-2024.docx){ .md-button download="resolucao-cmas-013-2024.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-013-2024.txt){ .md-button download="resolucao-cmas-013-2024.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-013-2024.md.txt){ .md-button download="resolucao-cmas-013-2024.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 13/2024, de 07 de março de 2024.**
 { .centro }

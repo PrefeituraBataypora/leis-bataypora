@@ -17,13 +17,13 @@ hide:
 
 > Institui o Protocolo de Prevenção, Registro, Acompanhamento e Encaminhamento de Casos de Racismo, Injúria Racial e Discriminação Étnico-Racial no âmbito da Rede Municipal de Ensino de Batayporã-MS e dá outras providências.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Extraído do texto do PDF publicado e **ainda em revisão**. Veja também o [PDF publicado pela prefeitura](https://ecrie.com.br/sistema/conteudos/arquivo/a_222_0_1_10112026093943.pdf) ([página de origem](https://bataypora.ms.gov.br/cidadao/legislacao-municipal/resolucao-secel-n-0092026)). Publicada no Diário Oficial da ASSOMASUL de 08/07/2026, edição nº 4130.
 
 !!! note "Como está no original"
     No original, depois do art. 6º vem o art. 7º-A (não há art. 7º), e o título “Do Registro e Documentação” aparece sem número de capítulo (não há Capítulo IV). A numeração foi mantida como está na resolução publicada.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.pdf){ .md-button download="resolucao-secel-009-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.docx){ .md-button download="resolucao-secel-009-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.txt){ .md-button download="resolucao-secel-009-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-009-2026.md.txt){ .md-button download="resolucao-secel-009-2026.md" }
+<!-- início do texto -->
 
 !!! abstract "Índice"
     | Divisão | Assunto | Artigos |

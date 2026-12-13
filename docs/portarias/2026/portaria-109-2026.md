@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4104, de 01/06/2026, pág. 35](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/147084/4104---01-06-2026.pdf#page=35){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-109-2026.pdf){ .md-button download="portaria-109-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-109-2026.docx){ .md-button download="portaria-109-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-109-2026.txt){ .md-button download="portaria-109-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-109-2026.md.txt){ .md-button download="portaria-109-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº 109, de 29 de maio de 2026.**
 { .centro }

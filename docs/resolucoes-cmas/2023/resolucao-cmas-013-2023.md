@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3335, de 09/05/2023, pág. 272](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85359/3335---09-05-2023.pdf#page=272){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2023/resolucao-cmas-013-2023.pdf){ .md-button download="resolucao-cmas-013-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-013-2023.docx){ .md-button download="resolucao-cmas-013-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-013-2023.txt){ .md-button download="resolucao-cmas-013-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-013-2023.md.txt){ .md-button download="resolucao-cmas-013-2023.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 13/2023, de 08 de maio de 2023.**
 { .centro }

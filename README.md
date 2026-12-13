@@ -15,7 +15,7 @@ docs/                 Markdown das leis (uma pasta por categoria) — é isto qu
 data/fontes.json      Origem de cada lei: link do PDF, página do site, sha256, método de extração
 scripts/coletar.py    Lê as páginas de categoria do site e baixa os PDFs para .cache-leis/pdfs/
 scripts/converter.py  Extrai o texto (embutido ou por OCR) e gera docs/ e o menu do zensical.toml
-scripts/exportar.py   Gera em docs/baixar/ as versões para download: PDF, DOCX, TXT e MD
+docs/javascripts/imprimir.js  Ajuste das tabelas largas na impressão (Ctrl+P)
 zensical.toml         Configuração do site
 ```
 
@@ -33,16 +33,16 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/coletar.py      # baixa os PDFs
 .venv/bin/python scripts/converter.py    # gera docs/ (o OCR é lento na 1ª vez; depois usa cache)
-.venv/bin/python scripts/exportar.py     # gera os arquivos para download (PDF, DOCX, TXT, MD)
 .venv/bin/zensical serve                 # abre o site em http://localhost:8000/leis-bataypora/
 ```
 
 Para adicionar categorias, inclua o slug da página do site em `CATEGORIAS`, no início de
 `scripts/coletar.py`.
 
-Os arquivos de download não vão para o git: o workflow de publicação os gera de novo a cada
-push, a partir do texto em `docs/` (incluindo as correções feitas à mão). Se você corrigir uma
-lei e quiser ver o download atualizado localmente, rode o `exportar.py` de novo.
+Não há arquivos para download: para ter uma cópia em papel ou em PDF, use a impressão do navegador
+(Ctrl+P), que sai da própria página, com os avisos, os links e o texto riscado. O estilo fica em
+`docs/stylesheets/extra.css` (`@media print`) e o ajuste das tabelas largas, em
+`docs/javascripts/imprimir.js`.
 
 ## Publicando no GitHub Pages
 
@@ -62,8 +62,6 @@ Pode editar os arquivos em `docs/` à vontade: o `scripts/converter.py` **não s
 editadas à mão**. Ele guarda em `data/fontes.json` o hash do texto que gerou e, se o arquivo não
 bate mais com ele, mantém o arquivo como está e avisa no final. Para descartar as edições de
 todas as leis e gerar tudo de novo a partir dos PDFs, use `python scripts/converter.py --forcar`.
-
-Depois de corrigir uma lei, rode `scripts/exportar.py` para atualizar os downloads.
 
 ## Versionamento das alterações
 

@@ -444,16 +444,13 @@ def pagina_manual(s, ano, cfg):
 def gravar(s, ano, tit, data, em, pubs, md, cfg):
     if montar.baixar.omitir(md) != md:
         raise SystemExit(f"{tit}: o texto tem número de documento pessoal")
-    b = f"../../baixar/{SECAO['dir']}/{ano}/{s}"
     cab = ["---", f'title: "{tit}"', f"data: {data}", f"ementa: {montar.yaml(em)}", f'orgao: "{SECAO["orgao"]}"', 'extracao: "Diário Oficial dos Municípios (Assomasul)"',
            "revisao: pendente"] + indice.yaml_front(pubs) + [
         "hide:", "  - toc", "---", "", f"# {tit}", "", f"> {em}", ""] + indice.linhas_md(pubs) + [
-        '!!! warning "Texto em revisão"', f"    {AVISO}", ""]
+        '!!! warning "Aviso"', f"    {AVISO}", ""]
     if cfg.get("nota"):
         cab += ['!!! note "Publicação"', f"    {cfg['nota']}", ""]
-    cab += ["Baixar: " + " ".join(f"[{nome}]({b}{ext}){{ .md-button download=\"{s}{dl}\" }}" for nome, ext, dl in (
-        ("PDF", ".pdf", ".pdf"), ("Word (.docx)", ".docx", ".docx"), ("Texto (.txt)", ".txt", ".txt"),
-        ("Markdown (.md)", ".md.txt", ".md"))), "", md]
+    cab += [montar.MARCA, "", md]
     (SEC / ano).mkdir(exist_ok=True)
     (SEC / ano / f"{s}.md").write_text("\n".join(cab).rstrip("\n") + "\n")
     return s, data, em, indice.coluna(pubs)

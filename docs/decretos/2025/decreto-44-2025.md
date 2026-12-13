@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3869, de 26/06/2025, págs. 46 a 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124900/3869---26-06-2025.pdf#page=46){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 91/2025](decreto-91-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-44-2025.pdf){ .md-button download="decreto-44-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-44-2025.docx){ .md-button download="decreto-44-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-44-2025.txt){ .md-button download="decreto-44-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-44-2025.md.txt){ .md-button download="decreto-44-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 44, de 25 de junho de 2025.**
 { .centro .revogado .tudo }

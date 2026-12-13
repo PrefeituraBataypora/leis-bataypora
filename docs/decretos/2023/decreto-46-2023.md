@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3373, de 03/07/2023, págs. 88 a 89](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/87564/3373---03-07-2023.pdf#page=88){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-46-2023.pdf){ .md-button download="decreto-46-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-46-2023.docx){ .md-button download="decreto-46-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-46-2023.txt){ .md-button download="decreto-46-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-46-2023.md.txt){ .md-button download="decreto-46-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 46, de 26 de junho de 2023.**
 { .centro }

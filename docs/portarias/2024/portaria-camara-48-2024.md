@@ -13,10 +13,10 @@ hide:
 
 > Retifica a Portaria nº 047/2024, que designa fiscal de contrato da Câmara Municipal.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-camara-48-2024.pdf){ .md-button download="portaria-camara-48-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-camara-48-2024.docx){ .md-button download="portaria-camara-48-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-camara-48-2024.txt){ .md-button download="portaria-camara-48-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-camara-48-2024.md.txt){ .md-button download="portaria-camara-48-2024.md" }
+<!-- início do texto -->
 
 **PORTARIA 048-2024.**
 { .centro }

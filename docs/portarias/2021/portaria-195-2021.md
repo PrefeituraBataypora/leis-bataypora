@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2913, de 18/08/2021, pág. 122](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52923/2913---18-08-21.pdf#page=122){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-195-2021.pdf){ .md-button download="portaria-195-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-195-2021.docx){ .md-button download="portaria-195-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-195-2021.txt){ .md-button download="portaria-195-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-195-2021.md.txt){ .md-button download="portaria-195-2021.md" }
+<!-- início do texto -->
 
 **Portaria nº. 195, de 16 de agosto de 2021.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2820, de 06/04/2021, pág. 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47219/2820---06-04-21.pdf#page=79){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-53-2021.pdf){ .md-button download="decreto-53-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-53-2021.docx){ .md-button download="decreto-53-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-53-2021.txt){ .md-button download="decreto-53-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-53-2021.md.txt){ .md-button download="decreto-53-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 53, de 27 de março de 2021.**
 { .centro }

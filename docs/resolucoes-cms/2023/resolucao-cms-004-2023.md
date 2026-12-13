@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3453, de 26/10/2023, págs. 270 a 271](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92475/3453---26-10-2023.pdf#page=270){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O título traz a data de 16 de outubro de 2023; o fecho e a homologação, 26 de outubro de 2023.
 
-Baixar: [PDF](../../baixar/resolucoes-cms/2023/resolucao-cms-004-2023.pdf){ .md-button download="resolucao-cms-004-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-cms/2023/resolucao-cms-004-2023.docx){ .md-button download="resolucao-cms-004-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-cms/2023/resolucao-cms-004-2023.txt){ .md-button download="resolucao-cms-004-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-cms/2023/resolucao-cms-004-2023.md.txt){ .md-button download="resolucao-cms-004-2023.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO CMS/BATAYPORÃ Nº 004/2023 DE 16 DE OUTUBRO DE 2023**
 { .centro }

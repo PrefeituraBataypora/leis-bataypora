@@ -76,8 +76,8 @@ def aplicar(pagina: Path) -> bool:
     texto = original.rstrip("\n")  # sem a quebra do fim do arquivo, o último parágrafo é tratado como os outros
     bs = texto.split("\n\n")
     if any(b.startswith(('!!! danger "Lei revogada"', '!!! danger "Decreto revogado"')) for b in bs):
-        # revogada por inteiro: tudo depois da linha "Baixar:" (o corpo da lei), menos as notas
-        ini = next((k for k, b in enumerate(bs) if b.startswith("Baixar: ")), None)
+        # revogada por inteiro: tudo depois da marca do início do texto (o corpo da lei), menos as notas
+        ini = next((k for k, b in enumerate(bs) if b.startswith("<!-- início do texto")), None)
         if ini is not None:
             def ja_feito(k, b):  # tabela já dentro do <div class="revogado">, e as linhas do próprio <div>
                 return b.startswith((ABRE, "</div>")) or (b.lstrip().startswith("|") and k > 0 and bs[k - 1] == ABRE)

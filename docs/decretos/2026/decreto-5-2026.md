@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4012, de 16/01/2026, págs. 53 a 54](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136393/4012---16-01-2026.pdf#page=53){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-5-2026.pdf){ .md-button download="decreto-5-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-5-2026.docx){ .md-button download="decreto-5-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-5-2026.txt){ .md-button download="decreto-5-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-5-2026.md.txt){ .md-button download="decreto-5-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 5, de 15 de janeiro de 2026.**
 { .centro }

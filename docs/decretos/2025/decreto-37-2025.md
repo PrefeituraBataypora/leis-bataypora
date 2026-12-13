@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3860, de 12/06/2025, pág. 73](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124185/3860---12-06-2025.pdf#page=73){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3861, de 13/06/2025, pág. 77](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124247/3861---13-06-2025.pdf#page=77){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (12/06/2025)"
     Tornou sem efeito a publicação do Decreto nº 37, de 11 de junho de 2025, veiculada em 12/06/2025, à página 73, Edição nº 3860 do Diário Oficial da Associação dos Municípios de Mato Grosso do Sul; o decreto foi republicado em 13/06/2025, na Edição nº 3861 (aviso publicado na mesma edição, pág. 77). O arquivo de anulação vinculado a este decreto na pasta da prefeitura traz, por engano, o texto do aviso de anulação do [Decreto nº 46/2025](decreto-46-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-37-2025.pdf){ .md-button download="decreto-37-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-37-2025.docx){ .md-button download="decreto-37-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-37-2025.txt){ .md-button download="decreto-37-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-37-2025.md.txt){ .md-button download="decreto-37-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 37, de 11 de junho de 2025.**
 { .centro }

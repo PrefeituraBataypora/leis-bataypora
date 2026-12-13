@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3759, de 16/01/2025, págs. 77 a 78](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/113981/3759---16-01-2025.pdf#page=77){ target="_blank" rel="noopener" }.  
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3761, de 20/01/2025, págs. 93 a 94](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114124/3761---20-01-2025.pdf#page=93){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-15-2025.pdf){ .md-button download="portaria-15-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-15-2025.docx){ .md-button download="portaria-15-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-15-2025.txt){ .md-button download="portaria-15-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-15-2025.md.txt){ .md-button download="portaria-15-2025.md" }
+<!-- início do texto -->
 
 **Portaria nº 15, de 15 de janeiro de 2025.**
 { .centro }

@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3277, de 09/02/2023, págs. 58 a 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79199/3277---09-02-2023.pdf#page=58){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3278, de 10/02/2023, págs. 237 a 239](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/79356/3278---10-02-2023.pdf#page=237){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (09/02/2023)"
@@ -41,7 +41,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 28/2025"
     O [Decreto nº 28/2025](../2025/decreto-28-2025.md) alterou o Anexo Único.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-12-2023.pdf){ .md-button download="decreto-12-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-12-2023.docx){ .md-button download="decreto-12-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-12-2023.txt){ .md-button download="decreto-12-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-12-2023.md.txt){ .md-button download="decreto-12-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 12, de 8 de fevereiro de 2023.**
 { .centro }

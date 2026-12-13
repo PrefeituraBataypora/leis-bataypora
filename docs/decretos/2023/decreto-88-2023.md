@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3491, de 21/12/2023, págs. 94 a 96](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95042/3491---21-12-2023.pdf#page=94){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-88-2023.pdf){ .md-button download="decreto-88-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-88-2023.docx){ .md-button download="decreto-88-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-88-2023.txt){ .md-button download="decreto-88-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-88-2023.md.txt){ .md-button download="decreto-88-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 88, de 20 de dezembro de 2023.**
 { .centro }

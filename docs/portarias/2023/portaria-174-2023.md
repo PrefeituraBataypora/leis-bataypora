@@ -29,10 +29,10 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3476, de 30/11/2023, págs. 80 a 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93993/3476---30-11-2023.pdf#page=80){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3493, de 26/12/2023, págs. 87 a 88](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95162/3493---26-12-2023.pdf#page=87){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-174-2023.pdf){ .md-button download="portaria-174-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-174-2023.docx){ .md-button download="portaria-174-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-174-2023.txt){ .md-button download="portaria-174-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-174-2023.md.txt){ .md-button download="portaria-174-2023.md" }
+<!-- início do texto -->
 
 
 **REPUBLICAR POR INCORREÇÃO Portaria nº 174, 28 de novembro de 2023.**

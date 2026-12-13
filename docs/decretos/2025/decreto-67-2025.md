@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3938, de 01/10/2025, pág. 58](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/130397/3938---01-10-2025.pdf#page=58){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-67-2025.pdf){ .md-button download="decreto-67-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-67-2025.docx){ .md-button download="decreto-67-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-67-2025.txt){ .md-button download="decreto-67-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-67-2025.md.txt){ .md-button download="decreto-67-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 67, de 30 de setembro de 2025.**
 { .centro }

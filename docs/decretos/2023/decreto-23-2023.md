@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3314, de 05/04/2023, pág. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84287/3314---05-04-2023.pdf#page=63){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-23-2023.pdf){ .md-button download="decreto-23-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-23-2023.docx){ .md-button download="decreto-23-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-23-2023.txt){ .md-button download="decreto-23-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-23-2023.md.txt){ .md-button download="decreto-23-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 23, de 4 de abril de 2023.**
 { .centro }

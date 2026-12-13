@@ -22,7 +22,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3884, de 17/07/2025, págs. 106 a 108](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125925/3884---17-07-2025.pdf#page=106){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 84/2025"
@@ -34,7 +34,7 @@ hide:
 !!! info "Alterado pelo Decreto nº 28/2026"
     O [Decreto nº 28/2026](../2026/decreto-28-2026.md) alterou o inciso I e os §§ 1º, 2º e 3º do art. 8º, e o caput e o inciso III do art. 16.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-54-2025.pdf){ .md-button download="decreto-54-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-54-2025.docx){ .md-button download="decreto-54-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-54-2025.txt){ .md-button download="decreto-54-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-54-2025.md.txt){ .md-button download="decreto-54-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 54, de 16 de julho de 2025.**
 { .centro }

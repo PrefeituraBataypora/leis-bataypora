@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3322, de 18/04/2023, pág. 154](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84680/3322---18-04-2023.pdf#page=154){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-camara-24-2023.pdf){ .md-button download="portaria-camara-24-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-camara-24-2023.docx){ .md-button download="portaria-camara-24-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-camara-24-2023.txt){ .md-button download="portaria-camara-24-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-camara-24-2023.md.txt){ .md-button download="portaria-camara-24-2023.md" }
+<!-- início do texto -->
 
 **Portaria N.º 024/2023 de 17 de abril de 2023.**
 { .centro }

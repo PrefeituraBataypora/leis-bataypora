@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3820, de 14/04/2025, pág. 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/121339/3820---14-04-2025.pdf#page=51){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 13/2026"
     O [Decreto nº 13/2026](../2026/decreto-13-2026.md) alterou substitui membros do Conselho Municipal dos Direitos da Mulher - CMDM.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-22-2025.pdf){ .md-button download="decreto-22-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-22-2025.docx){ .md-button download="decreto-22-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-22-2025.txt){ .md-button download="decreto-22-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-22-2025.md.txt){ .md-button download="decreto-22-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 22, de 11 de abril de 2025.**
 { .centro }

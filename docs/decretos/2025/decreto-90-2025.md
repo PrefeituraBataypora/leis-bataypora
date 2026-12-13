@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3990, de 15/12/2025, págs. 77 a 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135000/3990---15-12-2025.pdf#page=77){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3995, de 22/12/2025, págs. 186 a 188](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135609/3995---22-12-2025.pdf#page=186){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (19/12/2025)"
     Tornou sem efeito a publicação do Decreto nº 90, de 12 de dezembro de 2025, veiculada em 15/12/2025 (Edição nº 3990, páginas 77 a 79, do Diário Oficial da ASSOMASUL), tendo sido realizada nova publicação em 22/12/2025.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-90-2025.pdf){ .md-button download="decreto-90-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-90-2025.docx){ .md-button download="decreto-90-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-90-2025.txt){ .md-button download="decreto-90-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-90-2025.md.txt){ .md-button download="decreto-90-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 90, de 12 de dezembro de 2025.**
 { .centro }

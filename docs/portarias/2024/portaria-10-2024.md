@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3511, de 22/01/2024, pág. 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/96059/3511---22-01-2024.pdf#page=84){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2024/portaria-10-2024.pdf){ .md-button download="portaria-10-2024.pdf" } [Word (.docx)](../../baixar/portarias/2024/portaria-10-2024.docx){ .md-button download="portaria-10-2024.docx" } [Texto (.txt)](../../baixar/portarias/2024/portaria-10-2024.txt){ .md-button download="portaria-10-2024.txt" } [Markdown (.md)](../../baixar/portarias/2024/portaria-10-2024.md.txt){ .md-button download="portaria-10-2024.md" }
+<!-- início do texto -->
 
 **Portaria nº. 10, de 19 de janeiro de 2024.**
 { .centro }

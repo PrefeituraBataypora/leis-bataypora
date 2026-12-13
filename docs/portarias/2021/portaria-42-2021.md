@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2769, de 20/01/2021, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41291/2769---20-01-21.pdf#page=33){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-42-2021.pdf){ .md-button download="portaria-42-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-42-2021.docx){ .md-button download="portaria-42-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-42-2021.txt){ .md-button download="portaria-42-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-42-2021.md.txt){ .md-button download="portaria-42-2021.md" }
+<!-- início do texto -->
 
 **Portaria nº. 42, de 15 de janeiro de 2021.**
 { .centro }

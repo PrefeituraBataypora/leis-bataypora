@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4181, de 18/09/2026, págs. 48 a 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/153197/4181---18-09-2026.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-80-2026.pdf){ .md-button download="decreto-80-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-80-2026.docx){ .md-button download="decreto-80-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-80-2026.txt){ .md-button download="decreto-80-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-80-2026.md.txt){ .md-button download="decreto-80-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 80, de 17 de setembro de 2026.**
 { .centro }

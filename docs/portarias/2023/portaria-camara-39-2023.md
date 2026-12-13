@@ -29,10 +29,10 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3435, de 28/09/2023, págs. 80 a 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91247/3435---28-09-2023.pdf#page=80){ target="_blank" rel="noopener" }.  
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3436, de 29/09/2023, págs. 16 a 17](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91378/3436---29-09-2023.pdf#page=16){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-camara-39-2023.pdf){ .md-button download="portaria-camara-39-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-camara-39-2023.docx){ .md-button download="portaria-camara-39-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-camara-39-2023.txt){ .md-button download="portaria-camara-39-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-camara-39-2023.md.txt){ .md-button download="portaria-camara-39-2023.md" }
+<!-- início do texto -->
 
 **Portaria N.º 039/2023 de 27 de setembro de 2023.**
 { .centro }

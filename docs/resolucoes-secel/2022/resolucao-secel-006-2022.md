@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3055, de 21/03/2022, págs. 113 a 116](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/63071/3055---21-03-22.pdf#page=113){ target="_blank" rel="noopener" }.  
 **Nova publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3057, de 23/03/2022, págs. 143 a 146](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/63543/3057---23-03-22.pdf#page=143){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O texto é o da nova publicação no Diário nº 3057, de 23/03/2022, que incluiu o parágrafo único do art. 18 (professor de apoio em tempo integral) e o do art. 22 (designação do profissional da sala de apoio) e tirou do art. 22 a exigência de um ano de experiência em Educação Especial.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2022/resolucao-secel-006-2022.pdf){ .md-button download="resolucao-secel-006-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2022/resolucao-secel-006-2022.docx){ .md-button download="resolucao-secel-006-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2022/resolucao-secel-006-2022.txt){ .md-button download="resolucao-secel-006-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2022/resolucao-secel-006-2022.md.txt){ .md-button download="resolucao-secel-006-2022.md" }
+<!-- início do texto -->
 
 **Resolução/SECEL n° 006/2022 de 11 de março de 2022.**
 { .centro }

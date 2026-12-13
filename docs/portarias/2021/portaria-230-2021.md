@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2980, de 30/11/2021, pág. 168](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/57205/2980---30-11-21.pdf#page=168){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 2981, de 01/12/2021, pág. 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/57266/2981---01-12-21.pdf#page=85){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-230-2021.pdf){ .md-button download="portaria-230-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-230-2021.docx){ .md-button download="portaria-230-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-230-2021.txt){ .md-button download="portaria-230-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-230-2021.md.txt){ .md-button download="portaria-230-2021.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO POR INCORREÇÃO PORTARIA Nº. 230, DE 25 DE NOVEMBRO DE 2021.**
 { .centro }

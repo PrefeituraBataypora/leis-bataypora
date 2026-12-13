@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2776, de 29/01/2021, pág. 136](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/42021/2776---29-01-21.pdf#page=136){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2021/portaria-65-2021.pdf){ .md-button download="portaria-65-2021.pdf" } [Word (.docx)](../../baixar/portarias/2021/portaria-65-2021.docx){ .md-button download="portaria-65-2021.docx" } [Texto (.txt)](../../baixar/portarias/2021/portaria-65-2021.txt){ .md-button download="portaria-65-2021.txt" } [Markdown (.md)](../../baixar/portarias/2021/portaria-65-2021.md.txt){ .md-button download="portaria-65-2021.md" }
+<!-- início do texto -->
 
 **PORTARIA Nº. 65, DE 25 DE JANEIRO DE 2021.**
 { .centro }

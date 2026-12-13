@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3107, de 06/06/2022, pág. 23](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68809/3107---06-06-22.pdf#page=23){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3119, de 24/06/2022, pág. 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/69475/3119---24-06-22.pdf#page=33){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Republicação"
     Republicação por incorreção do extrato do Decreto nº 43/2022, corrigindo no art. 1º o período de '21/09/2021 a 31/12/2022' para '21/09/2021 a 20/09/2022' e o contrato de '027/2007' para '167/2021' (a data da republicação não consta no arquivo).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-43-2022.pdf){ .md-button download="decreto-43-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-43-2022.docx){ .md-button download="decreto-43-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-43-2022.txt){ .md-button download="decreto-43-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-43-2022.md.txt){ .md-button download="decreto-43-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 43, de 30 de maio de 2022.**
 { .centro }

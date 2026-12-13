@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 4005, de 07/01/2026, págs. 86 a 97](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/136112/4005---07-01-2026.pdf#page=86){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4021, de 29/01/2026, págs. 178 a 185](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/137442/4021---29-01-2026.pdf#page=178){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (28/01/2026)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Republicação"
     Republicou por incorreção o Decreto nº 2, de 6 de janeiro de 2026 (texto dos artigos idêntico ao original; o arquivo não informa a data da republicação).
 
-Baixar: [PDF](../../baixar/decretos/2026/decreto-2-2026.pdf){ .md-button download="decreto-2-2026.pdf" } [Word (.docx)](../../baixar/decretos/2026/decreto-2-2026.docx){ .md-button download="decreto-2-2026.docx" } [Texto (.txt)](../../baixar/decretos/2026/decreto-2-2026.txt){ .md-button download="decreto-2-2026.txt" } [Markdown (.md)](../../baixar/decretos/2026/decreto-2-2026.md.txt){ .md-button download="decreto-2-2026.md" }
+<!-- início do texto -->
 
 **Decreto nº 2, de 6 de janeiro de 2026.**
 { .centro }

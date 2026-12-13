@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3808, de 27/03/2025, pág. 164](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/119960/3808---27-03-2025.pdf#page=164){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3809, de 28/03/2025, pág. 144](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/120273/3809---28-03-2025.pdf#page=144){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (27/03/2025)"
     Retificou o art. 1º na publicação de 27/03/2025 no Diário Oficial dos Municípios do Estado de Mato Grosso do Sul (Edição nº 3808, p. 164): onde se lia Valdemir dos Santos Reis, leia-se Vanderlei Aparecido dos Santos Reis.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-20-2025.pdf){ .md-button download="decreto-20-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-20-2025.docx){ .md-button download="decreto-20-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-20-2025.txt){ .md-button download="decreto-20-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-20-2025.md.txt){ .md-button download="decreto-20-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 20, de 26 de março de 2025.**
 { .centro }

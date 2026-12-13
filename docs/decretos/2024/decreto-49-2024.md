@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3598, de 28/05/2024, págs. 134 a 135](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104577/3598---28-05-2024.pdf#page=134){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3599, de 29/05/2024, pág. 57](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/104681/3599---29-05-2024.pdf#page=57){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Retificação (28/05/2024)"
     Retificou o art. 1º na publicação de 28/05/2024 no Diário Oficial da Assomasul (Edição nº 3598, págs. 134 e 135): onde se lia "para o biênio 2021/2022", leia-se "para o biênio 2024/2025".
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-49-2024.pdf){ .md-button download="decreto-49-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-49-2024.docx){ .md-button download="decreto-49-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-49-2024.txt){ .md-button download="decreto-49-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-49-2024.md.txt){ .md-button download="decreto-49-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 49, de 24 de maio de 2024.**
 { .centro }

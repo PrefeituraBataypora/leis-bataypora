@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3726, de 28/11/2024, págs. 83 a 85](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/112024/3726---28-11-2024.pdf#page=83){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2024/resolucao-secel-007-2024.pdf){ .md-button download="resolucao-secel-007-2024.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2024/resolucao-secel-007-2024.docx){ .md-button download="resolucao-secel-007-2024.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2024/resolucao-secel-007-2024.txt){ .md-button download="resolucao-secel-007-2024.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2024/resolucao-secel-007-2024.md.txt){ .md-button download="resolucao-secel-007-2024.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 007/2024, 18 de novembro de 2024.**
 { .centro }

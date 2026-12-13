@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3801, de 18/03/2025, págs. 124 a 125](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/118393/3801---18-03-2025.pdf#page=124){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-18-2025.pdf){ .md-button download="decreto-18-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-18-2025.docx){ .md-button download="decreto-18-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-18-2025.txt){ .md-button download="decreto-18-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-18-2025.md.txt){ .md-button download="decreto-18-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 18, de 17 de março de 2025.**
 { .centro }

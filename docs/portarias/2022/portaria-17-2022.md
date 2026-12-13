@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3013, de 18/01/2022, pág. 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59220/3013---18-01-22.pdf#page=52){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3014, de 19/01/2022, pág. 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59281/3014---19-01-22.pdf#page=79){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2022/portaria-17-2022.pdf){ .md-button download="portaria-17-2022.pdf" } [Word (.docx)](../../baixar/portarias/2022/portaria-17-2022.docx){ .md-button download="portaria-17-2022.docx" } [Texto (.txt)](../../baixar/portarias/2022/portaria-17-2022.txt){ .md-button download="portaria-17-2022.txt" } [Markdown (.md)](../../baixar/portarias/2022/portaria-17-2022.md.txt){ .md-button download="portaria-17-2022.md" }
+<!-- início do texto -->
 
 **REPUBLICA PORTARIA Nº. 17, de 12 de janeiro de 2022.**
 { .centro }

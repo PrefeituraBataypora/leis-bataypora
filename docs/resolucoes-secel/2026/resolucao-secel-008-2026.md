@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4130, de 08/07/2026, págs. 95 a 97](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/149135/4130---08-07-2026.pdf#page=95){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-008-2026.pdf){ .md-button download="resolucao-secel-008-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-008-2026.docx){ .md-button download="resolucao-secel-008-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-008-2026.txt){ .md-button download="resolucao-secel-008-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-008-2026.md.txt){ .md-button download="resolucao-secel-008-2026.md" }
+<!-- início do texto -->
 
 **RESOLUÇÃO SECEL Nº 008, DE 08 DE JULHO DE 2026.**
 { .centro }

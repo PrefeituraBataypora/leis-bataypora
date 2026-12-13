@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3330, de 02/05/2023, pág. 32](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/85121/3330---02-05-2023.pdf#page=32){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-80-2023.pdf){ .md-button download="portaria-80-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-80-2023.docx){ .md-button download="portaria-80-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-80-2023.txt){ .md-button download="portaria-80-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-80-2023.md.txt){ .md-button download="portaria-80-2023.md" }
+<!-- início do texto -->
 
 **Portaria nº 80, 12 de Abril de 2023.**
 { .centro }

@@ -23,6 +23,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import abas  # scripts/abas.py
+from marca import MARCA  # scripts/marca.py
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDFS = RAIZ / ".cache-leis" / "pdfs"
@@ -253,14 +254,14 @@ def gerar_pagina(fonte: dict, texto_paginas: list[str], metodos: list[str]) -> s
     ]
     if fonte["ementa"]:
         cab += [f"> {fonte['ementa']}", ""]
-    aviso = "Texto em revisão"
+    aviso = "Aviso"
     cab += [
         f'!!! warning "{aviso}"',
         f"    Extraído por {metodo} e **ainda em revisão**. Veja também o "
         f"[PDF publicado pela prefeitura]({fonte['url']}) "
         f"([página de origem]({fonte['pagina_origem']})).",
         "",
-        botoes_download(fonte["arquivo"]),
+        MARCA,
         "",
     ]
     if fonte["titulo_detectado"] and not mesmo_numero(fonte["titulo"], fonte["titulo_detectado"]):
@@ -271,20 +272,6 @@ def gerar_pagina(fonte: dict, texto_paginas: list[str], metodos: list[str]) -> s
             "",
         ]
     return "\n".join(cab) + "\n" + para_markdown(paragrafos(texto_paginas))
-
-
-def botoes_download(arquivo: str) -> str:
-    """Botões para os arquivos gerados por scripts/exportar.py em docs/baixar/."""
-    # caminho relativo à página (leis de categorias com subpastas, como leis-ordinarias/2001, ficam mais fundo)
-    subir = "../" * (len(Path(arquivo).parts) - 1)
-    base = f"{subir}baixar/{arquivo.removesuffix('.md')}"
-    nome = Path(arquivo).stem
-    # O Markdown fica salvo como .md.txt (um .md em docs/ viraria página); o download o renomeia
-    formatos = [("PDF", ".pdf", ".pdf"), ("Word (.docx)", ".docx", ".docx"),
-                ("Texto (.txt)", ".txt", ".txt"), ("Markdown (.md)", ".md.txt", ".md")]
-    return "Baixar: " + " ".join(
-        f'[{rotulo}]({base}{ext}){{ .md-button download="{nome}{ext_final}" }}'
-        for rotulo, ext, ext_final in formatos)
 
 
 def mesmo_numero(titulo_site: str, titulo_pdf: str) -> bool:

@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3995, de 22/12/2025, págs. 205 a 208](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/135609/3995---22-12-2025.pdf#page=205){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     No Diário Oficial, o número saiu como 011/2022, com a data de 22 de dezembro de 2025.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2025/resolucao-secel-011-2025.pdf){ .md-button download="resolucao-secel-011-2025.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2025/resolucao-secel-011-2025.docx){ .md-button download="resolucao-secel-011-2025.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2025/resolucao-secel-011-2025.txt){ .md-button download="resolucao-secel-011-2025.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2025/resolucao-secel-011-2025.md.txt){ .md-button download="resolucao-secel-011-2025.md" }
+<!-- início do texto -->
 
 **Resolução/SECEL n° 011/2022 de 22 de dezembro de 2025.**
 { .centro }

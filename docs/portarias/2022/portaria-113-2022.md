@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3101, de 27/05/2022, págs. 89 a 90](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68380/3101---27-05-22.pdf#page=89){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3105, de 02/06/2022, págs. 101 a 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/68694/3105---02-06-22.pdf#page=101){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2022/portaria-113-2022.pdf){ .md-button download="portaria-113-2022.pdf" } [Word (.docx)](../../baixar/portarias/2022/portaria-113-2022.docx){ .md-button download="portaria-113-2022.docx" } [Texto (.txt)](../../baixar/portarias/2022/portaria-113-2022.txt){ .md-button download="portaria-113-2022.txt" } [Markdown (.md)](../../baixar/portarias/2022/portaria-113-2022.md.txt){ .md-button download="portaria-113-2022.md" }
+<!-- início do texto -->
 
 **REPUBLICAR Portaria nº 113, de 26 de Maio de 2022.**
 { .centro }

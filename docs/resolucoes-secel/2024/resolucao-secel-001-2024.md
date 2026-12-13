@@ -36,13 +36,13 @@ hide:
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3522, de 06/02/2024, págs. 56 a 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97481/3522---06-02-2024.pdf#page=56){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3530, de 19/02/2024, págs. 253 a 257](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97905/3530---19-02-2024.pdf#page=253){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Republicada por incorreção duas vezes (Diário nº 3522, de 06/02/2024, e Diário nº 3530, de 19/02/2024), com mudanças nos dias do ano escolar e do ano letivo. O texto é o da última republicação.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2024/resolucao-secel-001-2024.pdf){ .md-button download="resolucao-secel-001-2024.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2024/resolucao-secel-001-2024.docx){ .md-button download="resolucao-secel-001-2024.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2024/resolucao-secel-001-2024.txt){ .md-button download="resolucao-secel-001-2024.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2024/resolucao-secel-001-2024.md.txt){ .md-button download="resolucao-secel-001-2024.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 001/2024, 09 de janeiro de 2024.**
 { .centro }

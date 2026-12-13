@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2832, de 23/04/2021, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/47960/2832---23-04-21.pdf#page=47){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2021/resolucao-cmas-015-2021.pdf){ .md-button download="resolucao-cmas-015-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-015-2021.docx){ .md-button download="resolucao-cmas-015-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-015-2021.txt){ .md-button download="resolucao-cmas-015-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2021/resolucao-cmas-015-2021.md.txt){ .md-button download="resolucao-cmas-015-2021.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 15/2021, de 22 de abril de 2021.**
 { .centro }

@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3135, de 18/07/2022, pág. 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/70370/3135---18-07-22.pdf#page=45){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 3154, de 12/08/2022, pág. 195](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/71958/3154---12-08-22.pdf#page=195){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura, conferido com a [cópia assinada](../../assets/decreto-53-2022/decreto-53-2022.pdf), e **ainda em revisão**.
 
 !!! info "Retificação (11/08/2022)"
     Retificou a publicação do Decreto nº 53, de 7 de julho de 2022, no Diário Oficial da ASSOMASUL (Edição nº 3135, de 18/07/2022, pág. 45), no art. 2º (suplente da APAE): onde se lia "Lailane Gildeise dos Santos Ribeiro Fortunato", leia-se "Lailane Gisele dos Santos Ribeiro".
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-53-2022.pdf){ .md-button download="decreto-53-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-53-2022.docx){ .md-button download="decreto-53-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-53-2022.txt){ .md-button download="decreto-53-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-53-2022.md.txt){ .md-button download="decreto-53-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 53, de 7 de julho de 2022.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2862, de 08/06/2021, pág. 113](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/49632/2862---08-06-21.pdf#page=113){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-78-2021.pdf){ .md-button download="decreto-78-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-78-2021.docx){ .md-button download="decreto-78-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-78-2021.txt){ .md-button download="decreto-78-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-78-2021.md.txt){ .md-button download="decreto-78-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 78, de 2 de junho de 2021.**
 { .centro }

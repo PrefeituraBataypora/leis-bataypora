@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3009, de 12/01/2022, pág. 18](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59105/3009---12-01-22.pdf#page=18){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 36/2022"
     O [Decreto nº 36/2022](decreto-36-2022.md) alterou substitui membro suplente da Comissão Permanente de Processo Administrativo Disciplinar e Sindicância (Leticia Giovanni Silva por Douglas Leite Pereira).
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-1-2022.pdf){ .md-button download="decreto-1-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-1-2022.docx){ .md-button download="decreto-1-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-1-2022.txt){ .md-button download="decreto-1-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-1-2022.md.txt){ .md-button download="decreto-1-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 1, de 5 de janeiro de 2022.**
 { .centro }

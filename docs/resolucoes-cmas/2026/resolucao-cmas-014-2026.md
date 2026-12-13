@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4082, de 29/04/2026, pág. 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/144306/4082---29-04-2026.pdf#page=47){ target="_blank" rel="noopener" }.  
 **Retificação:** Diário Oficial dos Municípios (Assomasul) [nº 4132, de 10/07/2026, págs. 123 a 124](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/149298/4132---10-07-2026.pdf#page=123){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Retificada no Diário nº 4132, de 10/07/2026, que deu nova redação ao art. 1º. A retificação está no fim da página.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2026/resolucao-cmas-014-2026.pdf){ .md-button download="resolucao-cmas-014-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-014-2026.docx){ .md-button download="resolucao-cmas-014-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-014-2026.txt){ .md-button download="resolucao-cmas-014-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2026/resolucao-cmas-014-2026.md.txt){ .md-button download="resolucao-cmas-014-2026.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 14/2026, de 28 de abril de 2026.**
 { .centro }

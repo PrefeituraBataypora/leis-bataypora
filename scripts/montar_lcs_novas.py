@@ -146,7 +146,7 @@ def inserir_nota(alvo: Path, nota: str):
     texto = alvo.read_text()
     if nota.split("\n", 1)[1] in texto:
         return  # já inserida
-    i = texto.index("\nBaixar: ")
+    i = texto.index("\n" + converter.MARCA)
     alvo.write_text(re.sub(r"\n{3,}", "\n\n", texto[:i] + "\n" + nota + "\n" + texto[i:]))
 
 
@@ -178,14 +178,14 @@ def main() -> None:
                   f"extracao: {converter.yaml_str(extracao)}",
                   f"fonte_doc: {converter.yaml_str(fonte_doc + ' (arquivo da prefeitura)')}", "revisao: pendente",
                   "hide:", "  - toc", "---", "", f"# {titulo}", "", f"> {ementa}", "",
-                  f'!!! warning "Texto em revisão"\n    {aviso}']
+                  f'!!! warning "Aviso"\n    {aviso}']
         if num in NOTAS_ANULACAO:
             partes += ["", NOTAS_ANULACAO[num]]
         if num in REVOGACAO_ARQUIVO:
             partes += ["", '!!! info "Revogação indicada no arquivo"\n    O arquivo desta lei na pasta da prefeitura tem no '
                        f"nome “{REVOGACAO_ARQUIVO[num]}”, isto é, revogada pela Lei Complementar nº "
                        f"{REVOGACAO_ARQUIVO[num].split('COMP. ')[1].replace('.', '/')}."]
-        partes += ["", converter.botoes_download(arquivo), "", corpo.rstrip(), ""]
+        partes += ["", converter.MARCA, "", corpo.rstrip(), ""]
         destino = DOCS / arquivo
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text("\n".join(partes), encoding="utf-8")

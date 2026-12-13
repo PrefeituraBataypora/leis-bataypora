@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4142, de 24/07/2026, págs. 40 a 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150204/4142---24-07-2026.pdf#page=40){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4143, de 27/07/2026, págs. 32 a 33](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/150264/4143---27-07-2026.pdf#page=32){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-133-2026.pdf){ .md-button download="portaria-133-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-133-2026.docx){ .md-button download="portaria-133-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-133-2026.txt){ .md-button download="portaria-133-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-133-2026.md.txt){ .md-button download="portaria-133-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº. 133, de 15 de julho de 2026.**
 { .centro }

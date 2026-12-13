@@ -29,13 +29,13 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3508, de 17/01/2024, pág. 83](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95937/3508---17-01-2024.pdf#page=83){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3509, de 18/01/2024, pág. 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/95983/3509---18-01-2024.pdf#page=66){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (17/01/2024)"
     Tornou sem efeito a publicação de 17/01/2024 (Edição nº 3508, p. 83) no Diário Oficial da Associação dos Municípios de Mato Grosso do Sul, sendo o decreto republicado em 18/01/2024 (Edição nº 3509, p. 66).
 
-Baixar: [PDF](../../baixar/decretos/2024/decreto-3-2024.pdf){ .md-button download="decreto-3-2024.pdf" } [Word (.docx)](../../baixar/decretos/2024/decreto-3-2024.docx){ .md-button download="decreto-3-2024.docx" } [Texto (.txt)](../../baixar/decretos/2024/decreto-3-2024.txt){ .md-button download="decreto-3-2024.txt" } [Markdown (.md)](../../baixar/decretos/2024/decreto-3-2024.md.txt){ .md-button download="decreto-3-2024.md" }
+<!-- início do texto -->
 
 **Decreto nº 3, de 10 de janeiro de 2024.**
 { .centro }

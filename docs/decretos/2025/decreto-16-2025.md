@@ -29,7 +29,7 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3787, de 25/02/2025, pág. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116732/3787---25-02-2025.pdf#page=50){ target="_blank" rel="noopener" }.  
 **Anulação:** Diário Oficial dos Municípios (Assomasul) [nº 3788, de 26/02/2025, pág. 164](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/116844/3788---26-02-2025.pdf#page=164){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (25/02/2025)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Republicação (26/02/2025)"
     Republicou por incorreção o Decreto nº 16, de 24 de fevereiro de 2025, no Diário Oficial da ASSOMASUL (Edição nº 3788, páginas 164-165).
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-16-2025.pdf){ .md-button download="decreto-16-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-16-2025.docx){ .md-button download="decreto-16-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-16-2025.txt){ .md-button download="decreto-16-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-16-2025.md.txt){ .md-button download="decreto-16-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 16, de 24 de fevereiro de 2025.**
 { .centro }

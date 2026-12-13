@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3052, de 16/03/2022, págs. 46 a 47](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62613/3052---16-03-22.pdf#page=46){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3054, de 18/03/2022, pág. 134](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62943/3054---18-03-22.pdf#page=134){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2022/portaria-63-2022.pdf){ .md-button download="portaria-63-2022.pdf" } [Word (.docx)](../../baixar/portarias/2022/portaria-63-2022.docx){ .md-button download="portaria-63-2022.docx" } [Texto (.txt)](../../baixar/portarias/2022/portaria-63-2022.txt){ .md-button download="portaria-63-2022.txt" } [Markdown (.md)](../../baixar/portarias/2022/portaria-63-2022.md.txt){ .md-button download="portaria-63-2022.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO POR INCORREÇÃO PORTARIA Nº 63, DE 10 DE MARÇO DE 2022.**
 { .centro }

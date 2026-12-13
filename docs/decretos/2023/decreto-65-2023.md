@@ -21,13 +21,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3444, de 13/10/2023, págs. 69 a 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/91873/3444---13-10-2023.pdf#page=69){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 93/2023"
     O [Decreto nº 93/2023](decreto-93-2023.md) alterou o parágrafo único do art. 11.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-65-2023.pdf){ .md-button download="decreto-65-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-65-2023.docx){ .md-button download="decreto-65-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-65-2023.txt){ .md-button download="decreto-65-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-65-2023.md.txt){ .md-button download="decreto-65-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 65, de 10 de outubro de 2023.**
 { .centro }

@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3299, de 15/03/2023, págs. 170 a 171](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/81131/3299---15-03-2023.pdf#page=170){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3325, de 24/04/2023, pág. 75](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/84896/3325---24-04-2023.pdf#page=75){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Republicação (24/04/2023)"
     Republicação por incorreção no Diário Oficial nº 3325, de 24/04/2023, incluindo no art. 7º o prazo de validade de 180 (cento e oitenta) dias, que havia sido omitido na publicação anterior do extrato.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-20-2023.pdf){ .md-button download="decreto-20-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-20-2023.docx){ .md-button download="decreto-20-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-20-2023.txt){ .md-button download="decreto-20-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-20-2023.md.txt){ .md-button download="decreto-20-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 20, de 14 de março de 2023.**
 { .centro }

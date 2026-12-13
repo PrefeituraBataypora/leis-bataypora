@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3882, de 15/07/2025, págs. 45 a 46](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125752/3882---15-07-2025.pdf#page=45){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3883, de 16/07/2025, pág. 93](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125824/3883---16-07-2025.pdf#page=93){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-camara-27-2025.pdf){ .md-button download="portaria-camara-27-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-camara-27-2025.docx){ .md-button download="portaria-camara-27-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-camara-27-2025.txt){ .md-button download="portaria-camara-27-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-camara-27-2025.md.txt){ .md-button download="portaria-camara-27-2025.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO - Portaria 027-2025, 14 de julho 2025.**
 { .centro }

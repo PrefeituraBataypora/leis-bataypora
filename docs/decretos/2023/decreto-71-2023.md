@@ -22,7 +22,7 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3476, de 30/11/2023, págs. 65 a 66](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/93993/3476---30-11-2023.pdf#page=65){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Alterado pelo Decreto nº 104/2024"
@@ -31,7 +31,7 @@ hide:
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 57/2025](../2025/decreto-57-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-71-2023.pdf){ .md-button download="decreto-71-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-71-2023.docx){ .md-button download="decreto-71-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-71-2023.txt){ .md-button download="decreto-71-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-71-2023.md.txt){ .md-button download="decreto-71-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 71, de 27 de novembro de 2023.**
 { .centro .revogado .tudo }

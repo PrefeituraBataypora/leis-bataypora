@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2902, de 03/08/2021, págs. 27 a 28](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/52132/2902---03-08-21.pdf#page=27){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2021/decreto-98-2021.pdf){ .md-button download="decreto-98-2021.pdf" } [Word (.docx)](../../baixar/decretos/2021/decreto-98-2021.docx){ .md-button download="decreto-98-2021.docx" } [Texto (.txt)](../../baixar/decretos/2021/decreto-98-2021.txt){ .md-button download="decreto-98-2021.txt" } [Markdown (.md)](../../baixar/decretos/2021/decreto-98-2021.md.txt){ .md-button download="decreto-98-2021.md" }
+<!-- início do texto -->
 
 **Decreto nº 98, de 30 de julho de 2021.**
 { .centro }

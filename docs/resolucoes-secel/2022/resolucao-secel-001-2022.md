@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3008, de 11/01/2022, págs. 378 a 379](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/59073/3008---11-01-22.pdf#page=378){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O calendário citado no texto não saiu com esta publicação: está na [Resolução SECEL nº 004/2022](resolucao-secel-004-2022.md) (ensino regular) e na [Resolução SECEL nº 005/2022](resolucao-secel-005-2022.md) (EJA).
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2022/resolucao-secel-001-2022.pdf){ .md-button download="resolucao-secel-001-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2022/resolucao-secel-001-2022.docx){ .md-button download="resolucao-secel-001-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2022/resolucao-secel-001-2022.txt){ .md-button download="resolucao-secel-001-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2022/resolucao-secel-001-2022.md.txt){ .md-button download="resolucao-secel-001-2022.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 001 /2022, 11 de janeiro de 2022.**
 { .centro }

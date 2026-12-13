@@ -29,7 +29,7 @@ hide:
 **Publicação sem efeito:** Diário Oficial dos Municípios (Assomasul) [nº 3870, de 27/06/2025, págs. 35 a 36](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/124989/3870---27-06-2025.pdf#page=35){ target="_blank" rel="noopener" }.  
 **Anulação:** Diário Oficial dos Municípios (Assomasul) [nº 3871, de 30/06/2025, pág. 100](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/125026/3871---30-06-2025.pdf#page=100){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Anulação de publicação (30/06/2025)"
@@ -38,7 +38,7 @@ hide:
 !!! info "Republicação (30/06/2025)"
     Republicou por incorreção o Decreto nº 46, de 26 de junho de 2025, no Diário Oficial da ASSOMASUL (Edição nº 3871, pp. 100-101), em 30/06/2025.
 
-Baixar: [PDF](../../baixar/decretos/2025/decreto-46-2025.pdf){ .md-button download="decreto-46-2025.pdf" } [Word (.docx)](../../baixar/decretos/2025/decreto-46-2025.docx){ .md-button download="decreto-46-2025.docx" } [Texto (.txt)](../../baixar/decretos/2025/decreto-46-2025.txt){ .md-button download="decreto-46-2025.txt" } [Markdown (.md)](../../baixar/decretos/2025/decreto-46-2025.md.txt){ .md-button download="decreto-46-2025.md" }
+<!-- início do texto -->
 
 **Decreto nº 46, de 26 de junho de 2025.**
 { .centro }

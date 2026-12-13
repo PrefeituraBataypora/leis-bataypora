@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3517, de 30/01/2024, págs. 66 a 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/97033/3517---30-01-2024.pdf#page=66){ target="_blank" rel="noopener" }.  
 **Nova publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3541, de 05/03/2024, págs. 101 a 102](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/98844/3541---05-03-2024.pdf#page=101){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Saiu de novo no Diário nº 3541, de 05/03/2024, com o mesmo número e a mesma data, mas com outro texto: o art. 1º aprova só a partilha dos recursos do FEAS (“ANEXO I”), o plano de aplicação não saiu e a partilha, ainda com o título “ANEXO II”, prevê 27 famílias atendidas pelo CRAS, em vez de 15. O texto aqui é o da primeira publicação.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2024/resolucao-cmas-002-2024.pdf){ .md-button download="resolucao-cmas-002-2024.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-002-2024.docx){ .md-button download="resolucao-cmas-002-2024.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-002-2024.txt){ .md-button download="resolucao-cmas-002-2024.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2024/resolucao-cmas-002-2024.md.txt){ .md-button download="resolucao-cmas-002-2024.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 02/2024 de 29 de janeiro de 2024.**
 { .centro }

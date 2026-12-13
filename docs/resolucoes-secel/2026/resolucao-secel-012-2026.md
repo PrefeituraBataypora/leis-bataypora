@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4170, de 02/09/2026, pág. 49](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152415/4170---02-09-2026.pdf#page=49){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 4173, de 08/09/2026, pág. 41](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/152611/4173---08-09-2026.pdf#page=41){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Publicada primeiro com o número 010 (Diário nº 4170, de 02/09/2026) e republicada por incorreção com o número 012.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2026/resolucao-secel-012-2026.pdf){ .md-button download="resolucao-secel-012-2026.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2026/resolucao-secel-012-2026.docx){ .md-button download="resolucao-secel-012-2026.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2026/resolucao-secel-012-2026.txt){ .md-button download="resolucao-secel-012-2026.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2026/resolucao-secel-012-2026.md.txt){ .md-button download="resolucao-secel-012-2026.md" }
+<!-- início do texto -->
 
 **Resolução SECEL Nº 012, de 01 de setembro de 2026.**
 { .centro }

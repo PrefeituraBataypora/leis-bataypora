@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3763, de 22/01/2025, págs. 55 a 61](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114286/3763---22-01-2025.pdf#page=55){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3766, de 27/01/2025, págs. 108 a 117](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/114532/3766---27-01-2025.pdf#page=108){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     Republicada por incorreção no Diário nº 3766, de 27/01/2025: nos itens II a V (distribuição dos bimestres), onde constou o ano de 2024, lê-se 2025.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2025/resolucao-secel-001-2025.pdf){ .md-button download="resolucao-secel-001-2025.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2025/resolucao-secel-001-2025.docx){ .md-button download="resolucao-secel-001-2025.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2025/resolucao-secel-001-2025.txt){ .md-button download="resolucao-secel-001-2025.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2025/resolucao-secel-001-2025.md.txt){ .md-button download="resolucao-secel-001-2025.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 001/2025, 21 de janeiro de 2025.**
 { .centro }

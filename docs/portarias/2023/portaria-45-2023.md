@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, pág. 186](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=186){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2023/portaria-45-2023.pdf){ .md-button download="portaria-45-2023.pdf" } [Word (.docx)](../../baixar/portarias/2023/portaria-45-2023.docx){ .md-button download="portaria-45-2023.docx" } [Texto (.txt)](../../baixar/portarias/2023/portaria-45-2023.txt){ .md-button download="portaria-45-2023.txt" } [Markdown (.md)](../../baixar/portarias/2023/portaria-45-2023.md.txt){ .md-button download="portaria-45-2023.md" }
+<!-- início do texto -->
 
 **Portaria nº. 45, de 03 de março de 2023.**
 { .centro }

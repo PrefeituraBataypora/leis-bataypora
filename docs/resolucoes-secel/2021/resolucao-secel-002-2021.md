@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2769, de 20/01/2021, págs. 34 a 45](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/41291/2769---20-01-21.pdf#page=34){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     A matriz curricular saiu primeiro sozinha, no Diário nº 2768, de 19/01/2021, pág. 47, e de novo com a resolução, na pág. 46 do Diário nº 2769; nas duas ela cita a data de 11 de janeiro de 2021. No art. 120, o Diário traz “30 (trinta e dois)” nas letras b, c e d, e o texto pula do art. 129 para o art. 131. Revogada pela [Resolução SECEL nº 003/2022](../2022/resolucao-secel-003-2022.md).
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2021/resolucao-secel-002-2021.pdf){ .md-button download="resolucao-secel-002-2021.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2021/resolucao-secel-002-2021.docx){ .md-button download="resolucao-secel-002-2021.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2021/resolucao-secel-002-2021.txt){ .md-button download="resolucao-secel-002-2021.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2021/resolucao-secel-002-2021.md.txt){ .md-button download="resolucao-secel-002-2021.md" }
+<!-- início do texto -->
 
 **Resolução/SECEL n° 002/2021 de 20 de janeiro de 2021.**
 { .centro }

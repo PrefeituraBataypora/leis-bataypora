@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3261, de 18/01/2023, pág. 48](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/77643/3261---18-01-2023.pdf#page=48){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! danger "Decreto revogado"
     Revogado em todos os seus termos pelo [Decreto nº 34/2025](../2025/decreto-34-2025.md).
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-3-2023.pdf){ .md-button download="decreto-3-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-3-2023.docx){ .md-button download="decreto-3-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-3-2023.txt){ .md-button download="decreto-3-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-3-2023.md.txt){ .md-button download="decreto-3-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 3, de 15 de janeiro de 2023.**
 { .centro .revogado .tudo }

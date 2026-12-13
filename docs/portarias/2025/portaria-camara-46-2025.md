@@ -29,13 +29,13 @@ hide:
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3982, de 03/12/2025, pág. 38](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/134099/3982---03-12-2025.pdf#page=38){ target="_blank" rel="noopener" }.  
 **Republicação:** Diário Oficial dos Municípios (Assomasul) [nº 3983, de 04/12/2025, pág. 67](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/134197/3983---04-12-2025.pdf#page=67){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! info "Publicada com textos diferentes"
     Esta portaria saiu mais de uma vez no Diário Oficial com o mesmo número; abaixo está a última versão e, depois dela, as anteriores.
 
-Baixar: [PDF](../../baixar/portarias/2025/portaria-camara-46-2025.pdf){ .md-button download="portaria-camara-46-2025.pdf" } [Word (.docx)](../../baixar/portarias/2025/portaria-camara-46-2025.docx){ .md-button download="portaria-camara-46-2025.docx" } [Texto (.txt)](../../baixar/portarias/2025/portaria-camara-46-2025.txt){ .md-button download="portaria-camara-46-2025.txt" } [Markdown (.md)](../../baixar/portarias/2025/portaria-camara-46-2025.md.txt){ .md-button download="portaria-camara-46-2025.md" }
+<!-- início do texto -->
 
 **REPUBLICAÇÃO - Portaria 046-2025.**
 { .centro }

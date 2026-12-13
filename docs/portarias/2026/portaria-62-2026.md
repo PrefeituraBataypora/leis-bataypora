@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4046, de 06/03/2026, pág. 105](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/139482/4046---06-03-2026.pdf#page=105){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/portarias/2026/portaria-62-2026.pdf){ .md-button download="portaria-62-2026.pdf" } [Word (.docx)](../../baixar/portarias/2026/portaria-62-2026.docx){ .md-button download="portaria-62-2026.docx" } [Texto (.txt)](../../baixar/portarias/2026/portaria-62-2026.txt){ .md-button download="portaria-62-2026.txt" } [Markdown (.md)](../../baixar/portarias/2026/portaria-62-2026.md.txt){ .md-button download="portaria-62-2026.md" }
+<!-- início do texto -->
 
 **Portaria nº. 62, de 05 de março de 2026.**
 { .centro }

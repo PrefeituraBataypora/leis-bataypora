@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3216, de 16/11/2022, pág. 87](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/75243/3216---16-11-22.pdf#page=87){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Transcrito do arquivo .doc da prefeitura e **ainda em revisão**.
 
 !!! info "Alterado pelo Decreto nº 45/2023"
     O [Decreto nº 45/2023](../2023/decreto-45-2023.md) alterou substitui membros do Conselho Municipal de Assistência Social - CMAS.
 
-Baixar: [PDF](../../baixar/decretos/2022/decreto-73-2022.pdf){ .md-button download="decreto-73-2022.pdf" } [Word (.docx)](../../baixar/decretos/2022/decreto-73-2022.docx){ .md-button download="decreto-73-2022.docx" } [Texto (.txt)](../../baixar/decretos/2022/decreto-73-2022.txt){ .md-button download="decreto-73-2022.txt" } [Markdown (.md)](../../baixar/decretos/2022/decreto-73-2022.md.txt){ .md-button download="decreto-73-2022.md" }
+<!-- início do texto -->
 
 **Decreto nº 73, de 11 de novembro de 2022.**
 { .centro }

@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3051, de 15/03/2022, pág. 118](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/62540/3051---15-03-22.pdf#page=118){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2022/resolucao-cmas-007-2022.pdf){ .md-button download="resolucao-cmas-007-2022.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2022/resolucao-cmas-007-2022.docx){ .md-button download="resolucao-cmas-007-2022.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2022/resolucao-cmas-007-2022.txt){ .md-button download="resolucao-cmas-007-2022.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2022/resolucao-cmas-007-2022.md.txt){ .md-button download="resolucao-cmas-007-2022.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 07/2022, de 10 de março de 2022.**
 { .centro }

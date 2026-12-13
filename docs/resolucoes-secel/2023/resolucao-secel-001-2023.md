@@ -50,13 +50,13 @@ hide:
 **Nova publicação do Anexo II:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, págs. 186 a 188](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=186){ target="_blank" rel="noopener" }.  
 **Nova publicação do Anexo I:** Diário Oficial dos Municípios (Assomasul) [nº 3293, de 07/03/2023, págs. 188 a 189](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/80487/3293---07-03-2023.pdf#page=188){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O texto é o da nova publicação no Diário nº 3282, de 16/02/2023, que mudou dois artigos: o art. 6º passou a contar como dia letivo também a atividade pedagógica complementar, e a entrada em vigor (art. 21) passou de 1º de fevereiro para 15 de janeiro de 2023.
 
-Baixar: [PDF](../../baixar/resolucoes-secel/2023/resolucao-secel-001-2023.pdf){ .md-button download="resolucao-secel-001-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-secel/2023/resolucao-secel-001-2023.docx){ .md-button download="resolucao-secel-001-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-secel/2023/resolucao-secel-001-2023.txt){ .md-button download="resolucao-secel-001-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-secel/2023/resolucao-secel-001-2023.md.txt){ .md-button download="resolucao-secel-001-2023.md" }
+<!-- início do texto -->
 
 **Resolução SECEL nº 001/2023, 01 de fevereiro de 2023.**
 { .centro }

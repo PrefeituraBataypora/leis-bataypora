@@ -22,10 +22,10 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3451, de 24/10/2023, págs. 111 a 112](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/92269/3451---24-10-2023.pdf#page=111){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
-Baixar: [PDF](../../baixar/decretos/2023/decreto-68-2023.pdf){ .md-button download="decreto-68-2023.pdf" } [Word (.docx)](../../baixar/decretos/2023/decreto-68-2023.docx){ .md-button download="decreto-68-2023.docx" } [Texto (.txt)](../../baixar/decretos/2023/decreto-68-2023.txt){ .md-button download="decreto-68-2023.txt" } [Markdown (.md)](../../baixar/decretos/2023/decreto-68-2023.md.txt){ .md-button download="decreto-68-2023.md" }
+<!-- início do texto -->
 
 **Decreto nº 68, de 10 de outubro de 2023.**
 { .centro }

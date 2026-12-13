@@ -22,13 +22,13 @@ hide:
 
 **Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 3304, de 22/03/2023, pág. 143](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/81993/3304---22-03-2023.pdf#page=143){ target="_blank" rel="noopener" }.
 
-!!! warning "Texto em revisão"
+!!! warning "Aviso"
     Este texto não substitui o publicado no Diário Oficial da Assomasul.
 
 !!! note "Publicação"
     O título publicado diz “17 de março de 2023”, mas o fecho é de 17 de fevereiro de 2023, um dia depois da reunião que a aprovou; a data aqui é a do fecho.
 
-Baixar: [PDF](../../baixar/resolucoes-cmas/2023/resolucao-cmas-006-2023.pdf){ .md-button download="resolucao-cmas-006-2023.pdf" } [Word (.docx)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-006-2023.docx){ .md-button download="resolucao-cmas-006-2023.docx" } [Texto (.txt)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-006-2023.txt){ .md-button download="resolucao-cmas-006-2023.txt" } [Markdown (.md)](../../baixar/resolucoes-cmas/2023/resolucao-cmas-006-2023.md.txt){ .md-button download="resolucao-cmas-006-2023.md" }
+<!-- início do texto -->
 
 **Resolução CMAS Nº 06/2023, de 17 de março de 2023.**
 { .centro }
