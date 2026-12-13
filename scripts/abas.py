@@ -1,4 +1,4 @@
-"""Agrupa o menu do zensical.toml nas abas do topo do site: Início, Leis, Decretos, Portarias e Resoluções.
+"""Agrupa o menu do zensical.toml nas abas do topo do site: Início, Consulta, Leis, Decretos, Portarias e Resoluções.
 
 scripts/converter.py gera o menu com cada categoria no primeiro nível e chama agrupar(); scripts/decretos/montar.py
 troca só o bloco "Decretos", que já é uma aba. Rodar sozinho (python3 scripts/abas.py) agrupa o zensical.toml atual.
@@ -10,7 +10,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 # dentro da aba Leis, estas vêm primeiro; as outras categorias seguem na ordem do menu
 LEIS_PRIMEIRO = ("Lei Orgânica", "Leis Ordinárias", "Leis Complementares")
 RESOLUCOES = ("Resoluções da Educação (SECEL)", "Resoluções do CMAS")
-FORA_DE_LEIS = ("Início", "Decretos", "Portarias", "Resoluções") + RESOLUCOES
+FORA_DE_LEIS = ("Início", "Consulta", "Decretos", "Portarias", "Resoluções") + RESOLUCOES
 
 
 def blocos(linhas):
@@ -40,6 +40,7 @@ def agrupar(nav):
     leis = [n for n in LEIS_PRIMEIRO if n in itens] + [n for n in itens if n not in LEIS_PRIMEIRO + FORA_DE_LEIS]
     out = ["nav = ["]
     out += itens.get("Início", ['  { "Início" = "index.md" },'])
+    out += ['  { "Consulta" = "consulta.md" },']  # docs/consulta.md, scripts/consulta/gerar.py
     out += ['  { "Leis" = [', '    "leis/index.md",']
     for n in leis:
         out += dentro(itens[n])

@@ -15,6 +15,8 @@ automaticamente, alguns por OCR (reconhecimento de texto em documentos escaneado
     Alguns textos ainda estão **em revisão** e podem ter erros de conversão, principalmente nas
     leis escaneadas.
 
+[:material-filter-variant: Consultar com filtros (tipo, número, ano, assunto…)](consulta.md){ .md-button .md-button--primary }
+
 ## Categorias
 
 <div class="cartoes" markdown>
@@ -31,7 +33,7 @@ automaticamente, alguns por OCR (reconhecimento de texto em documentos escaneado
 - [:material-map-marker-radius: Plano Diretor Municipal](plano-diretor/index.md)
 - [:material-bookshelf: Leis Complementares](leis-complementares/index.md)
 - [:material-file-document-multiple-outline: Resoluções da Educação (SECEL)](resolucoes-secel/index.md)
-- [:material-account-group-outline: Resoluções do CMAS](resolucoes-cmas/index.md)
-- [:material-account-group-outline: Resoluções do CMS](resolucoes-cms/index.md)
+- [:material-account-group-outline: Resoluções do Conselho Municipal de Assistência Social (CMAS)](resolucoes-cmas/index.md)
+- [:material-hospital-box-outline: Resoluções do Conselho Municipal de Saúde (CMS)](resolucoes-cms/index.md)
 
 </div>

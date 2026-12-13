@@ -3,5 +3,6 @@
 .cache-leis/
 site/
 docs/baixar/
+docs/assets/consulta.json
 __pycache__/
 .DS_Store

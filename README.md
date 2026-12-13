@@ -33,6 +33,7 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/coletar.py      # baixa os PDFs
 .venv/bin/python scripts/converter.py    # gera docs/ (o OCR é lento na 1ª vez; depois usa cache)
+.venv/bin/python scripts/consulta/gerar.py  # lista de normas da página Consulta
 .venv/bin/zensical serve                 # abre o site em http://localhost:8000/leis-bataypora/
 ```
 
@@ -43,6 +44,10 @@ Não há arquivos para download: para ter uma cópia em papel ou em PDF, use a i
 (Ctrl+P), que sai da própria página, com os avisos, os links e o texto riscado. O estilo fica em
 `docs/stylesheets/extra.css` (`@media print`) e o ajuste das tabelas largas, em
 `docs/javascripts/imprimir.js`.
+
+A página **Consulta** (`docs/consulta.md` e `docs/javascripts/consulta.js`) filtra a lista gerada por
+`scripts/consulta/gerar.py`, que a publicação refaz sozinha. O assunto de cada norma sai das regras desse script; o que
+elas errarem se corrige em `scripts/consulta/ajustes.json`.
 
 ## Publicando no GitHub Pages
 

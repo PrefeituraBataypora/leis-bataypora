@@ -112,6 +112,123 @@
   font-weight: 700;
 }
 
+/* Página Consulta (docs/consulta.md, docs/javascripts/consulta.js) */
+.md-content__inner:has(.consulta) > .md-content__button {
+  display: none;
+}
+.md-typeset .consulta-filtros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(11rem, 45%), 1fr));
+  gap: .7rem;
+  padding: .9rem 1rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .4rem;
+}
+.md-typeset .consulta-filtros label {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0;
+  font-size: .68rem;
+  font-weight: 600;
+}
+.md-typeset .consulta-filtros .consulta-largo {
+  grid-column: 1 / -1;
+}
+.md-typeset .consulta-filtros input,
+.md-typeset .consulta-filtros select {
+  width: 100%;
+  min-width: 0;
+  height: 2rem;
+  box-sizing: border-box;
+  padding: 0 .5rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .25rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+  font-size: .75rem;
+  font-weight: 400;
+}
+[data-md-color-scheme="slate"] .consulta-filtros {
+  color-scheme: dark;
+}
+.md-typeset .consulta-filtros :is(input, select):focus-visible,
+.md-typeset .consulta button:focus-visible {
+  outline: 2px solid var(--md-primary-fg-color);
+  outline-offset: 1px;
+}
+.md-typeset .consulta-barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin: 1rem 0 .4rem;
+}
+.md-typeset .consulta-total {
+  flex: 1 1 12rem;
+  margin: 0;
+  font-weight: 700;
+  text-align: left;
+}
+.md-typeset .consulta-botao {
+  padding: .35rem .8rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: .25rem;
+  font-size: .68rem;
+  cursor: pointer;
+}
+.md-typeset .consulta-botao:hover {
+  border-color: var(--md-primary-fg-color);
+}
+.md-typeset .consulta-mais:not([hidden]) {
+  display: block;
+  margin: 1rem auto;
+}
+.md-typeset .consulta-lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+[dir] .md-typeset ol.consulta-lista > li {
+  margin: 0;
+  padding: .7rem 0;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  text-align: left;
+}
+.md-typeset .consulta-titulo {
+  font-weight: 600;
+}
+.md-typeset .consulta-data {
+  margin-left: .6rem;
+  color: var(--md-default-fg-color--light);
+  font-size: .68rem;
+}
+.md-typeset .consulta-ementa {
+  margin: .2rem 0 .35rem;
+  text-align: left;
+  hyphens: none;
+}
+.md-typeset .consulta-temas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin: 0;
+}
+.md-typeset .consulta-temas button {
+  padding: .1rem .5rem;
+  border-radius: 1rem;
+  background: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color);
+  font-size: .6rem;
+  cursor: pointer;
+}
+@media print {
+  .md-typeset :is(.consulta-filtros, .consulta-botao, .consulta-temas) {
+    display: none !important;
+  }
+}
+
 /* Impressão (Ctrl+P; docs/javascripts/imprimir.js): a página como no site, sem o que só serve na tela, com as tabelas
    inteiras */
 .so-na-impressao {
