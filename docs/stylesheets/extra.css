@@ -1,3 +1,55 @@
+/* Cores do site da Prefeitura (bataypora.ms.gov.br): verde, vermelho e cinza-claro. O verde de lá (#04a25a) é claro demais
+   para texto sobre branco: nos links e atrás de letra branca entra o tom escuro do mesmo menu (#108650) ou um abaixo */
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #108650;
+  --md-primary-fg-color--light: #04a25a;
+  --md-primary-fg-color--dark: #0b6b40;
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #c43235;
+  --md-accent-fg-color--transparent: #c432351a;
+  --md-accent-bg-color: #fff;
+  --md-accent-bg-color--light: #ffffffb3;
+  --md-typeset-a-color: #0c7646;
+  --prefeitura-vermelho: #c43235;
+  --prefeitura-cartao: #f4f4f4;
+}
+[data-md-color-scheme="slate"][data-md-color-primary="custom"] {
+  --md-hue: 155deg;
+  --md-accent-fg-color: #f08a8c;
+  --md-accent-fg-color--transparent: #f08a8c1a;
+  --md-typeset-a-color: #4fcf93;
+  --prefeitura-vermelho: #ee7c7e;
+  --prefeitura-cartao: hsla(155, 15%, 18%, 1);
+}
+
+/* Faixa verde do menu, como no site da Prefeitura; no celular, onde as abas somem, fica só uma linha verde */
+.md-tabs {
+  background: linear-gradient(268deg, #108650 60%, #0b6b40 100%);
+  color: #fff;
+}
+.md-tabs__link {
+  color: #fff;
+  opacity: 1;
+}
+.md-tabs__item--active {
+  border-bottom: .15rem solid #fff;
+  font-weight: 700;
+}
+@media screen and (max-width: 76.234375em) {
+  .md-header {
+    border-bottom: .15rem solid #108650;
+  }
+}
+/* página aberta no menu lateral: verde (o vermelho do realce pareceria erro) */
+.md-nav--primary .md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  background: #04a25a1f;
+}
+.md-footer {
+  border-top: .15rem solid #c43235;
+}
+
 /* Texto das leis justificado, como no Word; a hifenização evita buracos entre as palavras */
 .md-typeset p,
 .md-typeset li {
@@ -37,9 +89,9 @@
   box-sizing: border-box;
   padding: 0.8rem 1rem;
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-left: 4px solid var(--md-primary-fg-color--light);
-  border-radius: 0.4rem;
-  background: var(--md-default-bg-color);
+  border-bottom: 3px solid var(--md-primary-fg-color--light);
+  border-radius: 0.3rem;
+  background: var(--prefeitura-cartao);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
   color: var(--md-default-fg-color);
   font-weight: 600;
@@ -48,18 +100,21 @@
   hyphens: none;
   transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
 }
+.md-typeset .cartoes li:nth-child(odd) a {
+  border-bottom-color: #c43235;
+}
 .md-typeset .cartoes li a:hover,
 .md-typeset .cartoes li a:focus-visible {
   border-color: var(--md-primary-fg-color);
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
   transform: translateY(-1px);
-  color: var(--md-primary-fg-color);
+  color: var(--md-typeset-a-color);
 }
 .md-typeset .cartoes li a .twemoji {
   flex: none;
   height: 1.6rem;
   width: 1.6rem;
-  color: var(--md-primary-fg-color);
+  color: var(--prefeitura-vermelho);
 }
 .md-typeset .cartoes li a .twemoji svg {
   width: 100%;

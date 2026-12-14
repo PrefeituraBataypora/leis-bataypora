@@ -4595,14 +4595,16 @@ features = [
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-primary = "indigo"
+primary = "custom" # cores da Prefeitura, em docs/stylesheets/extra.css
+accent = "custom"
 toggle.icon = "material/weather-night"
 toggle.name = "Modo escuro"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
-primary = "indigo"
+primary = "custom" # cores da Prefeitura, em docs/stylesheets/extra.css
+accent = "custom"
 toggle.icon = "material/weather-sunny"
 toggle.name = "Modo claro"
 
