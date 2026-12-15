@@ -11,6 +11,10 @@ da página no Diário). Edições já guardadas não são baixadas de novo; o sc
 Educação com o servidor: um download por vez, PAUSA_PDF segundos entre os PDFs, PAUSA_LISTA entre as listas do dia,
 no máximo MAX_PDFS PDFs por execução, e para de vez se o servidor responder 429 ou 5xx.
 
+Até 2019 o Diário tinha outro formato (duas colunas, vários municípios por página): colunas.py lê as colunas em ordem e
+guarda só o trecho de Batayporã. A lista do site dá essas edições só pela data; o número vem do cabeçalho do PDF, e o
+arquivo fica com o mesmo nome dos outros anos (2267-15-01-2019.json).
+
 Uso: python3 scripts/diario/baixar.py 2021-01-01 2021-01-31
 """
 import http.client
@@ -24,6 +28,9 @@ import urllib.error
 import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import colunas  # noqa: E402
 
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/diario"
 LISTA = "https://www.diariooficialms.com.br?data={}"
@@ -88,13 +95,16 @@ def pedir(url, xhr=False):
         return r.stdout
 
 
+SO_DATA = re.compile(r"\d\d/\d\d/\d{4}")  # título das edições de 2019: "15/01/2019"
+
+
 def edicoes_do_dia(d):
     html = pedir(LISTA.format(d.strftime("%d/%m/%Y")), xhr=True).decode("utf-8", "replace")
     out = []
     for m in re.finditer(r'href="(https://[^"]+\.pdf)".*?<i class="fas fa-file-pdf"></i>\s*([^<]+?)\s*<span', html, re.S):
         titulo = re.sub(r"\s+", " ", m.group(2)).strip()  # "2764 - 13-01-21" ou "4229 - 30-11-2026 - SUPLEMENTO"
         n = re.match(r"(\d+)", titulo)
-        out.append({"url": m.group(1), "titulo": titulo, "edicao": int(n.group(1)) if n else None})
+        out.append({"url": m.group(1), "titulo": titulo, "edicao": int(n.group(1)) if n and not SO_DATA.match(titulo) else None})
     return out
 
 
@@ -111,10 +121,15 @@ def numero_pagina(texto):
 def paginas_bataypora(pdf):
     info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout
     total = int(re.search(r"Pages:\s+(\d+)", info).group(1))
+    bruto = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, text=True).stdout.split("\f")
+    n = next((x for x in map(colunas.numero, bruto[:3]) if x), None)
+    if n:  # formato antigo, em duas colunas
+        return total, [{"pagina_pdf": i, "pagina_diario": numero_pagina(bruto[i - 1]) or i, "texto": omitir(t)}
+                       for i, t in colunas.trecho(pdf, total, bruto)], n
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout.split("\f")
     escolhidas = escolher(list(enumerate(txt[:total], 1)))
     return total, [{"pagina_pdf": i, "pagina_diario": numero_pagina(txt[i - 1]), "texto": omitir(txt[i - 1])}
-                   for i in escolhidas]
+                   for i in escolhidas], None
 
 
 def sumario(t):
@@ -141,6 +156,35 @@ def escolher(pags):
     return escolhidas
 
 
+def guardar(e, d, pdf, pasta):
+    """Grava o JSON da edição a partir do PDF baixado e devolve a linha do resumo."""
+    tamanho = pdf.stat().st_size
+    total, pags, n = paginas_bataypora(pdf)
+    nome = nome_arquivo(e)
+    if n:
+        e = {**e, "edicao": n, "formato": "colunas"}
+        nome = f"{n}-{nome}"
+        outra = next((f.stem for f in sorted(pasta.glob(f"{n}-*.json"))
+                      if json.loads(f.read_text())["data"] < d.isoformat()), None)
+        if outra:  # o site repete a mesma edição numa data posterior: fica registrada, sem as páginas
+            e, pags = {**e, "repetida": outra}, []
+    (pasta / f"{nome}.json").write_text(json.dumps({**e, "data": d.isoformat(), "tamanho": tamanho, "paginas_total": total,
+                                                    "paginas": pags}, ensure_ascii=False, indent=1))
+    return f"{d} {e['titulo']}: {tamanho / 1e6:.1f} MB, {total} págs., {len(pags)} de Batayporã"
+
+
+def nome_arquivo(e):
+    return re.sub(r"\W+", "-", e["titulo"]).strip("-")
+
+
+def guardada(e, pasta):
+    """A edição já está em edicoes/? Duas edições de 2019 no mesmo dia podem ter o mesmo título: decide o endereço do PDF."""
+    nome = nome_arquivo(e)
+    if not SO_DATA.match(e["titulo"]):
+        return (pasta / f"{nome}.json").exists()
+    return any(json.loads(f.read_text())["url"] == e["url"] for f in pasta.glob(f"*{nome}.json"))
+
+
 def main():
     ini, fim = (date.fromisoformat(a) for a in sys.argv[1:3])
     baixados = 0
@@ -152,9 +196,7 @@ def main():
             lista = edicoes_do_dia(d)
             time.sleep(PAUSA_LISTA)
             for e in lista:
-                nome = re.sub(r"\W+", "-", e["titulo"]).strip("-")
-                destino = pasta / f"{nome}.json"
-                if destino.exists():
+                if guardada(e, pasta):
                     continue
                 if baixados >= MAX_PDFS:
                     raise Parar(f"limite de {MAX_PDFS} PDFs por execução")
@@ -163,12 +205,9 @@ def main():
                 with tempfile.TemporaryDirectory() as tmp:
                     pdf = Path(tmp) / "e.pdf"
                     pdf.write_bytes(pedir(e["url"]))
-                    tamanho = pdf.stat().st_size
-                    total, pags = paginas_bataypora(pdf)
+                    linha = guardar(e, d, pdf, pasta)
                 baixados += 1
-                destino.write_text(json.dumps({**e, "data": d.isoformat(), "tamanho": tamanho, "paginas_total": total,
-                                               "paginas": pags}, ensure_ascii=False, indent=1))
-                print(f"{d} {e['titulo']}: {tamanho / 1e6:.1f} MB, {total} págs., {len(pags)} de Batayporã", flush=True)
+                print(linha, flush=True)
             d += timedelta(days=1)
     except Parar as p:
         print("PARADO:", p, "— continue depois a partir de", d)

@@ -1,0 +1,53 @@
+---
+title: "Portaria nº 58/2019"
+data: 2019-04-03
+ementa: "Designa servidora como Coordenadora Técnica Responsável pelo Pronto Atendimento Médico do ESF Sebastião Martins de Oliveira."
+orgao: "Prefeitura Municipal"
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2327
+    data: 2019-04-10
+    paginas: "págs. 12 a 13"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/10123/publicado_64709_2019-04-09_bfdfeb71e6594b251a64d018b520eb9e.pdf#page=12"
+hide:
+  - toc
+---
+
+# Portaria nº 58/2019
+
+> Designa servidora como Coordenadora Técnica Responsável pelo Pronto Atendimento Médico do ESF Sebastião Martins de Oliveira.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2327, de 10/04/2019, págs. 12 a 13](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/10123/publicado_64709_2019-04-09_bfdfeb71e6594b251a64d018b520eb9e.pdf#page=12){ target="_blank" rel="noopener" }.
+
+!!! warning "Aviso"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+<!-- início do texto -->
+
+**PORTARIA Nº 058/2019 DE 03 DE ABRIL DE 2019.**
+{ .centro }
+
+**O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais, expede a presente portaria.
+
+**RESOLVE:**
+
+**Art. 1º.** Designar a servidora KEITY MARIELLE ALBERTO RODRIGUES, portadora do CPF nº [omitido], lotada no cargo de Assessor Especial III, na Secretaria Municipal de Saúde, para responder como Coordenadora Técnica Responsável junto ao Pronto Atendimento Médico do ESF Sebastião Martins de Oliveira.
+
+**Art. 2º.** Fica a cargo da Diretoria do Departamento de Recursos Humanos regularizar toda a documentação necessária para os registros legais.
+
+**Art. 3º.** Esta portaria entrará em vigor nesta data, revogando-se as disposições em contrario.
+
+Prefeitura Municipal de Batayporã-MS, aos três dias do mês de abril de 2019.
+
+JORGE LUIZ TAKAHASHI  
+Prefeito Municipal
+{ .centro }
+
+Publicado e afixado na forma da Lei.
+
+DILMO MATHIAS TEIXEIRA  
+Secretário Municipal de Administração, Finanças e Planejamento
+{ .centro }

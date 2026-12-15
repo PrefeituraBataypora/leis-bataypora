@@ -33,7 +33,7 @@ def _edicoes():
         d = json.loads(f.read_text())
         info = (d["url"], {p["pagina_diario"]: p["pagina_pdf"] for p in d["paginas"] if p["pagina_diario"]})
         ed[f.stem] = info
-        if d.get("edicao") and "SUPLEMENTO" not in d["titulo"].upper():
+        if str(d.get("edicao") or "").isdigit() and "SUPLEMENTO" not in d["titulo"].upper():  # 2278a: extraordinária
             ed[int(d["edicao"])] = info
     return ed
 

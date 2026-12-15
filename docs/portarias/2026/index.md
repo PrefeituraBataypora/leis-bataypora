@@ -195,6 +195,7 @@ Transcritas das publicações no Diário Oficial dos Municípios (Assomasul). A 
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Portaria nº 10/2026](portaria-camara-10-2026.md) | 14/12/2026 | Concede férias regulamentares à servidora técnica em contabilidade, com dez dias de gozo e dez dias convertidos em pecúnia. | [nº 4240, 15/12/2026, p. 42](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158370/4240---15-12-2026.pdf#page=42){ target="_blank" rel="noopener" } |
 | [Portaria nº 9/2026](portaria-camara-9-2026.md) | 15/07/2026 | Determina o horário de expediente da Câmara Municipal durante o recesso legislativo de 16 a 31 de julho de 2026. | [nº 4136, 16/07/2026, p. 151](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/149659/4136---16-07-2026.pdf#page=151){ target="_blank" rel="noopener" } |
 | [Portaria nº 8/2026](portaria-camara-8-2026.md) | 24/06/2026 | Exoneração a pedido de servidora do cargo em comissão de Assessor Especial IV da Câmara Municipal. | [nº 4121, 25/06/2026, p. 41](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148490/4121---25-06-2026.pdf#page=41){ target="_blank" rel="noopener" } |
 | [Portaria nº 7/2026](portaria-camara-7-2026.md) | 23/06/2026 | Concede 15 dias de férias regulamentares à servidora Aparecida Isabel Maran Gomes, Assistente Legislativo. | [nº 4120, 24/06/2026, p. 84](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/148428/4120---24-06-2026.pdf#page=84){ target="_blank" rel="noopener" } |

@@ -40,14 +40,33 @@ def compactar(linhas):
     return out
 
 
+VALORES = re.compile(r"(?:(?<!\S)-?\d{1,3}(?:\.\d{3})*,\d{1,2}\b.*){3}|^\s*\d(?:\.\d+){4,}\s")  # linha de balanço ou de anexo de orçamento
+
+
+def compactar_valores(linhas):
+    """Nas edições de 2019 os balanços e anexos de orçamento vêm em texto (dezenas de páginas): de cada sequência de mais
+    de 8 linhas de valores ficam as 3 primeiras. O texto completo continua em edicoes/."""
+    out, bloco = [], []
+    for l in linhas + [""]:
+        if VALORES.search(l):
+            bloco.append(l)
+            continue
+        out += bloco if len(bloco) <= 8 else bloco[:3] + [f"[... mais {len(bloco) - 3} linhas da mesma tabela ...]"]
+        bloco = []
+        if l:
+            out.append(l)
+    return out
+
+
 def main():
     (PASTA / "texto").mkdir(exist_ok=True)
     (PASTA / "atos").mkdir(exist_ok=True)
     sobras, faltam = [], []
     for f in sorted((PASTA / "edicoes").glob("*.json")):
         d = json.loads(f.read_text())
-        ficam = set(baixar.escolher([(p["pagina_pdf"], p["texto"]) for p in d["paginas"]]))
-        d["paginas"] = [p for p in d["paginas"] if p["pagina_pdf"] in ficam]  # tira o sumário da capa e o que veio atrás
+        if d.get("formato") != "colunas":  # no formato antigo o trecho já vem recortado
+            ficam = set(baixar.escolher([(p["pagina_pdf"], p["texto"]) for p in d["paginas"]]))
+            d["paginas"] = [p for p in d["paginas"] if p["pagina_pdf"] in ficam]  # tira o sumário da capa e o que veio atrás
         for p in d["paginas"]:
             p["texto"] = baixar.omitir(p["texto"])
             sobras += [f"{f.stem} pág. {p['pagina_diario']}: …{p['texto'][max(0, m.start() - 40):m.end() + 5]}…"
@@ -58,7 +77,8 @@ def main():
         out = [f"EDIÇÃO: {d['titulo']}", f"DATA: {d['data']}", ""]
         for p in d["paginas"]:
             out.append(f"===== página {p['pagina_diario']} do Diário (página {p['pagina_pdf']} do PDF) =====")
-            out += compactar([l.rstrip() for l in p["texto"].splitlines() if l.strip()])
+            linhas = [l.rstrip() for l in p["texto"].splitlines() if l.strip()]
+            out += compactar(compactar_valores(linhas) if d.get("formato") == "colunas" else linhas)
         (PASTA / "texto" / f"{f.stem}.txt").write_text("\n".join(out) + "\n")
         faltam.append(f"{f.stem} ({len(d['paginas'])} págs.)")
     print("números que sobraram:", len(sobras))

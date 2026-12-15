@@ -23,14 +23,16 @@ DIARIO = baixar.FONTES / ANO
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/decretos" / ANO
 TRAB = FONTES / "trabalho"
 MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
-TITULO = re.compile(r"^\s*(?:REPUBLI\S* POR INCORREÇÃO,?\s*)?DECRETO\s+(?:MUNICIPAL\s+)?N[º°o.]+\s*(\d{1,3})(?:/" + ANO + r")?\s*,?\s*DE\s+"
-                    r"(\d+)[º°]?\s+DE\s+(\w+)\s+DE\s+(\d{4})\.?\s*$", re.I)
+TITULO = re.compile(r"^\s*(?:REPUBLI\S* POR INCORREÇÃO,?\s*)?DECRETO\s+(?:MUNICIPAL\s+)?N[º°o.]+\s*(\d{1,3})(?:/" + ANO.replace("1", "[1I]") + r")?\s*,?\s*DE\s+"
+                    r"(\d+)[º°]?\s+DE\s+(\w+)\s+DE\s+([\dI]{4})\.?\s*$", re.I)
 LIXO = re.compile(r"^(ANO X|Diário Oficial Nº \d{4}\s|ASSOCIAÇÃO DOS MUNICÍPIOS DE MATO GROSSO DO SUL$|EDIÇÃO:|DATA: \d|\d+(/\d+)?$)|Órgão de divulgação oficial|diariooficialms\.com\.br")
 NOVO = re.compile(r"^([“\"]?Art[.,]?\s*\d|[“\"]?Parágrafo [úu]nico|[“\"]?§|[IVXL]+\s*[-–—.)]\s|[IVXL]+\s*[-–—]|[a-z]\s?\)|\d+\s?\)|\d+(\.\d+)*[.\-–]\s|"
                   r"DECRETA|CONSIDERANDO|O PREFEITO|Batayporã\s?-\s?MS\.?,|Publicado e afixado|ANEXO|[•·]\s|Órgão/Entidade|\( ?\)|"
                   r"[A-ZÀ-Ú][\wà-ú/ -]{0,40}:(\s|$)|Representantes? |CAPÍTULO|SEÇÃO)")
-FECHO = re.compile(r"^Batayporã\s?[-–/]\s?MS\s?\.?,?\s.*\d{2}\.?$")
-LARGA = 88  # caracteres: daí para cima a linha foi quebrada pela largura da coluna
+FECHO = re.compile(r"^(Prefeitura Municipal de )?Batayporã\s?[-–/]\s?MS\s?\.?,?\s.*\d{2}\.?$")
+LARGA = 88 if ANO > "2019" else 56  # caracteres: daí para cima a linha foi quebrada pela largura da coluna (até 2019
+# o Diário tinha duas colunas por página, e a linha é mais curta)
+FIM = re.compile(r"Matéria enviada|^Publicado por:$")  # até 2019 a matéria termina em "Publicado por: (nome)"
 COMPOSTAS = re.compile(r"\b(ex|vice|pré|pós|não|recém)-$", re.I)
 
 
@@ -52,10 +54,11 @@ def recortes():
                 continue
             if not cur or cur["fim"] or not s or LIXO.search(s):
                 continue
-            if "Matéria enviada" in s:
+            if FIM.search(s):
                 cur["fim"] = pg
             else:
-                cur["l"].append(s.replace("O P REFEITO MUNICIPAL", "O PREFEITO MUNICIPAL"))
+                cur["l"].append(s.replace("O P REFEITO MUNICIPAL", "O PREFEITO MUNICIPAL").replace("―", "“").replace("‖", "”")
+                                  .replace("20I9", "2019"))  # Decreto 18/2019: "I" no lugar do "1"
     # o texto guardado traz às vezes páginas de outro município: fica só o que cita Batayporã no começo
     return [c for c in out if re.search("BATAYPOR", " ".join(c["l"][:40]), re.I)]
 
@@ -183,6 +186,9 @@ def citacao(out):
 def markdown(c):
     L = c["l"]
     k = next((i for i, s in enumerate(L) if FECHO.match(re.sub(r"\s+", " ", s))), None)
+    if k is None:  # local e data quebrados em duas linhas pela largura da coluna (2019)
+        k = next((i + 1 for i in range(len(L) - 1) if re.match(r"(Prefeitura Municipal de )?Batayporã", L[i])
+                  and FECHO.match(re.sub(r"\s+", " ", L[i] + " " + L[i + 1]))), None)
     if k is None:
         print(f"AVISO: Decreto {c['n']} sem local e data")
         k = len(L) - 1

@@ -1,0 +1,90 @@
+---
+title: "Decreto nº 24/2019"
+data: 2019-04-15
+ementa: "Institui a Comissão Permanente de Processo Administrativo Disciplinar e Sindicância no âmbito do Poder Executivo Municipal, designa membros para sua composição, e dá outras providências."
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 2337
+    data: 2019-04-25
+    paginas: "págs. 34 a 35"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/10133/publicado_64719_2019-04-24_1476f8d18b578cdab0d1dc6718d53364.pdf#page=34"
+hide:
+  - toc
+---
+
+# Decreto nº 24/2019
+
+> Institui a Comissão Permanente de Processo Administrativo Disciplinar e Sindicância no âmbito do Poder Executivo Municipal, designa membros para sua composição, e dá outras providências.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 2337, de 25/04/2019, págs. 34 a 35](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/10133/publicado_64719_2019-04-24_1476f8d18b578cdab0d1dc6718d53364.pdf#page=34){ target="_blank" rel="noopener" }.
+
+!!! warning "Aviso"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+<!-- início do texto -->
+
+**Decreto nº 24, de 15 de abril de 2019.**
+{ .centro }
+
+“Institui a Comissão Permanente de Processo Administrativo Disciplinar e Sindicância no âmbito do Poder Executivo Municipal, designa membros para sua composição, e dá outras providências”.
+
+**O PREFEITO MUNICIPAL DE BATAYPORÃ, ESTADO DE MATO GROSSO DO SUL**, no uso e gozo de suas atribuições legais, e
+
+**DECRETA:**
+
+**Art. 1º** - Fica instituída a Comissão Permanente de Sindicância e Processo Administrativo Disciplinar no âmbito do Poder Executivo Municipal, que terá poderes para processamento e julgamento dos processos administrativos municipais e conduzir sindicâncias, referente à apuração de responsabilidade por infração praticada por servidores públicos no exercício de suas atribuições, nos termos da [Lei Complementar nº 03/2001](../../estatuto-servidores/lc-003-2001.md), de 30 de novembro de 2001 - Estatuto dos Servidores Públicos Municipais de Batayporã-MS, e [Lei Complementar nº 018/2011](../../plano-cargos-magisterio/lc-018-2011.md), de 05 de maio de 2011 - Estatuto dos Profissionais da Educação Básica do Município de Batayporã–MS.
+{ #art-1 }
+
+**Art. 2º** - A Comissão será constituída pelos seguintes membros, titulares e suplentes, dentre os servidores efetivos e estáveis, do quadro de pessoal da Administração Municipal:
+{ #art-2 }
+
+Membros Titulares:
+
+Lucimara Polatti Almeida, Assistente de Administração II, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 005/2002, Presidente da Comissão;
+
+Léia Ferreira de Abreu Aguiar, Assistente de Administração, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 057/2014, Secretária da Comissão;
+
+Wilson Eduardo da Silva, Assistente de Administração II, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 072/2007, Membro;
+
+Membros Suplentes:
+
+Eliana Rodrigues dos Santos Frutuoso, Agente Fiscal de Tributação, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 052/2008;
+
+Sueli Nantes de Lima, Assistente de Administração II, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 003/2002;
+
+Karine Leal Rodrigues dos Santos, Assistente de Administração, CPF nº [omitido], RG nº [omitido]/SSP/MS, Matricula de nº 013/2011;
+
+**Parágrafo Único**- A Presidente, Secretária e membro titular da Comissão em seus impedimentos e ausências serão substituídos por integrantes da Comissão, observada a ordem sequencial estabelecida no caput deste artigo.
+
+**Art. 3º**- Quando necessário, os integrantes da Comissão Permanente de Sindicância e Processo Administrativo Disciplinar poderão dedicar tempo integral aos trabalhos, ficando, então, dispensados do ponto.
+{ #art-3 }
+
+**Art. 4º**- Não haverá retribuição pecuniária pelos trabalhos desenvolvidos na Comissão Permanente de Sindicância e Processo Administrativo Disciplinar.
+{ #art-4 }
+
+**Art. 5º** - Por determinação do Poder Executivo Municipal, poderão ser avocados Processos Administrativos Disciplinar e/ou Sindicâncias que estejam em curso na data da publicação deste Decreto, observadas as disposições da [Lei Complementar nº 03/2001](../../estatuto-servidores/lc-003-2001.md), de 30 de novembro de 2001.
+{ #art-5 }
+
+**Art. 6º** - Havendo necessidade, a Comissão Permanente de Sindicância e Processo Administrativo Disciplinar poderá solicitar suporte técnico e jurídico à Procuradoria do Município.
+{ #art-6 }
+
+**Art. 7º** - Revogam-se as disposições em contrário.
+{ #art-7 }
+
+**Art. 8º** - Este Decreto entra em vigor na data de sua publicação e/ou afixação, com vigência a partir de 15 de abril de 2019 a 31 de dezembro de 2020.
+{ #art-8 }
+
+Batayporã-MS., 15 de abril de 2019.
+
+JORGE LUIZ TAKAHASHI  
+Prefeito Municipal
+{ .centro }
+
+Publicado e afixado na forma da Lei.
+
+DILMO MATHIAS TEIXEIRA  
+Secretário Municipal de Administração Finanças e Planejamento
+{ .centro }

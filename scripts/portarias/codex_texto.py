@@ -6,6 +6,8 @@ letras e números, na mesma ordem; nas portarias com tabela, as mesmas palavras,
 muda a ordem. O que não confere volta ao Codex uma vez e, se ainda não conferir, fica em <slug>.conferir.md.
 
 Uso: python3 scripts/portarias/codex_texto.py 2020 01 02 ...   (só as que ainda não têm <slug>.md)
+     MOTOR=gemini python3 scripts/portarias/codex_texto.py 2019 01 ...   (com o Gemini, quando a cota do Codex acabou;
+     a conferência com o Diário é a mesma)
 """
 import collections
 import json
@@ -24,6 +26,8 @@ from extrair import do_ano_seguinte, portarias, recorte  # noqa: E402
 
 CODEX = os.environ.get("CODEX", "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
 MODELO = os.environ.get("MODELO", "gpt-6.3-astra")
+MOTOR = os.environ.get("MOTOR", "codex")
+AGY = os.environ.get("AGY", str(Path.home() / ".local/bin/agy"))
 FONTES = Path.home() / "Documents/leis-bataypora-fontes/portarias"
 LOTE = 11000  # caracteres por pedido
 ESQUEMA = {"type": "object", "additionalProperties": False, "required": ["portarias"], "properties": {"portarias": {
@@ -83,8 +87,23 @@ def confere(linhas, md):
     return f"faltam {dict(a - b)}; sobram {dict(b - a)}" if a != b else "palavras fora de ordem"
 
 
-def codex(lote, aviso=""):
-    texto = PEDIDO + aviso + "".join(f"\n<<<PORTARIA id={i}>>>\n" + "\n".join(l) + "\n" for i, l in lote)
+def gemini(texto):
+    with tempfile.TemporaryDirectory() as t:
+        (Path(t) / "e.json").write_text(json.dumps(ESQUEMA))
+        r = subprocess.run([AGY, "-p", texto, "--model", "gemini-4-hydrogen-high", "--output-format", "json", "--json-schema",
+                            f"{t}/e.json", "--mode", "plan"], cwd=t, capture_output=True, text=True, timeout=1500)
+        try:
+            d = json.loads(r.stdout)
+            return {x["id"]: x["markdown"].strip() + "\n" for x in d["structured_output"]["portarias"]}
+        except (ValueError, KeyError, TypeError):
+            print("ERRO do Gemini:", (r.stdout + r.stderr)[-400:], flush=True)
+            return {}
+
+
+def codex(lote, aviso="", pedido=None):
+    texto = (pedido or PEDIDO) + aviso + "".join(f"\n<<<PORTARIA id={i}>>>\n" + "\n".join(l) + "\n" for i, l in lote)
+    if MOTOR == "gemini":
+        return gemini(texto)
     with tempfile.TemporaryDirectory() as t:
         (Path(t) / "vazia").mkdir()
         (Path(t) / "e.json").write_text(json.dumps(ESQUEMA))
@@ -99,9 +118,9 @@ def codex(lote, aviso=""):
             return {}
 
 
-def fazer(lote, destino):
+def fazer(lote, destino, pedido=None):
     sobra = []
-    res = codex(lote)
+    res = codex(lote, pedido=pedido)
     for i, l in lote:
         d = confere(l, res[i]) if i in res else "sem resposta"
         if d:
@@ -111,7 +130,7 @@ def fazer(lote, destino):
             print("ok", i, flush=True)
     if res and sobra:
         av = "\nNuma primeira tentativa o texto não bateu com o original: " + "; ".join(f"{i}: {d[:300]}" for i, _, d in sobra) + "\n"
-        res2 = codex([(i, l) for i, l, _ in sobra], av)
+        res2 = codex([(i, l) for i, l, _ in sobra], av, pedido)
         for i, l, d0 in sobra:
             d = confere(l, res2[i]) if i in res2 else "sem resposta"
             nome = f"{i}.conferir.md" if d else f"{i}.md"

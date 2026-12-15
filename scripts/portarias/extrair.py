@@ -13,6 +13,11 @@ LIXO = re.compile(r"^(=====|ANO [XVI]+ N[º°]|Diário Oficial Nº|ASSOCIAÇÃO 
                   r"BATAYPOR[ÃA]$|_{5,})")
 
 
+def fim_materia(l):
+    """"Matéria enviada por ..."; até 2019, "Publicado por:" (com o nome na linha seguinte)."""
+    return l.startswith("Matéria enviada por") or l == "Publicado por:"
+
+
 def paginas(texto):
     """{página do Diário: [linhas]} a partir dos marcadores "===== página N do Diário"."""
     pg, out = None, {}
@@ -28,11 +33,14 @@ def paginas(texto):
 
 def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
     """Linhas da portaria nº numero entre as páginas ini e fim+1, do título até "Matéria enviada por"."""
-    a = re.match(r"\d+-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)  # "2924-02-09-21": ano com 2 dígitos em 2021
+    a = re.match(r"\d+[a-z]?-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)  # "2924-02-09-21": ano com 2 dígitos em 2021
     pgs = paginas((FONTES / (a if len(a) == 4 else "20" + a) / "texto" / f"{arquivo}.txt").read_text())
     # sem marca solta na margem do PDF ("v" na Portaria 191/2025)
     linhas = [l.strip() for p in range(ini, fim + 2) for l in pgs.get(p, []) if not re.fullmatch(r"\s{40,}[a-z]\s*", l)]
     linhas = [l for l in linhas if l and not LIXO.match(l)]
+    for k in range(len(linhas) - 2, -1, -1):  # título partido: "REPUBLICAÇÃO POR INCORREÇÃO PORTARIA Nº." / "54/2019 DE ..." (2019)
+        if re.search(r"PORTARIA\s+N[º°o]?\.?$", linhas[k], re.I) and re.match(r"\d+", linhas[k + 1]):
+            linhas[k:k + 2] = [linhas[k] + " " + linhas[k + 1]]
     tit = re.compile(rf"PORTARIA\s+(N\.?[º°o]?\.?\s*\.?)?0*{numero}\b", re.I)  # "Portaria N.º 015/2024" (Câmara)
     for i, l in enumerate(linhas):
         antes = l[:tit.search(l).start()] if tit.search(l) else ""
@@ -43,7 +51,7 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
                                   and not re.search(r"republica", antes, re.I)):
             # fim: "Matéria enviada por" ou, com várias portarias da Câmara na mesma matéria (2024), o cabeçalho
             # "CÂMARA MUNICIPAL DE BATAYPORÃ" seguido do título da portaria seguinte
-            j = next((k for k in range(i + 1, len(linhas)) if linhas[k].startswith("Matéria enviada por") or (
+            j = next((k for k in range(i + 1, len(linhas)) if fim_materia(linhas[k]) or (
                 linhas[k].upper() == "CÂMARA MUNICIPAL DE BATAYPORÃ" and k + 1 < len(linhas)
                 and re.match(r"PORTARIA\s+N", linhas[k + 1], re.I))), None)
             if j is None:
@@ -60,14 +68,14 @@ def recorte(arquivo, numero, ini, fim, orgao="Prefeitura"):
 def sem_titulo(arquivo, ini, fim, titulo):
     """Republicação que saiu só com "REPUBLICADO POR INCORREÇÃO", sem o título da portaria (Câmara, edição 3079): o
     texto dali até "Matéria enviada por", com o título da primeira publicação."""
-    a = re.match(r"\d+-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)
+    a = re.match(r"\d+[a-z]?-\d\d-\d\d-(\d{4}|\d\d)\b", arquivo).group(1)
     pgs = paginas((FONTES / (a if len(a) == 4 else "20" + a) / "texto" / f"{arquivo}.txt").read_text())
     linhas = [l.strip() for p in range(ini, fim + 1) for l in pgs.get(p, [])]
     linhas = [l for l in linhas if l and not LIXO.match(l)]
     i = next((k for k, l in enumerate(linhas) if re.fullmatch(r"REPUBLICAD[AO] POR INCORREÇÃO\.?", l)), None)
     if i is None:
         return None
-    j = next((k for k in range(i, len(linhas)) if linhas[k].startswith("Matéria enviada por")), len(linhas))
+    j = next((k for k in range(i, len(linhas)) if fim_materia(linhas[k])), len(linhas))
     return [titulo] + linhas[i + 1:j]
 
 

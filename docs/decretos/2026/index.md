@@ -8,6 +8,7 @@ hide:
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Decreto nº 104/2026](decreto-104-2026.md) | 14/12/2026 | Aprova a Planta Genérica de Valores dos imóveis de Batayporã/MS para fins de lançamento do IPTU referente ao Exercício de 2027, e dá outras providências. | [nº 4240, 15/12/2026, p. 35 a 37](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158370/4240---15-12-2026.pdf#page=35){ target="_blank" rel="noopener" } |
 | [Decreto nº 103/2026](decreto-103-2026.md) | 03/12/2026 | Nomeia membros do Conselho Municipal de Alimentação Escolar- COMAE, e dá outras providências. | [nº 4233, 04/12/2026, p. 52](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157752/4233---04-12-2026.pdf#page=52){ target="_blank" rel="noopener" } |
 | [Decreto nº 102/2026](decreto-102-2026.md) | 02/12/2026 | Nomear candidatos aprovados em Concurso Público do Município de Batayporã - MS, e dá outras providências. | [nº 4232, 03/12/2026, p. 50](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157657/4232---03-12-2026.pdf#page=50){ target="_blank" rel="noopener" } |
 | [Decreto nº 101/2026](decreto-101-2026.md) | 01/12/2026 | Homologa o Resultado Final do Campeonato Municipal de Futebol Amador de Batayporã – Edição 2026, e dá outras providências. | [nº 4231, 02/12/2026, p. 69 a 70](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157543/4231---02-12-2026.pdf#page=69){ target="_blank" rel="noopener" } |
