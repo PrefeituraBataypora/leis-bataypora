@@ -421,6 +421,9 @@ CONSELHOS = {
                                           "\n**REPRESENTANTES NÃO GOVERNAMENTAIS**\n\nTRABALHADORES"),
                                          ("SOCIAL Associação de Amigos", "SOCIAL  \nAssociação de Amigos"),
                                          ("de Lima Associação de Pais", "de Lima  \nAssociação de Pais")]},
+            ("035", "2026"): {"pubs": [("4243-18-12-2026", "Resolução CMAS Nº 35/2026", "publicação")],
+                              "ementa": "Nomeia a mesa diretora do Conselho Municipal de Assistência Social, com mandato de 08/12/2026 a 07/12/2028.",
+                              "trocas": [("do SUAS Vice Presidente", "do SUAS  \nVice Presidente")]},
         },
     },
     "cms": {

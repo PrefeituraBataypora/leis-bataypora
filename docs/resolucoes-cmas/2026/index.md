@@ -8,6 +8,7 @@ hide:
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Resolução CMAS nº 035/2026](resolucao-cmas-035-2026.md) | 17/12/2026 | Nomeia a mesa diretora do Conselho Municipal de Assistência Social, com mandato de 08/12/2026 a 07/12/2028. | [nº 4243, 18/12/2026, p. 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158822/4243---18-12-2026.pdf#page=81){ target="_blank" rel="noopener" } |
 | [Resolução CMAS nº 034/2026](resolucao-cmas-034-2026.md) | 07/12/2026 | Nomeia os membros do Conselho Municipal de Assistência Social para a Gestão 2026/2028, com mandato de 08/12/2026 a 07/12/2028. | [nº 4235, 08/12/2026, p. 60](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157892/4235---08-12-2026.pdf#page=60){ target="_blank" rel="noopener" } |
 | [Resolução CMAS nº 033/2026](resolucao-cmas-033-2026.md) | 27/11/2026 | Aprovar os Balancetes Mensais do Fundo Municipal de Assistência Social – FMAS, referente aos meses de maio a outubro de 2026. | [nº 4229, 30/11/2026, p. 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157380/4229---30-11-2026.pdf#page=51){ target="_blank" rel="noopener" } |
 | [Resolução CMAS nº 032/2026](resolucao-cmas-032-2026.md) | 27/11/2026 | Aprovar o Plano Municipal de Monitoramento e Avaliação da Rede Socioassistencial e o Instrumental que será utilizado para sua implementação. | [nº 4229, 30/11/2026, p. 50 a 51](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/157380/4229---30-11-2026.pdf#page=50){ target="_blank" rel="noopener" } |

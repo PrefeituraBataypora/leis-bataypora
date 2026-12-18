@@ -12,6 +12,7 @@ Transcritas das publicações no Diário Oficial dos Municípios (Assomasul). A 
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Portaria nº 202/2026](portaria-202-2026.md) | 17/12/2026 | Nomeia servidora para ocupar cargo de provimento em comissão que menciona. | [nº 4243, 18/12/2026, p. 80 a 81](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158822/4243---18-12-2026.pdf#page=80){ target="_blank" rel="noopener" } |
 | [Portaria nº 199/2026](portaria-199-2026.md) | 16/12/2026 | Concede licença-prêmio por assiduidade aos servidores municipais relacionados no Anexo Único. | [nº 4242, 17/12/2026, p. 79 a 80](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158704/4242---17-12-2026.pdf#page=79){ target="_blank" rel="noopener" } |
 | [Portaria nº 198/2026](portaria-198-2026.md) | 16/12/2026 | Concede férias regulamentares a quatro servidores públicos municipais. | [nº 4242, 17/12/2026, p. 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158704/4242---17-12-2026.pdf#page=79){ target="_blank" rel="noopener" } |
 | [Portaria nº 197/2026](portaria-197-2026.md) | 16/12/2026 | Prorroga por um ano e seis meses o afastamento de servidora municipal, sem ônus para o Município. | [nº 4242, 17/12/2026, p. 79](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158704/4242---17-12-2026.pdf#page=79){ target="_blank" rel="noopener" } |
