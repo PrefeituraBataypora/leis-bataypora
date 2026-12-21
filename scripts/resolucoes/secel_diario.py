@@ -279,9 +279,15 @@ RES = {
 CORPO = re.compile(r"^(A|O)\s+(SECRET|Secret|professora|Professora|PROFESSORA|Conselho|CONSELHO)")
 
 
+def ano_arq(arq):
+    """Ano da edição pelo nome do arquivo ("3517-30-01-2024" ou, até 2022, "3015-20-01-22"); pode ser outro que o
+    da resolução (a 018/2022 do CMDCA saiu de novo em 2023)."""
+    return "20" + re.search(r"(\d\d)$", arq).group(1)
+
+
 def recorte(arq, inicio):
     """Linhas do título até "Matéria enviada por", sem cabeçalho e rodapé do Diário; e a página de cada linha."""
-    ano = "20" + re.search(r"(\d\d)$", arq).group(1)  # "3517-30-01-2024" ou, até 2022, "3015-20-01-22"
+    ano = ano_arq(arq)
     linhas, pg, pags, dentro = [], None, [], False
     for l in (TEXTO / ano / "texto" / f"{arq}.txt").read_text().split("\n"):
         m = re.match(r"===== página (\d+) do Diário", l)
@@ -294,8 +300,13 @@ def recorte(arq, inicio):
             s = re.sub(r"^(Republica(da|ção)? por incorreção\s+(da\s+|a\s+)?|RETIFICAÇÃO DA\s+)", "", s, flags=re.I)
         if not dentro:
             continue
-        if s.startswith("Matéria enviada por"):
+        # "Matéria enviada por"; até 2019, "Publicado por:" e o código identificador
+        if s.startswith("Matéria enviada por") or s == "Publicado por:":
             break
+        # título partido antes do ano ("...DE 09 DE JANEIRO DE" / "2019", formato de 2019)
+        if len(linhas) == 1 and re.fullmatch(r"\d{4}\.?", s) and re.search(r"\bDE$", linhas[0]):
+            linhas[0] += " " + s
+            continue
         if s and not extrair.LIXO.match(s):
             linhas.append(re.sub(r"\s{2,}", "  ", l.strip()) if len(re.split(r"\s{3,}", s)) >= 3 else s)
             pags.append(pg)
@@ -340,6 +351,51 @@ def divisoes(md):
     return re.sub(r"\*\*Art\. (\d+)\.\*\* - ([A-Z]) –", r"**Art. \1-\2** –", md)
 
 
+MES_DIA = re.compile(r"(M[ÊE]S)\s+(DIA)\s+(HOR[ÁA]RIO)", re.I)
+LINHA_MES = re.compile(r"([A-Za-zÇç]+)\s+(\d{1,2}/\d{1,2}/\d{4})\s+(.+)")
+
+
+def calendario(linhas, pags):
+    """Calendário de reuniões ("MÊS DIA HORÁRIO" e uma linha por mês) em tabela; no texto fica a marca §TABELAk§."""
+    tabelas, i = [], 0
+    while i < len(linhas):
+        m = MES_DIA.fullmatch(linhas[i].strip())
+        j = i + 1
+        while m and j < len(linhas) and LINHA_MES.fullmatch(linhas[j].strip()):
+            j += 1
+        if m and j > i + 1:
+            ls = [LINHA_MES.fullmatch(l.strip()).groups() for l in linhas[i + 1:j]]
+            tabelas.append("\n".join([f"| {m.group(1)} | {m.group(2)} | {m.group(3)} |", "|---|---|---|"]
+                                     + [f"| {a} | {b} | {re.sub(r'\s+', ' ', c)} |" for a, b, c in ls]))
+            linhas = linhas[:i] + [f"§TABELA{len(tabelas) - 1}§"] + linhas[j:]
+            pags = pags[:i] + [pags[i]] + pags[j:]
+        i += 1
+    return linhas, pags, tabelas
+
+
+def hifens(s):
+    def f(m):
+        if m.group(1).lower() in ("vice", "representante"):
+            return f"{m.group(1)}-{m.group(2)}"
+        return m.group(1) + m.group(2) if m.group(2).islower() else m.group(0)
+    return re.sub(r"\b(\w+)- (\w)", f, s)
+
+
+def ementa_curta(e):
+    """Só a primeira frase do art. 1º, sem a lista ou a tabela que vem depois ("...sendo como segue: MÊS DIA...")."""
+    e = re.split(r"(?<=[a-zà-ú0-9)”])[.:]\s+(?=[A-ZÀ-Ú])", e)[0].rstrip(".:; ")
+    e = re.sub(r",?\s*(sendo como segue|a saber|da seguinte forma|(os )?quais seguem abaixo relacionados)$", "", e)
+    return e[0].upper() + e[1:] + "."
+
+
+NOME_REPR = re.compile(r"^[A-ZÀ-Ú][^–\-]{3,60}?\s*[–-]+\s*(?:[–-]\s*)?[Rr]epresentante\b")
+
+
+def listas_nomes(linhas):
+    """Membros um por linha ("Fulana – Representante Titular da..."): a marca §§ guarda a quebra de linha."""
+    return [("§§" + l if NOME_REPR.match(l.strip()) else l) for l in linhas]
+
+
 def sem_cabecalho(linhas, pags):
     """Sem o cabeçalho do conselho depois do título ("CMAS – BATAYPORÃ-MS", "CONSELHO MUNICIPAL...", as leis), até o
     título repetido."""
@@ -359,7 +415,7 @@ def pagina(n, ano, cfg):
     for arq, inicio, tipo in cfg["pubs"]:
         recs.append(recorte(arq, inicio))
         ini, fim = recs[-1][1][0], recs[-1][1][-1]
-        data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+        data_ed = indice.json.loads((TEXTO / ano_arq(arq) / "atos" / f"{arq}.json").read_text())["data"]
         pubs.append({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": tipo,
                      "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq})
     # o texto é o da última publicação, ou o de cfg["texto"] (quando a última é uma errata)
@@ -367,8 +423,16 @@ def pagina(n, ano, cfg):
     linhas, pags = sem_cabecalho(*recs[k_texto])
     tit = f"{SECAO['nome']} nº {n}/{ano}"
     em = cfg.get("ementa") or ementa(linhas)
+    if SECAO.get("listas"):
+        em = hifens(em if cfg.get("ementa") else ementa_curta(em))
     # título em maiúsculas: "RESOLUÇÃO SECEL Nº 008, DE 08 DE JULHO DE 2026"
     data = cfg.get("data") or montar.data_do_titulo(linhas[0], ano) or montar.data_do_titulo(linhas[0].lower().replace("1º", "1"), ano)
+    tabelas = []
+    if SECAO.get("listas"):  # CMDCA: calendário em tabela e membros um por linha (as outras seções usam "trocas")
+        ks = [i for i, l in enumerate(linhas) if not re.fullmatch(r"\d{1,3}/\d{2,4}", l.strip())]  # "25/193" (página)
+        linhas, pags = [linhas[i] for i in ks], [pags[i] for i in ks]
+        linhas, pags, tabelas = calendario(linhas, pags)
+        linhas = listas_nomes(linhas)
     assert data, (tit, linhas[0])
     # anexos ("ANEXO ÚNICO", "ANEXO I"...): depois das assinaturas; cada um é montado como um texto à parte
     ks = [i for i, l in enumerate(linhas) if i and re.match(cfg.get("anexos_re", r"ANEXO\b"), l.strip())]
@@ -409,6 +473,13 @@ def pagina(n, ano, cfg):
     if cfg.get("fim_manual"):
         # retificação longa, montada à mão na pasta de fontes
         md += "\n" + (Path.home() / "Documents/leis-bataypora-fontes" / cfg["fim_manual"]).read_text()
+    for k, tab in enumerate(tabelas):
+        md = re.sub(rf"\s*§TABELA{k}§\s*", "\n\n" + tab + "\n\n", md)
+    md = re.sub(r"\s*§§", "  \n", md)  # também no começo de parágrafo: a lista continua o parágrafo de antes
+    if SECAO.get("listas"):  # palavra partida no fim da linha das colunas de 2020 ("Servi- ços", "vice- presidente")
+        md = hifens(md)
+    # colunas estreitas de 2019: "Lei Municipal n." no fim da linha não acaba o parágrafo
+    md = re.sub(r"(\bn[º°]?\.)\n\n(\d)", r"\1 \2", md)
     for old, new in cfg.get("trocas", []):
         assert old in md, (tit, old)
         md = md.replace(old, new, 1)
@@ -427,13 +498,13 @@ def pagina(n, ano, cfg):
 def pagina_manual(s, ano, cfg):
     """Texto montado à mão na pasta de fontes (tabelas que a extração embaralha)."""
     arq = cfg["arq"]
-    data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+    data_ed = indice.json.loads((TEXTO / ano_arq(arq) / "atos" / f"{arq}.json").read_text())["data"]
     ini, fim = cfg["paginas"]
     pubs = [{"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": cfg.get("tipo", "publicação"),
              "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq}]
     if cfg.get("republicada"):  # a mesma resolução noutra edição: (arquivo, página inicial, página final, tipo)
         arq, ini, fim, tipo = cfg["republicada"]
-        data_ed = indice.json.loads((TEXTO / ano / "atos" / f"{arq}.json").read_text())["data"]
+        data_ed = indice.json.loads((TEXTO / ano_arq(arq) / "atos" / f"{arq}.json").read_text())["data"]
         pubs.append({"diario": indice.ASSOMASUL, "edicao": int(arq[:4]), "data": data_ed, "tipo": tipo,
                      "pagina_inicial": ini, "pagina_final": fim, "arquivo_edicao": arq})
     md = (Path.home() / "Documents/leis-bataypora-fontes" / cfg["manual"]).read_text()

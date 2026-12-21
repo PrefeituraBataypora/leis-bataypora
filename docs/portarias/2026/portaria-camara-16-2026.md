@@ -1,0 +1,51 @@
+---
+title: "Portaria nº 16/2026 da Câmara Municipal"
+data: 2026-12-18
+ementa: "Exonera Marinez de Paula Morel do cargo de Direção Executiva a partir de 30 de dezembro de 2026."
+orgao: "Câmara Municipal"
+extracao: "Diário Oficial dos Municípios (Assomasul)"
+revisao: pendente
+publicacao:
+  - diario: "Diário Oficial dos Municípios (Assomasul)"
+    edicao: 4244
+    data: 2026-12-21
+    paginas: "pág. 63"
+    tipo: "publicação"
+    link: "https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158912/4244---21-12-2026.pdf#page=63"
+hide:
+  - toc
+---
+
+# Portaria nº 16/2026 da Câmara Municipal
+
+> Exonera Marinez de Paula Morel do cargo de Direção Executiva a partir de 30 de dezembro de 2026.
+
+**Publicação:** Diário Oficial dos Municípios (Assomasul) [nº 4244, de 21/12/2026, pág. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158912/4244---21-12-2026.pdf#page=63){ target="_blank" rel="noopener" }.
+
+!!! warning "Aviso"
+    Este texto não substitui o publicado no Diário Oficial da Assomasul.
+
+<!-- início do texto -->
+
+**PORTARIA 016/2026, DE 18 DEZEMBRO 2026.**
+{ .centro }
+
+FABIO VINICIUS SANTANA DE MELLO, Presidente da Câmara Municipal de Batayporã, Estado de Mato Grosso do Sul, no uso de suas atribuições legais que lhe são conferidas no art. 30, item VII, alínea “g” e “j” do Regimento Interno desta edilidade, etc.;
+
+**RESOLVE:**
+
+**Art. 1º** - Exonerar, a servidora MARINEZ DE PAULA MOREL, lotada no Cargo de Provimento em Comissão de Direção Executiva, matricula nº 391187, do quadro Pessoal da Câmara Municipal de Batayporã - [Lei nº 1.350 de 1º de março de 2024](../../leis-ordinarias/2024/lei-1350-2024.md), a partir de 30 de dezembro de 2026.
+
+**Art. 2º** - Esta portaria entrará em vigor na data, afixação ou publicação, revogando-se as disposições em contrário.
+
+Gabinete da Presidência, aos dezoito dias do mês de dezembro de 2026.
+
+FABIO VINICIUS SANTANA DE MELLO  
+Presidente
+{ .centro }
+
+Registrada em livro próprio da Secretaria da Câmara Municipal e afixada em local de costume, na forma da lei, em data acima.
+
+MARINEZ DE PAULA MOREL  
+Direção Executiva
+{ .centro }
