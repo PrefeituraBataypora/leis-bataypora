@@ -8,6 +8,7 @@ hide:
 
 | Norma | Data | Ementa | Extração |
 |---|---|---|---|
+| [Lei nº 1465/2026](lei-1465-2026.md) | 21/12/2026 | Estima a receita e fixa a despesa do Município de BATAYPORÃ–MS, para o exercício financeiro de 2027, e dá outras providências. | Diário Oficial |
 | [Lei nº 1464/2026](lei-1464-2026.md) | 17/12/2026 | Institui a “Feira Municipal do Empreendedor” no âmbito do Município de Batayporã/MS, inclui o evento no Calendário Oficial do Município e dá outras providências. | Diário Oficial |
 | [Lei nº 1463/2026](lei-1463-2026.md) | 17/12/2026 | Altera e acrescenta dispositivos da Lei nº. 1.251/2021, de 24 de março de 2021, e dá outras providências. | Diário Oficial |
 | [Lei nº 1462/2026](lei-1462-2026.md) | 02/12/2026 | Autoriza o Poder Executivo Municipal a repassar auxílio financeiro para a Campanha “Show de Prêmios 2026” da Associação Comercial e Empresarial de Batayporã-MS, e dá outras providências. | Diário Oficial |

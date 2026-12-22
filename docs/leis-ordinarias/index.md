@@ -11,7 +11,7 @@ As leis ordinárias do Município, separadas pelo ano de publicação. Escolha o
 <!-- lista-inicio -->
 | Ano | Leis |
 |---|---:|
-| [2026](2026/index.md) | 45 |
+| [2026](2026/index.md) | 46 |
 | [2025](2025/index.md) | 48 |
 | [2024](2024/index.md) | 23 |
 | [2023](2023/index.md) | 37 |

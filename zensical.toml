@@ -23,6 +23,7 @@ nav = [
       "leis-ordinarias/index.md",
       { "2026" = [
         "leis-ordinarias/2026/index.md",
+        "leis-ordinarias/2026/lei-1465-2026.md",
         "leis-ordinarias/2026/lei-1464-2026.md",
         "leis-ordinarias/2026/lei-1463-2026.md",
         "leis-ordinarias/2026/lei-1462-2026.md",
@@ -1730,6 +1731,11 @@ nav = [
     "decretos/index.md",
     { "2026" = [
       "decretos/2026/index.md",
+      "decretos/2026/decreto-111-2026.md",
+      "decretos/2026/decreto-110-2026.md",
+      "decretos/2026/decreto-109-2026.md",
+      "decretos/2026/decreto-108-2026.md",
+      "decretos/2026/decreto-107-2026.md",
       "decretos/2026/decreto-106-2026.md",
       "decretos/2026/decreto-105-2026.md",
       "decretos/2026/decreto-104-2026.md",
