@@ -8,6 +8,8 @@ hide:
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Decreto nº 113/2026](decreto-113-2026.md) | 22/12/2026 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | [nº 4246, 23/12/2026, p. 98](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159085/4246---23-12-2026.pdf#page=98){ target="_blank" rel="noopener" } |
+| [Decreto nº 112/2026](decreto-112-2026.md) | 22/12/2026 | Revoga o Decreto nº 111, de 21 de dezembro de 2026, e dá outras providências. | [nº 4246, 23/12/2026, p. 98](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159085/4246---23-12-2026.pdf#page=98){ target="_blank" rel="noopener" } |
 | [Decreto nº 111/2026](decreto-111-2026.md) | 21/12/2026 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | [nº 4245, 22/12/2026, p. 63 a 64](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158994/4245---22-12-2026.pdf#page=63){ target="_blank" rel="noopener" } |
 | [Decreto nº 110/2026](decreto-110-2026.md) | 21/12/2026 | Cancela empenhos processados e não processados, que constam em restos a pagar, e dá outras providências. | [nº 4245, 22/12/2026, p. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158994/4245---22-12-2026.pdf#page=63){ target="_blank" rel="noopener" } |
 | [Decreto nº 109/2026](decreto-109-2026.md) | 21/12/2026 | Cancela empenhos não processados, que consta em restos a pagar, e dá outras providências. | [nº 4245, 22/12/2026, p. 62 a 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/158994/4245---22-12-2026.pdf#page=62){ target="_blank" rel="noopener" } |
