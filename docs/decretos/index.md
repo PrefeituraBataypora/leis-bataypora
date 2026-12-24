@@ -10,7 +10,7 @@ Decretos do Poder Executivo Municipal de Batayporã, separados pelo ano de publi
 
 | Ano | Decretos |
 |---|---:|
-| [2026](2026/index.md) | 110 |
+| [2026](2026/index.md) | 112 |
 | [2025](2025/index.md) | 98 |
 | [2024](2024/index.md) | 124 |
 | [2023](2023/index.md) | 93 |
