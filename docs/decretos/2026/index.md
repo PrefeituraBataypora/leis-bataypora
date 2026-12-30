@@ -8,6 +8,7 @@ hide:
 
 | Norma | Data | Ementa | Publicação |
 |---|---|---|---|
+| [Decreto nº 115/2026](decreto-115-2026.md) | 29/12/2026 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | [nº 4250, 30/12/2026, p. 41](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159310/4250---30-12-2026.pdf#page=41){ target="_blank" rel="noopener" } |
 | [Decreto nº 114/2026](decreto-114-2026.md) | 23/12/2026 | Altera o Decreto nº 78, de 11 de setembro de 2026, que estabelece normas relativas ao encerramento da execução orçamentária e financeira do Exercício de 2026, e dá outras providências. | [nº 4247, 24/12/2026, p. 63](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159153/4247---24-12-2026.pdf#page=63){ target="_blank" rel="noopener" } |
 | [Decreto nº 113/2026](decreto-113-2026.md) | 22/12/2026 | Cancela empenhos não processados, que constam em restos a pagar, e dá outras providências. | [nº 4246, 23/12/2026, p. 98](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159085/4246---23-12-2026.pdf#page=98){ target="_blank" rel="noopener" } |
 | [Decreto nº 112/2026](decreto-112-2026.md) | 22/12/2026 | Revoga o Decreto nº 111, de 21 de dezembro de 2026, e dá outras providências. | [nº 4246, 23/12/2026, p. 98](https://diario-oficial-prd.nyc3.digitaloceanspaces.com/files/media/159085/4246---23-12-2026.pdf#page=98){ target="_blank" rel="noopener" } |
